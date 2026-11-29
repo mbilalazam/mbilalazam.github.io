@@ -59,6 +59,11 @@ on:
       - "!FAQ.md"
       - "!INSTALL.md"
       - "!README.md"
+  # The InspireHEP bot's commits use GITHUB_TOKEN, and pushes made with that
+  # token do not trigger other workflows, so its weekly citation refresh never
+  # rebuilt the site. Rebuild on a schedule instead, after that job runs.
+  schedule:
+    - cron: '0 13 * * 1'   # every Monday at 13:00 UTC
   workflow_dispatch:
 
 permissions:
@@ -67,7 +72,9 @@ permissions:
 jobs:
   deploy:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, where ruby-builder only ships the
+    # newest patch of each series, so the 3.3.5 in .ruby-version is unavailable.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
