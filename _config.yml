@@ -210,6 +210,7 @@ exclude:
   - readme_preview/
   - vendor
   - docs/ # reference-only material (post templates); never built
+  - "**/*:Zone.Identifier" # Windows mark-of-the-web streams surfaced as files under WSL
 keep_files:
   - CNAME
   - .nojekyll
