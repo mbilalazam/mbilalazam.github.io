@@ -63,7 +63,7 @@ on:
   # token do not trigger other workflows, so its weekly citation refresh never
   # rebuilt the site. Rebuild on a schedule instead, after that job runs.
   schedule:
-    - cron: '0 13 * * 1'   # every Monday at 13:00 UTC
+    - cron: "0 13 * * 1" # every Monday at 13:00 UTC
   workflow_dispatch:
 
 permissions:

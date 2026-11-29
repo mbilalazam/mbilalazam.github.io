@@ -33,6 +33,7 @@ _styles: >
 {% include bib_search.liquid %}
 
 <!-- InspireHEP Citation Summary -->
+
 {% assign inspire = site.data.inspirehep %}
 
 <div class="card shadow-sm my-4 mx-auto" style="max-width: 420px;">
@@ -60,6 +61,7 @@ _styles: >
       </a>
     </p>
     <p class="text-muted small mb-0">Updated {{ inspire.updated }}</p>
+
   </div>
 </div>
 

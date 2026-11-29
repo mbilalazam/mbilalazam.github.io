@@ -22,7 +22,9 @@ env:
 jobs:
   check:
     # available images: https://github.com/actions/runner-images#available-images
-    runs-on: ubuntu-latest
+    # Pinned: ubuntu-latest moved to 26.04, where ruby-builder only ships the
+    # newest patch of each series, so the 3.3.5 in .ruby-version is unavailable.
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout 🛎️
         uses: actions/checkout@v4
