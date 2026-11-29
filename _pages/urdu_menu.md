@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /urdu/
 title: Urdu
 nav: true
 nav_order: 8
