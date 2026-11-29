@@ -281,8 +281,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Azam]
+  first_name: [Muhammad Bilal, M. B., Bilal, M.B.]
 
   style: apa
   locale: en
