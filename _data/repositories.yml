@@ -1,26 +1,45 @@
 # GitHub users whose public repositories will be displayed
 github_users:
-  - mbilalazam     # Academic / DUNE physics projects
-  - teckyonAI      # AI / ML, automation, and freelance projects
+  - mbilalazam # Academic / DUNE physics projects
+  - teckyonAI # AI / ML, automation, and freelance projects
 
 # Maximum number of lines for repository description
 repo_description_lines_max: 2
 
-# Specific repositories you want to feature prominently
-github_repos:
-  # --- Academic / DUNE ---
-  - mbilalazam/SPINE-Camera-Synchronization-Patch
-  - mbilalazam/dune-setup-utils
-  - mbilalazam/spine-lab
-  - mbilalazam/LATEX_templates
+# Featured repositories, grouped by theme. Each group renders as its own
+# section on /repositories/. Only repositories owned by the accounts above
+# are listed here; upstream projects the site merely depends on are not.
+repo_groups:
+  - name: DUNE & Particle Physics
+    blurb: >-
+      Analysis frameworks, reconstruction tooling and simulation utilities
+      built for the DUNE ND-LAr 2x2 programme.
+    repos:
+      - mbilalazam/dune-2x2-demonstrator-analysis
+      - mbilalazam/2x2-g4rw
+      - mbilalazam/charged-track-analysis
+      - mbilalazam/spine-lab
+      - mbilalazam/SPINE-Camera-Synchronization-Patch
+      - mbilalazam/dune-root-tools
 
-  # --- AI / ML / Engineering ---
-  - teckyonAI/WhatsApp_Chat_Analyzer
-  - teckyonAI/YouTube_Sentiment_Analyzer
-  - teckyonAI/Breast_Cancer_AI_Predictor
-  - teckyonAI/COVID_Fake_News_Detector
+  - name: AI & Machine Learning
+    blurb: >-
+      Applied machine-learning and NLP projects, from regression and clustering
+      benchmarks to document and sentiment analysis.
+    repos:
+      - teckyonAI/ESG_Score_Prediction
+      - teckyonAI/K_Means_Clustering
+      - teckyonAI/AI_PDF_Analyzer
+      - teckyonAI/WhatsApp_Chat_Analyzer
+      - teckyonAI/YouTube_Sentiment_Analyzer
+      - teckyonAI/COVID_Fake_News_Detector
 
-  # --- Other references or frameworks ---
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - mathjax/MathJax
+  - name: Teaching, Notes & Tooling
+    blurb: >-
+      Lecture material, computational-physics notebooks and the small utilities
+      that keep day-to-day research work reproducible.
+    repos:
+      - mbilalazam/rmsop-2026-lecture-notes
+      - mbilalazam/computational-physics-math-notebooks
+      - mbilalazam/dune-setup-utils
+      - mbilalazam/LATEX_templates
