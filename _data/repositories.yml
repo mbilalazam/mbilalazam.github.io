@@ -17,7 +17,7 @@ repo_groups:
     repos:
       - mbilalazam/dune-2x2-demonstrator-analysis
       - mbilalazam/2x2-g4rw
-      - mbilalazam/charged-track-analysis
+      - mbilalazam/proton_plots
       - mbilalazam/spine-lab
       - mbilalazam/SPINE-Camera-Synchronization-Patch
       - mbilalazam/dune-root-tools
