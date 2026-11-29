@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "Publications",
-          description: "Publications in reversed chronological order.",
+          description: "Peer-reviewed papers, technical notes, and collaboration publications.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
