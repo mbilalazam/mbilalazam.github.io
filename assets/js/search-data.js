@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-repositories",
           title: "Repositories",
-          description: "A collection of my academic and AI/ML projects — automatically fetched from my GitHub profiles.",
+          description: "Research code, analysis tooling and machine-learning projects from my two GitHub accounts.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
