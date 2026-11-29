@@ -4,7 +4,7 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Muhammad Bilal
-middle_name: 
+middle_name:
 last_name: Azam
 #contact_note: >
 #  You can even add a little note about which of these is the best way to reach you.
@@ -139,7 +139,6 @@ disqus_shortname: al-folio # put your disqus shortname
 #       - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
 #         published_date: 2024-05-14
 
-
 # -----------------------------------------------------------------------------
 # Newsletter
 # -----------------------------------------------------------------------------
@@ -168,7 +167,7 @@ collections:
   urdu_poetry:
     output: true
     permalink: /urdu/poetry/:title/
-      
+
 # -----------------------------------------------------------------------------
 # Jekyll settings
 # -----------------------------------------------------------------------------
@@ -665,19 +664,18 @@ jsonresume:
   - languages
   - interests
   - references
-
 # jekyll-paginate-v2:
-  # enabled: true
-  # autopages:
-    # enabled: false
-  # default:
-    # per_page: 5
-    # sort_field: date
-    # sort_reverse: true
-  # collections:
-    # urdu_posts:
-      # enabled: true
-      # per_page: 5
-      # permalink: '/urdu/blogs/page/:num/'
-      # sort_field: 'date'
-      # sort_reverse: true
+# enabled: true
+# autopages:
+# enabled: false
+# default:
+# per_page: 5
+# sort_field: date
+# sort_reverse: true
+# collections:
+# urdu_posts:
+# enabled: true
+# per_page: 5
+# permalink: '/urdu/blogs/page/:num/'
+# sort_field: 'date'
+# sort_reverse: true

@@ -10,3 +10,14 @@ docs/post-templates/2015-10-20-math.md
 _sass/font-awesome/*.scss
 _sass/tabler-icons/*.scss
 _scripts/*
+
+# Authored prose and maths. Prettier rewrites Markdown emphasis, which
+# corrupts LaTeX subscripts ($ R_{\mu\nu} $ becomes $ R*{\mu\nu} $) and
+# changes literal markers inside inline HTML such as <d-footnote>.
+_posts/**
+_projects/**
+_pages/**
+_urdu_posts/**
+_urdu_poetry/**
+docs/**
+vendor/**

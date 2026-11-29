@@ -612,34 +612,11 @@
   "skills": [
     {
       "name": "Programming Languages",
-      "keywords": [
-        "C",
-        "C++",
-        "Python",
-        "Julia",
-        "ROOT",
-        "LaTeX",
-        "MATLAB",
-        "Mathematica",
-        "Maple",
-        "Java",
-        "JavaScript",
-        "Bash"
-      ]
+      "keywords": ["C", "C++", "Python", "Julia", "ROOT", "LaTeX", "MATLAB", "Mathematica", "Maple", "Java", "JavaScript", "Bash"]
     },
     {
       "name": "AI and Machine Learning",
-      "keywords": [
-        "Deep Learning",
-        "Large Language Models",
-        "NLP/NLU",
-        "Neural Networks",
-        "Generative AI",
-        "PyTorch",
-        "TensorFlow",
-        "CUDA",
-        "HPC"
-      ]
+      "keywords": ["Deep Learning", "Large Language Models", "NLP/NLU", "Neural Networks", "Generative AI", "PyTorch", "TensorFlow", "CUDA", "HPC"]
     },
     {
       "name": "Laboratory",
@@ -655,24 +632,11 @@
     },
     {
       "name": "Physics and Experimentation",
-      "keywords": [
-        "Neutrino Physics",
-        "Event Reconstruction",
-        "Detector Simulation",
-        "Cosmology",
-        "Photon Detection",
-        "Causal Set Theory"
-      ]
+      "keywords": ["Neutrino Physics", "Event Reconstruction", "Detector Simulation", "Cosmology", "Photon Detection", "Causal Set Theory"]
     },
     {
       "name": "Software and Tools",
-      "keywords": [
-        "Microsoft Office",
-        "NI Multisim",
-        "Edraw Max",
-        "Adobe Photoshop",
-        "Mendeley"
-      ]
+      "keywords": ["Microsoft Office", "NI Multisim", "Edraw Max", "Adobe Photoshop", "Mendeley"]
     }
   ],
 
@@ -690,21 +654,11 @@
   "interests": [
     {
       "name": "Intelligent Physical Systems",
-      "keywords": [
-        "Neutrino Experiments",
-        "Mathematical and Statistical Models",
-        "Machine Learning Applications",
-        "High-Performance Computing (HPC)"
-      ]
+      "keywords": ["Neutrino Experiments", "Mathematical and Statistical Models", "Machine Learning Applications", "High-Performance Computing (HPC)"]
     },
     {
       "name": "Science Communication",
-      "keywords": [
-        "Public Outreach",
-        "Science Writing",
-        "Physics Education",
-        "Data Visualization"
-      ]
+      "keywords": ["Public Outreach", "Science Writing", "Physics Education", "Data Visualization"]
     }
   ],
 

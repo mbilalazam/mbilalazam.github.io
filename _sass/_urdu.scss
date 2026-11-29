@@ -7,23 +7,23 @@
    ========================================================= */
 
 @font-face {
-	font-family: 'Jameel Noori Nastaleeq';
-	src: url('/assets/fonts/urdu/JameelNooriNastaleeq-Regular.ttf') format('truetype');
-	font-weight: 400;
-	font-style: normal;
-	font-display: swap;
+  font-family: "Jameel Noori Nastaleeq";
+  src: url("/assets/fonts/urdu/JameelNooriNastaleeq-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
 
 @font-face {
-	font-family: 'Jameel Noori Nastaleeq';
-	src: url('/assets/fonts/urdu/JameelNooriNastaleeq-Regular.ttf') format('truetype');
-	font-weight: 700;
-	font-style: normal;
-	font-display: swap;
+  font-family: "Jameel Noori Nastaleeq";
+  src: url("/assets/fonts/urdu/JameelNooriNastaleeq-Regular.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
 }
 
 :root {
-	--urdu-font-size: 1.3em;   /* Global Nastaleeq size for all body text */
+  --urdu-font-size: 1.3em; /* Global Nastaleeq size for all body text */
 }
 
 /* Apply global Nastaleeq font size baseline */
@@ -31,9 +31,8 @@
 .urdu-quote,
 .urdu-poetry,
 .urdu-poem-title {
-	font-size: var(--urdu-font-size) !important;
+  font-size: var(--urdu-font-size) !important;
 }
-
 
 /* ---------------------------------------------------
    Urdu Post Title & Subtitle Styling
@@ -44,18 +43,16 @@
 .post-header h2[lang="ur"],
 .post-header .post-title,
 .post-header .post-subtitle {
-	direction: rtl;
-	text-align: right;
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
-	line-height: 1.9;
+  direction: rtl;
+  text-align: right;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  line-height: 1.9;
 }
 
 .post-header .post-subtitle {
-	font-size: 1.4em;
-	color: #444;
+  font-size: 1.4em;
+  color: #444;
 }
-
-
 
 /* =========================================================
    Urdu text styling (regular prose)
@@ -64,15 +61,15 @@
 body .urdu-text,
 .post-content .urdu-text,
 .markdown-body .urdu-text {
-	direction: rtl;
-	unicode-bidi: embed;
-	text-align: justify;
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
-	line-height: 2.2;
-	font-size: var(--urdu-font-size);
-	word-spacing: 0.04em;
-	text-justify: inter-word;
-	font-style: normal !important;
+  direction: rtl;
+  unicode-bidi: embed;
+  text-align: justify;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  line-height: 2.2;
+  font-size: var(--urdu-font-size);
+  word-spacing: 0.04em;
+  text-justify: inter-word;
+  font-style: normal !important;
 }
 
 /* =========================================================
@@ -82,23 +79,22 @@ body .urdu-text,
 /* Apply Urdu title style ONLY inside Urdu pages */
 .urdu-page .post-title,
 .urdu-page .page-title {
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
-	direction: rtl;
-	text-align: right;
-	line-height: 1.8;
-	font-weight: 500;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: right;
+  line-height: 1.8;
+  font-weight: 500;
 }
-
 
 .post-meta,
 .post-meta a,
 .byline,
 .byline a {
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
-	direction: rtl;
-	text-align: right;
-	opacity: 0.85;
-	font-style: normal !important;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: right;
+  opacity: 0.85;
+  font-style: normal !important;
 }
 
 /* =========================================================
@@ -106,27 +102,27 @@ body .urdu-text,
    ========================================================= */
 
 .urdu-quote {
-	direction: rtl;
-	unicode-bidi: embed;
-	position: relative;
-	padding-right: 1rem;
-	margin: 1rem 0 1.25rem;
-	border-right: 4px solid #d9d9d9;
-	font-size: inherit !important;
-	line-height: 2.2;
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
-	font-style: normal !important;
+  direction: rtl;
+  unicode-bidi: embed;
+  position: relative;
+  padding-right: 1rem;
+  margin: 1rem 0 1.25rem;
+  border-right: 4px solid #d9d9d9;
+  font-size: inherit !important;
+  line-height: 2.2;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-style: normal !important;
 }
 
 /* For RTL: intentionally reversed to show opening quote on right side */
 .urdu-quote::before {
-	content: "”";	/* opening (right) */
-	margin-left: .25rem;
+  content: "”"; /* opening (right) */
+  margin-left: 0.25rem;
 }
 
 .urdu-quote::after {
-	content: "“";	/* closing (right) */	
-	margin-right: .25rem;
+  content: "“"; /* closing (right) */
+  margin-right: 0.25rem;
 }
 
 /* =========================================================
@@ -142,56 +138,52 @@ body .urdu-text,
 .post-content b,
 .urdu-poetry strong,
 .urdu-poetry b {
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
-	font-weight: 400 !important;        /* keep same font weight */
-	font-style: normal !important;
-	color: #000;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-weight: 400 !important; /* keep same font weight */
+  font-style: normal !important;
+  color: #000;
 
-	/* strong synthetic bold effect */
-	-webkit-text-stroke: 0.6px #000;    /* thicker stroke around glyphs */
-	text-shadow:
-		0.4px 0   #000,
-		-0.4px 0  #000,
-		0   0.4px #000,
-		0  -0.4px #000;                 /* simulate ink spread */
-	filter: contrast(125%) brightness(90%);
+  /* strong synthetic bold effect */
+  -webkit-text-stroke: 0.6px #000; /* thicker stroke around glyphs */
+  text-shadow:
+    0.4px 0 #000,
+    -0.4px 0 #000,
+    0 0.4px #000,
+    0 -0.4px #000; /* simulate ink spread */
+  filter: contrast(125%) brightness(90%);
 }
-
 
 /* =========================================================
    Urdu Poetry Styling — tight couplets, verse spacing
    ========================================================= */
 
-
 .urdu-poem-title {
-	direction: rtl;
-	display: flex;
-	justify-content: center;    /* centers the text block itself */
-	text-align: center;
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
-	font-size: calc(var(--urdu-font-size) * 1.6) !important;
-	margin-bottom: 0.6rem;
-	font-weight: 500;
+  direction: rtl;
+  display: flex;
+  justify-content: center; /* centers the text block itself */
+  text-align: center;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: calc(var(--urdu-font-size) * 1.6) !important;
+  margin-bottom: 0.6rem;
+  font-weight: 500;
 }
-
 
 .urdu-poetry {
-	direction: rtl;
-	unicode-bidi: embed;
-	font-family: 'Jameel Noori Nastaleeq', serif !important;
+  direction: rtl;
+  unicode-bidi: embed;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
 
-	max-width: 32rem;
-	margin: 1.5rem auto 3rem; /* was 3rem auto; reduces top gap */
-	padding: 0 2rem;
-	text-align: justify;
-	text-align-last: justify;
-	font-size: calc(var(--urdu-font-size) * 1.6);
-	word-spacing: 0.06em;
-	letter-spacing: 0.02em;
-	white-space: pre-line;
+  max-width: 32rem;
+  margin: 1.5rem auto 3rem; /* was 3rem auto; reduces top gap */
+  padding: 0 2rem;
+  text-align: justify;
+  text-align-last: justify;
+  font-size: calc(var(--urdu-font-size) * 1.6);
+  word-spacing: 0.06em;
+  letter-spacing: 0.02em;
+  white-space: pre-line;
 
-	/* Adjust verse spacing */
-	line-height: 1.2 !important;        /* tighter within each verse */
-	margin-bottom: 1.0rem !important;   /* smaller gap between verses */
+  /* Adjust verse spacing */
+  line-height: 1.2 !important; /* tighter within each verse */
+  margin-bottom: 1rem !important; /* smaller gap between verses */
 }
-
