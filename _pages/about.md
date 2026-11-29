@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: <a href='https://www.anl.gov/profile/muhammad-bilal-azam'>Argonne Lab</a> · Ph.D. Candidate at IIT Chicago · Physicist · AI/ML Enthusiast · Writer · Traveler
 

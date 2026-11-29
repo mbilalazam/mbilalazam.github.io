@@ -1,9 +1,19 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+# Journal badges shown on the publications page. The key must match an
+# entry's `abbr` field in _bibliography/papers.bib.
+#
+# Keep a `url` on every venue: _sass/_base.scss paints badge text with
+# --global-card-bg-color, which flips white/dark between themes, but a
+# linked badge is styled `a { color: white }` and so stays legible on a
+# dark background in both light and dark mode.
 
-"PhysRev":
-  url: https://journals.aps.org/
+"JINST":
+  url: https://iopscience.iop.org/journal/1748-0221
+  color: "#1a5490"
 
-"Vision":
-  color: "#009f36"
+"PRD":
+  url: https://journals.aps.org/prd/
+  color: "#8c1d40"
+
+"EPJC":
+  url: https://link.springer.com/journal/10052
+  color: "#1b5e20"

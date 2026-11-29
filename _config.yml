@@ -121,7 +121,9 @@ giscus:
   lang: en
 
 # Disqus comments (DEPRECATED)
-disqus_shortname: al-folio # put your disqus shortname
+disqus_shortname: # blank on purpose: the al-folio default would have sent any
+# comments to the theme's own Disqus forum. Set your own shortname before
+# enabling disqus_comments on a post.
 # https://help.disqus.com/en/articles/1717111-what-s-a-shortname
 
 # External sources.
