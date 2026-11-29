@@ -40,18 +40,11 @@
 .post-title[lang="ur"],
 .page-title[lang="ur"],
 .post-header h1[lang="ur"],
-.post-header h2[lang="ur"],
-.post-header .post-title,
-.post-header .post-subtitle {
+.post-header h2[lang="ur"] {
   direction: rtl;
   text-align: right;
   font-family: "Jameel Noori Nastaleeq", serif !important;
   line-height: 1.9;
-}
-
-.post-header .post-subtitle {
-  font-size: 1.4em;
-  color: #444;
 }
 
 /* =========================================================
