@@ -42,7 +42,7 @@ urdu: true
                         </p>
                       {% endif %}
                       <p class="post-meta">
-                        <i class="fa-solid fa-calendar fa-sm"></i> {{ poem.date | date: "%B %Y" }}
+                        <i class="fa-solid fa-calendar fa-sm"></i> {% include urdu-date.liquid date=poem.date %}
                       </p>
                     </div>
                   </div>
@@ -65,7 +65,7 @@ urdu: true
           <p>{{ poem.description }}</p>
         {% endif %}
         <p class="post-meta">
-          <i class="fa-solid fa-calendar fa-sm"></i> {{ poem.date | date: "%B %d, %Y" }}
+          <i class="fa-solid fa-calendar fa-sm"></i> {% include urdu-date.liquid date=poem.date %}
         </p>
       </li>
     {%- endfor -%}

@@ -185,3 +185,117 @@ body .urdu-text,
   line-height: 1.2 !important; /* tighter within each verse */
   margin-bottom: 1rem !important; /* smaller gap between verses */
 }
+
+/* =========================================================
+   Urdu post header — centred, Nastaleeq, scaled up
+   =========================================================
+
+   Nastaleeq sits visually smaller than a Latin face at the same
+   font-size, so an Urdu <h1> left at Bootstrap's 2.5rem reads as body
+   text rather than as a title. The whole header is centred, which is
+   how a title sits in an Urdu publication and matches the centred
+   header already used on /urdu/blogs/.
+
+   These are scoped under .urdu-page .post-header so they override the
+   right-aligned .post-title[lang="ur"] rule above and the duplicate
+   one in _includes/urdu-style.liquid, both of which are two classes
+   deep against the three here. */
+
+.urdu-page .post-header {
+  direction: rtl;
+  text-align: center;
+}
+
+.urdu-page .post-header .post-title {
+  direction: rtl;
+  text-align: center;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: clamp(2rem, 1.3rem + 2.8vw, 3rem);
+  line-height: 1.9;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.urdu-page .post-header .post-meta,
+.urdu-page .post-header .post-tags {
+  direction: rtl;
+  text-align: center;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: 1.1rem;
+  line-height: 2;
+}
+
+.urdu-page .post-header .post-tags {
+  padding-top: 0.35rem;
+}
+
+/* The tags were unclickable text decorated with a hash icon, which is
+   invisible to a crawler and does nothing for a reader either. They now
+   link to /urdu/blogs/tag/:name/ and are underlined like links, so the
+   hash is redundant. */
+.urdu-page .post-header .post-tags a {
+  color: var(--global-text-color-light);
+  text-decoration: none;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.urdu-page .post-header .post-tags a:hover,
+.urdu-page .post-header .post-tags a:focus {
+  color: var(--global-theme-color);
+  border-bottom-color: var(--global-theme-color);
+}
+
+/* =========================================================
+   A verse quoted inside prose
+   =========================================================
+
+   Set the way a misra is set in a ghazal collection: justified to a
+   fixed measure, so the words are spread evenly across the line with
+   wide inter-word gaps, and the measure itself centred in the column.
+
+   text-align-last is what does the work. A single-line block is a
+   "last line", which justification normally leaves at its natural
+   width -- so text-align: justify alone would change nothing visible
+   here, and the line would just sit at its natural spacing. Forcing
+   the last line to justify as well is what spreads the words.
+
+   The measure is deliberately fixed rather than fit to the text: a
+   constant measure is what makes successive verses line up down the
+   page, which is the look of a printed divan. On a narrow screen
+   min() drops it to the column width so nothing overflows. */
+
+.urdu-verse {
+  direction: rtl;
+  unicode-bidi: embed;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: 1.4rem !important;
+  line-height: 2.1;
+  text-align: justify !important;
+  text-align-last: justify;
+  max-width: min(30rem, 100%);
+  margin: 2.25rem auto 2.75rem !important;
+  font-style: normal !important;
+}
+
+/* =========================================================
+   Urdu tag archive (/urdu/blogs/tag/:name/)
+   ========================================================= */
+
+.urdu-page .archive .post-link {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: 1.25rem;
+  line-height: 2;
+}
+
+.urdu-page .post-description {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: center;
+}
+
+.urdu-page .archive th {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-weight: 400;
+  white-space: nowrap;
+  color: var(--global-text-color-light);
+}

@@ -1,0 +1,16 @@
+# Urdu labels for the tags on Urdu posts.
+#
+# The tag itself stays in English in the front matter and in the URL
+# (/urdu/blogs/tag/physics/) -- an Urdu slug would be percent-encoded into
+# something unreadable and unshareable. Only the label shown to the reader
+# is translated. A tag with no entry here falls back to the English word.
+urdu: اردو
+blog: بلاگ
+riazuddin: ریاض الدین
+physics: طبیعیات
+pakistan: پاکستان
+nastaleeq: نستعلیق
+rtl: دائیں سے بائیں
+history: تاریخ
+abdus-salam: عبدالسلام
+cosmology: کونیات

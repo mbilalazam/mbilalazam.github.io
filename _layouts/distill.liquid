@@ -99,6 +99,33 @@
       <d-bibliography src="{{ page.bibliography | prepend: '/assets/bibliography/' | relative_url }}"></d-bibliography>
 
       <d-article>
+        {%- comment -%}
+          Tags for an English post. /blog/ links its tags, and the
+          /blog/tag/:name/ archives exist and are in the sitemap, but the
+          distill layout rendered no tags at all -- so a reader who arrived
+          at an article from search had no way to reach anything else on the
+          same subject, and the only internal link into those archives was
+          from the one listing page.
+
+          Placed at the foot of the article rather than under the title: the
+          distill byline already carries the date and authors, and tags are
+          worth more to someone who has finished reading than to someone
+          deciding whether to start.
+        {%- endcomment -%}
+        {% assign post_tags = page.tags | join: '' %}
+        {% if post_tags != '' %}
+          <p class="post-tags">
+            {% assign post_year = page.date | date: '%Y' %}
+            <a href="{{ post_year | prepend: '/blog/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ post_year }} </a>
+            &nbsp; &middot; &nbsp;
+            {% for tag in page.tags %}
+              <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag }}</a>
+              {% unless forloop.last %}
+                &nbsp; &middot; &nbsp;
+              {% endunless %}
+            {% endfor %}
+          </p>
+        {% endif %}
         {% if site.related_blog_posts and site.related_blog_posts.enabled %}
           {% if page.related_posts == null or page.related_posts %}
             {% include related_posts.liquid %}

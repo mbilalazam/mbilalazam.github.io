@@ -183,3 +183,27 @@ d-appendix {
     }
   }
 }
+
+/* The tag row at the foot of a distill post.
+   Distill's own template styles every <a> inside d-article as a body
+   link -- theme-coloured and underlined -- which made the tag row
+   shout louder than the article it belongs to. Muted back to the
+   same weight the tag row has elsewhere on the site. */
+d-article .post-tags {
+  margin-top: 2rem;
+  padding-bottom: 0;
+
+  a {
+    color: var(--global-text-color-light);
+    text-decoration: none;
+    border-bottom: 1px solid var(--global-divider-color);
+    background: none;
+
+    &:hover,
+    &:focus {
+      color: var(--global-theme-color);
+      border-bottom-color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}

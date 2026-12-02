@@ -11,9 +11,6 @@ urdu: true
     <h1 style="font-family: 'Jameel Noori Nastaleeq', serif; font-size: 3em; color: var(--global-theme-color);">
       {{ page.title }}
     </h1>
-    <h2 style="font-family: 'Jameel Noori Nastaleeq', serif; font-size: 1.8em;">
-      اردو بلاگز — تازہ تحریریں اور خیالات
-    </h2>
   </div>
 
   {%- assign urdu_docs = site.urdu_posts | sort: 'date' | reverse -%}
@@ -44,7 +41,7 @@ urdu: true
                       {% assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 %}
                       <p class="post-meta">
                         {{ read_time }} منٹ پڑھنے کا وقت &nbsp; &middot; &nbsp;
-                        <i class="fa-solid fa-calendar fa-sm"></i> {{ post.date | date: "%B %Y" }}
+                        <i class="fa-solid fa-calendar fa-sm"></i> {% include urdu-date.liquid date=post.date %}
                       </p>
                     </div>
                   </div>
@@ -65,7 +62,7 @@ urdu: true
         <h3><a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
         {% if post.description %}<p>{{ post.description }}</p>{% endif %}
         <p class="post-meta">
-          <i class="fa-solid fa-calendar fa-sm"></i> {{ post.date | date: "%B %d, %Y" }}
+          <i class="fa-solid fa-calendar fa-sm"></i> {% include urdu-date.liquid date=post.date %}
           &nbsp; &middot; &nbsp;
           {% assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 %}
           {{ read_time }} منٹ پڑھنے کا وقت

@@ -1,0 +1,18 @@
+{%- comment -%}
+  An Urdu-language date: "9 اگست 2020ء".
+
+  Western digits, matching how dates are written inside the Urdu posts
+  themselves ("1951ء", "2013ء"). The month is what matters here: an
+  English month name sitting in a dir="rtl" line is a mixed-direction
+  run, so the bidi algorithm reorders it on screen -- the listing came
+  out as "12 · August 09, 2020 منٹ پڑھنے کا وقت" with the pieces
+  shuffled. Translating the month removes the mixed run rather than
+  trying to patch over the reordering with CSS, which cannot fix it.
+
+  Usage: {% include urdu-date.liquid date=post.date %}
+{%- endcomment -%}
+{%- assign urdu_months = 'جنوری,فروری,مارچ,اپریل,مئی,جون,جولائی,اگست,ستمبر,اکتوبر,نومبر,دسمبر' | split: ',' -%}
+{%- assign month_index = include.date | date: '%-m' | minus: 1 -%}
+{{- include.date | date: '%-d' }}
+{{ urdu_months[month_index] }}
+{{ include.date | date: '%Y' }}ء

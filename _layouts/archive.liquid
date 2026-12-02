@@ -1,9 +1,18 @@
 ---
 layout: default
 ---
-<div class="post">
+{%- assign is_urdu = false -%}
+{%- if page.collection_name == 'urdu_posts' -%}
+  {%- assign is_urdu = true -%}
+{%- endif -%}
+
+<div class="post{% if is_urdu %} urdu-page{% endif %}">
   <header class="post-header">
-    {% if page.type == 'categories' %}
+    {% if is_urdu %}
+      {%- assign tag_label = site.data.urdu_tags[page.title] | default: page.title -%}
+      <h1 class="post-title" lang="ur" dir="rtl">{{ tag_label }}</h1>
+      <p class="post-description" lang="ur" dir="rtl">اِس موضوع پر لکھی گئی تحریریں</p>
+    {% elsif page.type == 'categories' %}
       <h1 class="post-title"><i class="fa-solid fa-tag fa-sm"></i> {{ page.title }}</h1>
       <p class="post-description">an archive of {{ page.collection_name }} in this category</p>
     {% elsif page.type == 'year' %}
@@ -19,8 +28,16 @@ layout: default
     <div class="table-responsive">
       <table class="table table-sm table-borderless">
         {% for document in page.documents %}
-          <tr>
-            <th scope="row">{{ document.date | date: '%b %d, %Y' }}</th>
+          <tr
+            {% if is_urdu %}
+              lang="ur" dir="rtl"
+            {% endif %}
+          >
+            {%- if is_urdu -%}
+              <th scope="row">{% include urdu-date.liquid date=document.date %}</th>
+            {%- else -%}
+              <th scope="row">{{ document.date | date: '%b %d, %Y' }}</th>
+            {%- endif -%}
             <td>
               {% if document.redirect == blank %}
                 <a class="post-link" href="{{ document.url | relative_url }}">{{ document.title }}</a>

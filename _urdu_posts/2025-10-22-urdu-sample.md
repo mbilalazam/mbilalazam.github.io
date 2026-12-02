@@ -6,6 +6,12 @@ author: "محمد بلال اعظم"
 lang: ur
 tags: [urdu, nastaleeq, rtl]
 image: /assets/img/posts/urdu_sample/cover.jpg
+
+# Scaffolding post, kept as a formatting reference. published: false keeps
+# it out of the site, the /urdu/blogs/ listing, the feed and the sitemap.
+# Jekyll's _drafts folder only works for _posts, not for a collection, so
+# this is the collection equivalent of moving it to drafts.
+published: false
 ---
 <div class="urdu-text" lang="ur" dir="rtl">
 
