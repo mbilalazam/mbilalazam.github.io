@@ -2,7 +2,7 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: A selection of projects showcasing my recent work and interests.
+description: Write-ups and code from my research and teaching.
 nav: true
 nav_order: 3
 display_categories: [work, fun]

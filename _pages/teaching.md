@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Summary of courses taught and instructional roles across multiple institutions.
+description: Courses, labs and short schools I have taught.
 nav: true
 nav_order: 6
 ---

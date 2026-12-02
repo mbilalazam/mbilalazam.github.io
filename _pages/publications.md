@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Peer-reviewed papers, technical notes, and collaboration publications.
+description: Journal papers, internal technical notes, and collaboration publications.
 nav: true
 nav_order: 2
 

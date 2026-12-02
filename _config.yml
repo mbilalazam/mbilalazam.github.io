@@ -6,8 +6,8 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Muhammad Bilal
 middle_name:
 last_name: Azam
-#contact_note: >
-#  You can even add a little note about which of these is the best way to reach you.
+contact_note: >
+  Email is the quickest way to reach me.
 #description: > # the ">" symbol means to ignore newlines until "footer_text:"
 #  A simple, whitespace theme for academics. Based on [*folio](https://github.com/bogoli/-folio) design.
 #footer_text: >
@@ -15,7 +15,7 @@ last_name: Azam
 #  Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 #  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: Muhammad Bilal Azam, neutrino physics, DUNE, LArTPC, liquid argon TPC, event reconstruction, machine learning, particle physics, Argonne National Laboratory, Illinois Institute of Technology, Urdu poetry # add your own keywords or leave empty
-description: Physicist and Ph.D. candidate at Illinois Tech and Argonne National Laboratory, working on AI/ML neutrino event reconstruction for the DUNE experiment.
+description: Ph.D. candidate in physics at Illinois Tech and graduate research assistant at Argonne National Laboratory, working on data analysis and machine-learning reconstruction for the DUNE neutrino experiment.
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -92,7 +92,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Asymptotic Reflections # blog_name will be displayed in your blog page
-blog_description: A space where thought moves—sometimes logically, sometimes lyrically
+blog_description: Essays and explainers, mostly about physics
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -162,7 +162,9 @@ collections:
   news:
     defaults:
       layout: post
-    output: true
+    # Entries are inline one-liners shown on the home page and /news/.
+    # No standalone page per entry, so nothing thin lands in the sitemap.
+    output: false
   projects:
     output: true
   urdu_posts:
