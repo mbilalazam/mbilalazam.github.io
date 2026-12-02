@@ -1,34 +1,48 @@
-{% assign lang = site.lang | split: '-' | first %}
+{% comment %}
+  Renders one GitHub profile card from _data/github.yml, which
+  bin/fetch_github_data.py refreshes. The avatar is served from
+  assets/img/github/, so the card makes no third-party request.
+{% endcomment %}
 
-{% case lang %}
-  {% when 'pt' %}
-    {% assign lang = site.lang %}
+{% comment %}
+  Liquid will not resolve a dotted path inside [], so the key is assigned
+  first; and the variable is named gh_user because the calling page loops
+  over `user`, whose loop scope would otherwise shadow it.
+{% endcomment %}
+{% assign gh_login = include.username %}
+{% assign gh_user = site.data.github.users[gh_login] %}
 
-  {% when 'zh' %}
-    {% assign lang_last = site.lang | split: '-' | last %}
-    {% case lang_last %}
-      {% when 'cn', 'sg', 'my', 'hans' %}
-        {% assign lang = 'cn' %}
-      {% when 'tw', 'hk', 'mo', 'hant' %}
-        {% assign lang = 'zh-tw' %}
-    {% endcase %}
+<a class="gh-card gh-card-user" href="{% if gh_user %}{{ gh_user.html_url }}{% else %}https://github.com/{{ include.username }}{% endif %}">
+  <span class="gh-user-head">
+    {% if gh_user.avatar and gh_user.avatar != '' %}
+      <img class="gh-user-avatar" src="{{ gh_user.avatar | relative_url }}" alt="{{ include.username }} avatar" loading="lazy" width="56" height="56">
+    {% endif %}
+    <span class="gh-user-names">
+      <span class="gh-card-name">
+        {%- if gh_user %}{{ gh_user.name }}{% else %}{{ include.username }}{% endif -%}
+      </span>
+      <span class="gh-user-login">@{{ include.username }}</span>
+    </span>
+  </span>
 
-    {% comment %} Add a new language using when... if needed {% endcomment %}
-    {% comment %} If you still encounter language-display issues, check the available locale codes in github-readme-stats (different from ISO-639 standard used in your website) {% endcomment %}
-    {% comment %} https://github.com/anuraghazra/github-readme-stats?tab=readme-ov-file#available-locales {% endcomment %}
-{% endcase %}
+  {% if gh_user.bio and gh_user.bio != '' %}
+    <span class="gh-card-desc">{{ gh_user.bio }}</span>
+  {% endif %}
 
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.username }}">
-    <img
-      class="only-light w-100"
-      alt="{{ include.username }}"
-      src="https://github-readme-stats.vercel.app/api/?username={{ include.username }}&theme={{ site.repo_theme_light }}&locale={{ lang }}&show_icons=true&cache_seconds=21600&v={{ site.time | date: '%s' }}"
-    >
-    <img
-      class="only-dark w-100"
-      alt="{{ include.username }}"
-      src="https://github-readme-stats.vercel.app/api/?username={{ include.username }}&theme={{ site.repo_theme_dark }}&locale={{ lang }}&show_icons=true&cache_seconds=21600&v={{ site.time | date: '%s' }}"
-    >
-  </a>
-</div>
+  {% if gh_user %}
+    <span class="gh-card-meta">
+      <span class="gh-card-stat">
+        <i class="fa-solid fa-book" aria-hidden="true"></i>
+        {{ gh_user.public_repos }} repos
+      </span>
+      <span class="gh-card-stat">
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        {{ gh_user.total_stars }} stars
+      </span>
+      <span class="gh-card-stat">
+        <i class="fa-solid fa-user-group" aria-hidden="true"></i>
+        {{ gh_user.followers }} followers
+      </span>
+    </span>
+  {% endif %}
+</a>

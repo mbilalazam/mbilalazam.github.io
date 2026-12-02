@@ -1,47 +1,59 @@
-{% assign repo_url = include.repository | split: '/' %}
-{% if site.data.repositories.github_users contains repo_url.first %}
+{% comment %}
+  Renders one repository card from _data/github.yml, which
+  bin/fetch_github_data.py refreshes. Nothing here is loaded from a
+  third-party service at page-view time.
+
+  If the data file has no entry for this repository (not fetched yet, or
+  renamed on GitHub), the card degrades to a plain link rather than vanishing.
+{% endcomment %}
+
+{% comment %}
+  Liquid will not resolve a dotted path inside [], so the key is assigned
+  first; and the variable is named gh_repo because the calling page loops
+  over `repo`, whose loop scope would otherwise shadow it.
+{% endcomment %}
+{% assign gh_full_name = include.repository %}
+{% assign gh_repo = site.data.github.repos[gh_full_name] %}
+{% assign parts = include.repository | split: '/' %}
+
+{% if site.data.repositories.github_users contains parts.first %}
   {% assign show_owner = false %}
 {% else %}
   {% assign show_owner = true %}
 {% endif %}
 
-{% assign lang = site.lang | split: '-' | first %}
+<a class="gh-card" href="{% if gh_repo %}{{ gh_repo.html_url }}{% else %}https://github.com/{{ include.repository }}{% endif %}">
+  <span class="gh-card-head">
+    <i class="fa-solid fa-book" aria-hidden="true"></i>
+    <span class="gh-card-name">
+      {%- if show_owner -%}
+        <span class="gh-card-owner">{{ parts.first }}/</span>
+      {%- endif -%}
+      {%- if gh_repo %}{{ gh_repo.name }}{% else %}{{ parts.last }}{% endif -%}
+    </span>
+    {%- if gh_repo.archived -%}
+      <span class="gh-card-badge">Archived</span>
+    {%- endif -%}
+  </span>
 
-{% case lang %}
-  {% when 'pt' %}
-    {% assign lang = site.lang %}
+  {% if gh_repo.description and gh_repo.description != '' %}
+    <span class="gh-card-desc">{{ gh_repo.description }}</span>
+  {% endif %}
 
-  {% when 'zh' %}
-    {% assign lang_last = site.lang | split: '-' | last %}
-    {% case lang_last %}
-      {% when 'cn', 'sg', 'my', 'hans' %}
-        {% assign lang = 'cn' %}
-      {% when 'tw', 'hk', 'mo', 'hant' %}
-        {% assign lang = 'zh-tw' %}
-    {% endcase %}
-
-    {% comment %} Add a new language using when... if needed {% endcomment %}
-    {% comment %} If you still encounter language-display issues, check the available locale codes in github-readme-stats (different from ISO-639 standard used in your website) {% endcomment %}
-    {% comment %} https://github.com/anuraghazra/github-readme-stats?tab=readme-ov-file#available-locales {% endcomment %}
-{% endcase %}
-
-{% if site.data.repositories.repo_description_lines_max %}
-  {% assign max_lines = site.data.repositories.repo_description_lines_max %}
-{% else %}
-  {% assign max_lines = 2 %}
-{% endif %}
-
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.repository }}">
-    <img
-      class="only-light w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}&cache_seconds=21600&v={{ site.time | date: '%s' }}"
-    >
-    <img
-      class="only-dark w-100"
-      alt="{{ include.repository }}"
-      src="https://github-readme-stats.vercel.app/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}&cache_seconds=21600&v={{ site.time | date: '%s' }}"
-    >
-  </a>
-</div>
+  {% if gh_repo %}
+    <span class="gh-card-meta">
+      {% if gh_repo.language and gh_repo.language != '' %}
+        <span class="gh-card-stat">
+          <span class="gh-card-dot" style="background-color: {{ gh_repo.language_color }}"></span>
+          {{ gh_repo.language }}
+        </span>
+      {% endif %}
+      <span class="gh-card-stat" aria-label="{{ gh_repo.stars }} stars">
+        <i class="fa-solid fa-star" aria-hidden="true"></i> {{ gh_repo.stars }}
+      </span>
+      <span class="gh-card-stat" aria-label="{{ gh_repo.forks }} forks">
+        <i class="fa-solid fa-code-fork" aria-hidden="true"></i> {{ gh_repo.forks }}
+      </span>
+    </span>
+  {% endif %}
+</a>

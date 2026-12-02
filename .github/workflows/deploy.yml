@@ -95,6 +95,16 @@ jobs:
           valueFile: "_config.yml"
           propertyPath: "giscus.repo"
           value: ${{ github.repository }}
+      # Refreshes _data/github.yml so /repositories/ shows current stars, forks
+      # and descriptions. The page renders its own cards from that file, so it
+      # no longer depends on a third-party image service at page-view time.
+      # If the API call fails, the committed data file is used and the site
+      # still builds — hence continue-on-error.
+      - name: Refresh GitHub repository data 📊
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 bin/fetch_github_data.py
       - name: Install and Build 🔧
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
