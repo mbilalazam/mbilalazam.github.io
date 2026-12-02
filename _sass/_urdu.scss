@@ -299,3 +299,13 @@ body .urdu-text,
   white-space: nowrap;
   color: var(--global-text-color-light);
 }
+
+/* The Urdu half of the two-language link. This one renders on an English
+   page, so it sits outside every .urdu-page scope above and needs the
+   Nastaleeq face named here. */
+.alt-language[lang="ur"],
+.alt-language[lang="ur"] a {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: 1.1rem;
+  line-height: 2;
+}

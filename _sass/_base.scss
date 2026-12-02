@@ -1428,3 +1428,24 @@ figure.cover {
     text-transform: capitalize !important;
   }
 }
+
+/* "Read this in <the other language>" on an article that exists in two
+   languages. Deliberately quiet: it is a signpost for the minority of
+   readers who want the other version, not a call to action. */
+.alt-language {
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+
+  a {
+    color: var(--global-text-color-light);
+    text-decoration: none;
+    border-bottom: 1px solid var(--global-divider-color);
+
+    &:hover,
+    &:focus {
+      color: var(--global-theme-color);
+      border-bottom-color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+}

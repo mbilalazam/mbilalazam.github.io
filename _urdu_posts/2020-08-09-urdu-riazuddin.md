@@ -4,6 +4,9 @@ title: "کچھ ذکر پاکستان کے عالمی شہرت یافتہ ماہ�
 author: "محمد بلال اعظم"
 date: 2020-08-09
 lang: ur
+alternate_language:
+  lang: en
+  url: /blog/2019/riazuddin/
 tags: [urdu, blog, riazuddin, physics, pakistan]
 image: /assets/img/posts/riazuddin/riazuddin_cover.jpg
 description: "ڈاکٹر ریاض الدین — پاکستان کے عظیم سائنسدان، نظری طبیعیات کے ماہر اور ڈاکٹر عبدالسلام کے شاگردِ رشید کا تفصیلی تعارف۔"

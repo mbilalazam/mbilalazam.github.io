@@ -207,3 +207,19 @@ d-article .post-tags {
     }
   }
 }
+
+/* Same reason as the tag row: distill paints every d-article link as a
+   body link. */
+d-article .alt-language a {
+  color: var(--global-text-color-light);
+  text-decoration: none;
+  border-bottom: 1px solid var(--global-divider-color);
+  background: none;
+
+  &:hover,
+  &:focus {
+    color: var(--global-theme-color);
+    border-bottom-color: var(--global-theme-color);
+    text-decoration: none;
+  }
+}

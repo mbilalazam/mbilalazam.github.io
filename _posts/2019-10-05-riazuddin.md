@@ -10,6 +10,9 @@ authors:
     url: "https://mbilalazam.github.io"
     affiliations:
       name: Lahore University of Management Sciences
+alternate_language:
+  lang: ur
+  url: /urdu/blogs/urdu-riazuddin/
 tags: physics pakistan history abdus-salam riazuddin
 thumbnail: /assets/img/posts/2019-10-05-Riazuddin/riazuddin.jpg
 ---

@@ -1,0 +1,21 @@
+{%- comment -%}
+  A link to the same article in the other language.
+
+  Labelled in the language it leads to, the way a language list names each
+  language in itself: someone who wants the Urdu version recognises
+  "اردو میں پڑھیے" whether or not they read the page they are standing on.
+
+  Usage: {% include alternate-language.liquid %}
+{%- endcomment -%}
+{%- if page.alternate_language -%}
+  {%- assign alt = page.alternate_language -%}
+  {%- if alt.lang == 'ur' -%}
+    <p class="alt-language" lang="ur" dir="rtl">
+      <a href="{{ alt.url | relative_url }}">یہ مضمون اردو میں پڑھیے</a>
+    </p>
+  {%- else -%}
+    <p class="alt-language">
+      <a href="{{ alt.url | relative_url }}">Read this article in English</a>
+    </p>
+  {%- endif -%}
+{%- endif -%}

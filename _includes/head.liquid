@@ -70,7 +70,38 @@
   <link rel="shortcut icon" href="{{ site.icon | prepend: '/assets/img/' | relative_url | bust_file_cache}}">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url | bust_css_cache }}">
-<link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+{%- comment -%}
+  A redirect stub canonicalises to the page it sends people to, not to
+  itself. _pages/redirect-riazuddin.md holds the old capitalised slug and
+  meta-refreshes to /blog/2019/riazuddin/, but a self-referencing canonical
+  told search engines the stub was itself the original, while bouncing every
+  visitor somewhere else. page.redirect == true (as on the 404 page) is the
+  theme's "go to the home page" flag rather than a target, so it is left
+  with its own URL.
+{%- endcomment -%}
+{%- assign canonical_url = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- if page.redirect and page.redirect != true -%}
+  {%- if page.redirect contains '://' -%}
+    {%- assign canonical_url = page.redirect -%}
+  {%- else -%}
+    {%- assign canonical_url = page.redirect | absolute_url -%}
+  {%- endif -%}
+{%- endif -%}
+<link rel="canonical" href="{{ canonical_url }}">
+
+{%- comment -%}
+  Language variants of the same article. Without this, two pages telling one
+  story in two languages look to a search engine like two unrelated pages
+  competing; with it, an Urdu search gets the Urdu one and an English search
+  the English one, and what either earns counts toward both. Each page must
+  name itself as well as its counterpart, which is why the self link is here
+  rather than only the alternate.
+{%- endcomment -%}
+{%- if page.alternate_language -%}
+  {%- assign page_lang = page.lang | default: 'en' -%}
+  <link rel="alternate" hreflang="{{ page_lang }}" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <link rel="alternate" hreflang="{{ page.alternate_language.lang }}" href="{{ page.alternate_language.url | absolute_url }}">
+{%- endif -%}
 
 {% if site.enable_darkmode %}
   <!-- Dark Mode -->
