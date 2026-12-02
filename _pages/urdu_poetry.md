@@ -8,7 +8,7 @@ urdu: true
 
 <div class="post urdu-page" dir="rtl" style="text-align: right;">
   <div class="header-bar" style="text-align: center; direction: rtl;">
-    <h1 style="font-family: 'Jameel Noori Nastaleeq', serif; font-size: 3em; color: #b300b3;">
+    <h1 style="font-family: 'Jameel Noori Nastaleeq', serif; font-size: 3em; color: var(--global-theme-color);">
       {{ page.title }}
     </h1>
     <h2 style="font-family: 'Jameel Noori Nastaleeq', serif; font-size: 1.8em;">

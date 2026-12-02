@@ -79,10 +79,13 @@ body .urdu-text,
   font-weight: 500;
 }
 
-.post-meta,
-.post-meta a,
-.byline,
-.byline a {
+/* Scoped to Urdu pages only: unscoped, `direction: rtl` here reversed the
+   reading order of every post-meta line on the site ("8 min read · 2025"
+   rendered as "min read · 2025 8"). */
+.urdu-page .post-meta,
+.urdu-page .post-meta a,
+.urdu-page .byline,
+.urdu-page .byline a {
   font-family: "Jameel Noori Nastaleeq", serif !important;
   direction: rtl;
   text-align: right;
@@ -123,26 +126,28 @@ body .urdu-text,
    ========================================================= */
 
 /* Nastaleeq bold simulation — heavier visual stroke */
+/* Scoped to Urdu containers only: the bare `.markdown-body`/`.post-content`
+   selectors applied Nastaleeq and a hard-coded black stroke to every bold word
+   in every English post, which also made bold text unreadable in dark mode. */
 .urdu-text strong,
 .urdu-text b,
-.markdown-body strong,
-.markdown-body b,
-.post-content strong,
-.post-content b,
 .urdu-poetry strong,
-.urdu-poetry b {
+.urdu-poetry b,
+.urdu-page .post-content strong,
+.urdu-page .post-content b {
   font-family: "Jameel Noori Nastaleeq", serif !important;
   font-weight: 400 !important; /* keep same font weight */
   font-style: normal !important;
-  color: #000;
+  color: inherit;
 
-  /* strong synthetic bold effect */
-  -webkit-text-stroke: 0.6px #000; /* thicker stroke around glyphs */
+  /* strong synthetic bold effect, in the current text colour so it works
+     in both light and dark themes */
+  -webkit-text-stroke: 0.6px currentcolor; /* thicker stroke around glyphs */
   text-shadow:
-    0.4px 0 #000,
-    -0.4px 0 #000,
-    0 0.4px #000,
-    0 -0.4px #000; /* simulate ink spread */
+    0.4px 0 currentcolor,
+    -0.4px 0 currentcolor,
+    0 0.4px currentcolor,
+    0 -0.4px currentcolor; /* simulate ink spread */
   filter: contrast(125%) brightness(90%);
 }
 
