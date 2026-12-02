@@ -18,14 +18,14 @@ ninja.data = [{
           },
         },{id: "nav-publications",
           title: "Publications",
-          description: "Peer-reviewed papers, technical notes, and collaboration publications.",
+          description: "Journal papers, internal technical notes, and collaboration publications.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "A selection of projects showcasing my recent work and interests.",
+          description: "Write-ups and code from my research and teaching.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -46,7 +46,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "Summary of courses taught and instructional roles across multiple institutions.",
+          description: "Courses, labs and short schools I have taught.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
@@ -153,7 +153,19 @@ ninja.data = [{
             window.location.href = "/blog/2019/riazuddin/";
           
         },
-      },{id: "projects-when-spacetime-becomes-countable-causal-sets-and-the-fluctuating-lambda",
+      },{id: "news-new-dune-internal-note-ndlar-2-2-proton-sample-distributions-dune-doc-37081",
+          title: 'New DUNE internal note: NDLAr-2×2 Proton Sample Distributions (DUNE-doc-37081).',
+          description: "",
+          section: "News",},{id: "news-dune-paper-on-the-arxiv-operation-and-performance-of-the-protodune-dual-phase-liquid-argon-tpc",
+          title: 'DUNE paper on the arXiv: Operation and performance of the ProtoDUNE Dual Phase...',
+          description: "",
+          section: "News",},{id: "news-taught-a-five-lecture-course-an-introduction-to-machine-learning-for-physicists-at-the-6th-riazuddin-memorial-school-on-physics-in-faisalabad-notes-slides-and-notebooks-are-online",
+          title: 'Taught a five-lecture course, An Introduction to Machine Learning for Physicists, at the...',
+          description: "",
+          section: "News",},{id: "news-new-dune-internal-note-hadronic-secondary-interaction-systematics-for-the-nd-lar-demonstrator-2-2-with-geant4reweight-dune-doc-38191",
+          title: 'New DUNE internal note: Hadronic Secondary-Interaction Systematics for the ND-LAr Demonstrator (2×2) with...',
+          description: "",
+          section: "News",},{id: "projects-when-spacetime-becomes-countable-causal-sets-and-the-fluctuating-lambda",
           title: 'When Spacetime Becomes Countable: Causal Sets and the Fluctuating Lambda',
           description: "How discreteness, causality, and quantum uncertainty might explain the ever-changing cosmological constant.",
           section: "Projects",handler: () => {
