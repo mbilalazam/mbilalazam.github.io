@@ -210,7 +210,15 @@ body .urdu-text,
   direction: rtl;
   text-align: center;
   font-family: "Jameel Noori Nastaleeq", serif !important;
-  font-size: clamp(2rem, 1.3rem + 2.8vw, 3rem);
+  /* The inner calc() is load-bearing: do not "simplify" it away.
+     Written as clamp(2rem, 1.3rem + 2.8vw, 3rem), the minifier strips the
+     spaces to 1.3rem+2.8vw, and a CSS math function requires whitespace
+     around a binary + or - -- without it the parser reads +2.8vw as a
+     signed value and discards the whole declaration. The title then fell
+     back to font-size: inherit from _includes/urdu-style.liquid and
+     rendered at 16px, smaller than its own byline. Wrapped in calc() the
+     minifier unwraps the calc but keeps the spaces, which parses. */
+  font-size: clamp(2rem, calc(1.3rem + 2.8vw), 3rem);
   line-height: 1.9;
   font-weight: 500;
   margin-bottom: 0.5rem;
@@ -302,10 +310,26 @@ body .urdu-text,
 
 /* The Urdu half of the two-language link. This one renders on an English
    page, so it sits outside every .urdu-page scope above and needs the
-   Nastaleeq face named here. */
+   Nastaleeq face named here.
+
+   1.6rem against the 0.9rem of its English counterpart is not an
+   inconsistency. Nastaleeq draws roughly half the visual height of a
+   Latin face at the same font-size, so matching the number would have
+   made this line half as legible -- at 1.1rem it rendered about eight
+   pixels of visible glyph and was easy to miss entirely on the English
+   article. The two lines are matched by how they read, not by their
+   declared size. */
 .alt-language[lang="ur"],
 .alt-language[lang="ur"] a {
   font-family: "Jameel Noori Nastaleeq", serif !important;
-  font-size: 1.1rem;
-  line-height: 2;
+  font-size: 1.6rem;
+  line-height: 1.9;
+}
+
+/* The banner sits at the start edge of the text column: the left on an
+   English page, and therefore the right on an Urdu one. Left-aligned
+   under a centred Urdu header it pointed against the page. */
+.urdu-page .alt-language {
+  direction: rtl;
+  text-align: right;
 }
