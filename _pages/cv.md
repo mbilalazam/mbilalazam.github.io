@@ -6,6 +6,16 @@ description: A summary — the PDF has the full record.
 nav: true
 nav_order: 5
 
+# The link row below is styled in _styles rather than with the
+# .container-links / .btncv classes from _sass/_cv.scss, for two reasons:
+# .container-links has no layout rule at all, so its block-level children
+# stacked one per line; and main.css is served with a constant cache-buster
+# (?d41d8cd98f00b204e9800998ecf8427e is the md5 of an empty string, because
+# bust_file_cache cannot read assets/css/main.css -- it is generated from
+# main.scss and does not exist in source), so a returning visitor can be
+# served a main.css from any earlier build. An inline style block, which
+# purgecss also leaves alone, has neither problem.
+#
 # Hand-written rather than rendered from assets/json/resume.json: this page is a
 # one-screen summary now, and sends readers to /publications/, /teaching/ and the
 # PDF for the complete record. assets/json/resume.json and _data/cv.yml are no
@@ -44,6 +54,31 @@ _styles: >
       margin-bottom: 0;
     }
   }
+  .cv-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+  .cv-links > a {
+    color: var(--global-text-color);
+    border: 1px solid var(--global-text-color);
+    border-radius: 0.125rem;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.7rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .cv-links > a:hover,
+  .cv-links > a:focus {
+    color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+    text-decoration: none;
+  }
   .cv-note {
     font-size: 0.8rem;
     color: var(--global-text-color-light);
@@ -79,15 +114,15 @@ _styles: >
       <dt>Languages</dt>
       <dd>Punjabi (mother tongue) · Urdu (native) · English (fluent)</dd>
     </dl>
-    <div class="container-links mt-3">
-      <div class="container-link-button"><a href="/assets/pdf/bilal_cv.pdf" target="_blank" class="btncv z-depth-0">Full CV (PDF)</a></div>
-      <div class="container-link-button"><a href="https://orcid.org/0000-0002-0272-8287" target="_blank" class="btncv z-depth-0">ORCID</a></div>
-      <div class="container-link-button"><a href="https://inspirehep.net/authors/2047024/" target="_blank" class="btncv z-depth-0">INSPIRE-HEP</a></div>
-      <div class="container-link-button"><a href="https://scholar.google.com/citations?user=WfHM6RIAAAAJ&hl=en" target="_blank" class="btncv z-depth-0">Google Scholar</a></div>
-      <div class="container-link-button"><a href="https://www.anl.gov/profile/muhammad-bilal-azam" target="_blank" class="btncv z-depth-0">Argonne Profile</a></div>
-      <div class="container-link-button"><a href="https://www.linkedin.com/in/muhammad-bilal-azam-8844ab137/" target="_blank" class="btncv z-depth-0">LinkedIn</a></div>
-      <div class="container-link-button"><a href="https://github.com/mbilalazam" target="_blank" class="btncv z-depth-0">GitHub</a></div>
-      <div class="container-link-button"><a href="https://github.com/teckyonAI" target="_blank" class="btncv z-depth-0">Teckyon AI</a></div>
+    <div class="cv-links">
+      <a href="/assets/pdf/bilal_cv.pdf" target="_blank">Full CV (PDF)</a>
+      <a href="https://orcid.org/0000-0002-0272-8287" target="_blank">ORCID</a>
+      <a href="https://inspirehep.net/authors/2047024/" target="_blank">INSPIRE-HEP</a>
+      <a href="https://scholar.google.com/citations?user=WfHM6RIAAAAJ&hl=en" target="_blank">Google Scholar</a>
+      <a href="https://www.anl.gov/profile/muhammad-bilal-azam" target="_blank">Argonne Profile</a>
+      <a href="https://www.linkedin.com/in/muhammad-bilal-azam-8844ab137/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/mbilalazam" target="_blank">GitHub</a>
+      <a href="https://github.com/teckyonAI" target="_blank">Teckyon AI</a>
     </div>
     <p class="cv-note">PDF last updated August 2026.</p>
   </div>
