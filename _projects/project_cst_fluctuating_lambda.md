@@ -53,7 +53,7 @@ Today, what he once saw as an aesthetic flaw has become one of the pillars of ou
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
     {% include figure.liquid 
-       path="assets/img/project_cst_fluctuating_lambda/ch_04_einstein_lambda_blackboard_vintage.jpg"
+       path="assets/img/project_cst_fluctuating_lambda/ch_04_einstein_lambda_blackboard_vintage.png"
        title="Einstein writing his field equations, with the cosmological constant term ($\Lambda$) faintly highlighted."
        alt="Illustration of Einstein at a blackboard writing his field equations, with the cosmological constant term highlighted"
        class="img-fluid rounded z-depth-1" %}
