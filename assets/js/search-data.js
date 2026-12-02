@@ -550,11 +550,6 @@ ninja.data = [{
           description: "ڈاکٹر ریاض الدین — پاکستان کے عظیم سائنسدان، نظری طبیعیات کے ماہر اور ڈاکٹر عبدالسلام کے شاگردِ رشید کا تفصیلی تعارف۔",
           section: "Urdu_posts",handler: () => {
               window.location.href = "/urdu/blogs/urdu-riazuddin/";
-            },},{id: "urdu_posts-میری-پہلی-اردو-تحریر",
-          title: 'میری پہلی اردو تحریر',
-          description: "",
-          section: "Urdu_posts",handler: () => {
-              window.location.href = "/urdu/blogs/urdu-sample/";
             },},{
         id: 'social-email',
         title: 'email',
