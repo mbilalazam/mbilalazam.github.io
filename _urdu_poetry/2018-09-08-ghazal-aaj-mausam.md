@@ -3,7 +3,9 @@ layout: post
 title: "آج موسم بھی عجب موسم ہے"
 author: "محمد بلال اعظم"
 date: 2018-09-08
-slug: ghazal-aaj-mausam
+slug: aaj-mausam
+form: ghazal
+permalink: /urdu/poetry/ghazal/aaj-mausam/
 lang: ur
 ---
 

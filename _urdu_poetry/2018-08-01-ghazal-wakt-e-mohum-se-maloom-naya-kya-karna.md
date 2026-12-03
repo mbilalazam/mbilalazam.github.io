@@ -3,7 +3,9 @@ layout: post
 title: "وقتِ موہوم سے معلوم نیا کیا کرنا"
 author: "محمد بلال اعظم"
 date: 2018-08-01
-slug: ghazal-wakt-e-mohum-se-maloom-naya-kya-karna
+slug: waqt-e-mauhoom-se-maloom-naya-kya-karna
+form: ghazal
+permalink: /urdu/poetry/ghazal/waqt-e-mauhoom-se-maloom-naya-kya-karna/
 lang: ur
 ---
 

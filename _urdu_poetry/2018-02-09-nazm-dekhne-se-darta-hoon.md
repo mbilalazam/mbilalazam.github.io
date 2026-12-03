@@ -4,7 +4,9 @@ title: "دیکھنے سے ڈرتا ہوں"
 subtitle: "(مجید امجد لائبریری میں)"
 author: "محمد بلال اعظم"
 date: 2018-02-09
-slug: nazm-dekhne-se-darta-hoon
+slug: dekhne-se-darta-hoon
+form: nazm
+permalink: /urdu/poetry/nazm/dekhne-se-darta-hoon/
 lang: ur
 ---
 

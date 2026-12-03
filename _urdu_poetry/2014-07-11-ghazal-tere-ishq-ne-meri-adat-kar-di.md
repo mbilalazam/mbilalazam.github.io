@@ -3,7 +3,9 @@ layout: post
 title: "میں نے بھی سوچ لیا تھا، نہیں ملنا اُس سے"
 author: "محمد بلال اعظم"
 date: 2014-07-11
-slug: ghazal-tere-ishq-ne-meri-adat-kar-di
+slug: main-ne-bhi-soch-liya-tha
+form: ghazal
+permalink: /urdu/poetry/ghazal/main-ne-bhi-soch-liya-tha/
 lang: ur
 ---
 

@@ -3,7 +3,9 @@ layout: post
 title: "اب تو ہر سمت فرشتے نظر آتے ہیں مجھے"
 author: "محمد بلال اعظم"
 date: 2020-05-06
-slug: ghazal-ab-to-har-simt
+slug: ab-to-har-simt
+form: ghazal
+permalink: /urdu/poetry/ghazal/ab-to-har-simt/
 lang: ur
 ---
 

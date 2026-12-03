@@ -3,7 +3,9 @@ layout: post
 title: "یوں تو وہ ساتھ ساتھ ہے میرے"
 author: "محمد بلال اعظم"
 date: 2014-04-09
-slug: ghazal-yoon-to-wo-sath-sath-hai-mere
+slug: yoon-to-wo-saath-saath-hai-mere
+form: ghazal
+permalink: /urdu/poetry/ghazal/yoon-to-wo-saath-saath-hai-mere/
 lang: ur
 ---
 

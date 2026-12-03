@@ -3,7 +3,9 @@ layout: post
 title: "یزیدِ وقت نے جب بھی فجورِ عام کیا"
 author: "محمد بلال اعظم"
 date: 2016-08-15
-slug: ghazal-karbala-hum-ne
+slug: yazeed-e-waqt-ne-jab-bhi
+form: ghazal
+permalink: /urdu/poetry/ghazal/yazeed-e-waqt-ne-jab-bhi/
 lang: ur
 ---
 

@@ -3,7 +3,9 @@ layout: post
 title: "جان تیری، جہان تیرا ہے"
 author: "محمد بلال اعظم"
 date: 2013-11-03
-slug: ghazal-jaan-teri-jahaan-tera
+slug: jaan-teri-jahaan-tera
+form: ghazal
+permalink: /urdu/poetry/ghazal/jaan-teri-jahaan-tera/
 lang: ur
 ---
 

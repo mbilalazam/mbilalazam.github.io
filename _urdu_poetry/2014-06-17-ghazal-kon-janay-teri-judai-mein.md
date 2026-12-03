@@ -3,7 +3,9 @@ layout: post
 title: "کون جانے تری جدائی میں"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-kon-janay-teri-judai-mein
+slug: kaun-jaane-teri-judai-mein
+form: ghazal
+permalink: /urdu/poetry/ghazal/kaun-jaane-teri-judai-mein/
 lang: ur
 ---
 

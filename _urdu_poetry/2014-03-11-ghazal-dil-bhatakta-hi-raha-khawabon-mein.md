@@ -3,7 +3,9 @@ layout: post
 title: "دل بھٹکتا ہی رہا خوابوں میں کیا جانے کہاں"
 author: "محمد بلال اعظم"
 date: 2014-03-11
-slug: ghazal-dil-bhatakta-hi-raha-khawabon-mein
+slug: dil-bhatakta-hi-raha-khwabon-mein
+form: ghazal
+permalink: /urdu/poetry/ghazal/dil-bhatakta-hi-raha-khwabon-mein/
 lang: ur
 ---
 

@@ -3,7 +3,9 @@ layout: post
 title: "سوکھا ہوا جنگل ہوں، مجھے آگ لگا دو"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-sookha-hua-jangal-hoon
+slug: sookha-hua-jangal-hoon
+form: ghazal
+permalink: /urdu/poetry/ghazal/sookha-hua-jangal-hoon/
 lang: ur
 ---
 

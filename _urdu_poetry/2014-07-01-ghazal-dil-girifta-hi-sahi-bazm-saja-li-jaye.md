@@ -3,7 +3,9 @@ layout: post
 title: "دل گرفتہ ہی سہی، بزم سجا لی جائے"
 author: "محمد بلال اعظم"
 date: 2014-07-01
-slug: ghazal-dil-girifta-hi-sahi-bazm-saja-li-jaye
+slug: dil-girifta-hi-sahi-bazm-saja-li-jaye
+form: ghazal
+permalink: /urdu/poetry/ghazal/dil-girifta-hi-sahi-bazm-saja-li-jaye/
 lang: ur
 ---
 

@@ -403,3 +403,106 @@ body .urdu-text,
   direction: rtl;
   text-align: right;
 }
+
+/* =========================================================
+   /urdu/poetry/ — one column per form
+   =========================================================
+
+   The page was a single list of 69 poems with a date under each, which
+   ran to roughly eight screens and gave no sense of what was in it. The
+   poems are now grouped by form -- حمد و نعت, نظمیں, غزلیں -- in a
+   column each, title only.
+
+   حمد و نعت takes a row of its own across the top, the way the opening
+   section of a divan does, and نظمیں and غزلیں share the row below it.
+   In right-to-left flow the first of those two lands on the right, so
+   they read نظمیں then غزلیں from the right. */
+
+.poetry-columns {
+  direction: rtl;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin: 1.5rem 0 2rem;
+  align-items: start;
+}
+
+.poetry-column-full {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 640px) {
+  .poetry-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.poetry-column {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  overflow: hidden;
+
+  h2 {
+    font-family: "Jameel Noori Nastaleeq", serif !important;
+    direction: rtl;
+    text-align: center;
+    font-size: 1.6rem;
+    line-height: 2;
+    font-weight: 500;
+    margin: 0;
+    padding: 0.35rem 1rem;
+    background-color: var(--global-code-bg-color);
+    border-bottom: 1px solid var(--global-divider-color);
+    color: var(--global-text-color);
+  }
+
+  ol {
+    counter-reset: poem;
+    list-style: none;
+    margin: 0;
+    padding: 0.6rem 0;
+  }
+
+  li {
+    counter-increment: poem;
+    display: flex;
+    gap: 0.6rem;
+    font-family: "Jameel Noori Nastaleeq", serif !important;
+    font-size: 1.35rem;
+    line-height: 2.1;
+    padding: 0.1rem 1rem;
+  }
+
+  /* The marker is drawn here rather than left to list-style so it can be
+     muted and held to a fixed width, which keeps the titles aligned down
+     the column however many digits the number has. */
+  li::before {
+    content: counter(poem) ".";
+    flex: none;
+    min-width: 1.7rem;
+    text-align: left;
+    color: var(--global-text-color-light);
+  }
+
+  li a {
+    color: var(--global-text-color);
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  .poetry-empty {
+    font-family: "Jameel Noori Nastaleeq", serif !important;
+    direction: rtl;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 2;
+    color: var(--global-text-color-light);
+    margin: 0;
+    padding: 1rem;
+  }
+}

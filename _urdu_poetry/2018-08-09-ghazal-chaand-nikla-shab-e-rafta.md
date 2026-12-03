@@ -3,7 +3,9 @@ layout: post
 title: "چاند نکلا شبِ رفتہ، نہ ستارے نکلے"
 author: "محمد بلال اعظم"
 date: 2018-08-09
-slug: ghazal-chaand-nikla-shab-e-rafta
+slug: chaand-nikla-shab-e-rafta
+form: ghazal
+permalink: /urdu/poetry/ghazal/chaand-nikla-shab-e-rafta/
 lang: ur
 ---
 

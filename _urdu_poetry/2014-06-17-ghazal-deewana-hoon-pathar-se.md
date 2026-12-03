@@ -3,7 +3,9 @@ layout: post
 title: "دیوانہ ہوں، پتھر سے وفا مانگ رہا ہوں"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-deewana-hoon-pathar-se
+slug: deewana-hoon-pathar-se
+form: ghazal
+permalink: /urdu/poetry/ghazal/deewana-hoon-pathar-se/
 lang: ur
 ---
 

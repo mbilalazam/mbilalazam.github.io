@@ -3,7 +3,9 @@ layout: post
 title: "جب بھی چاہا، انہیں لے جائے گا"
 author: "محمد بلال اعظم"
 date: 2015-06-09
-slug: ghazal-jab-bhi-chaha-unhain-le-jayega
+slug: jab-bhi-chaha-unhein-le-jayega
+form: ghazal
+permalink: /urdu/poetry/ghazal/jab-bhi-chaha-unhein-le-jayega/
 lang: ur
 ---
 

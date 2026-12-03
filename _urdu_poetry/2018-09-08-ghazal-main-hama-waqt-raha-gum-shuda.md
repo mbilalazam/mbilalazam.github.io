@@ -3,7 +3,9 @@ layout: post
 title: "میں ہمہ وقت رہا گم شدہ اپنے جنوں میں"
 author: "محمد بلال اعظم"
 date: 2018-09-08
-slug: ghazal-main-hama-waqt-raha-gum-shuda
+slug: main-hama-waqt-raha-gum-shuda
+form: ghazal
+permalink: /urdu/poetry/ghazal/main-hama-waqt-raha-gum-shuda/
 lang: ur
 ---
 

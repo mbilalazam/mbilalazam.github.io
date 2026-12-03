@@ -3,7 +3,9 @@ layout: post
 title: "نے دوست ملے ہم کو، نہ اغیار مکمل"
 author: "محمد بلال اعظم"
 date: 2015-05-05
-slug: ghazal-ne-dost-mile-humko-na-aghyar-mukammal
+slug: ne-dost-mile-humko-na-aghyar-mukammal
+form: ghazal
+permalink: /urdu/poetry/ghazal/ne-dost-mile-humko-na-aghyar-mukammal/
 lang: ur
 ---
 

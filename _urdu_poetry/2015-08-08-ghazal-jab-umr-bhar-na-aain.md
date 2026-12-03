@@ -3,7 +3,9 @@ layout: post
 title: "جب عمر بھر نہ آئیں نبھانی محبتیں"
 author: "محمد بلال اعظم"
 date: 2015-08-08
-slug: ghazal-jab-umr-bhar-na-aain
+slug: jab-umr-bhar-na-aayein
+form: ghazal
+permalink: /urdu/poetry/ghazal/jab-umr-bhar-na-aayein/
 lang: ur
 ---
 

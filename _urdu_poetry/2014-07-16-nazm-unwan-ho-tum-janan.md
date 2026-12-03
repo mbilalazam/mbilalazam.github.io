@@ -3,7 +3,9 @@ layout: post
 title: "عنوان ہو تم جاناں"
 author: "محمد بلال اعظم"
 date: 2014-07-16
-slug: nazm-unwan-ho-tum-janan
+slug: unwan-ho-tum-janan
+form: nazm
+permalink: /urdu/poetry/nazm/unwan-ho-tum-janan/
 lang: ur
 ---
 

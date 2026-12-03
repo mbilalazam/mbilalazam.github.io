@@ -3,7 +3,9 @@ layout: post
 title: "یہ دھوپ چھاؤں سی گردش جو روزگار میں ہے"
 author: "محمد بلال اعظم"
 date: 2017-03-03
-slug: ghazal-ye-dhoop-chhaon-si-gardish
+slug: ye-dhoop-chhaon-si-gardish
+form: ghazal
+permalink: /urdu/poetry/ghazal/ye-dhoop-chhaon-si-gardish/
 lang: ur
 ---
 

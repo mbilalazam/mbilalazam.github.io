@@ -3,7 +3,9 @@ layout: post
 title: "روز ملنے سے تجھے، دل کو سکوں ملتا ہے"
 author: "محمد بلال اعظم"
 date: 2015-08-15
-slug: ghazal-roz-milne-se-tujhe
+slug: roz-milne-se-tujhe
+form: ghazal
+permalink: /urdu/poetry/ghazal/roz-milne-se-tujhe/
 lang: ur
 ---
 

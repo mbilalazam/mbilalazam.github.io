@@ -3,7 +3,9 @@ layout: post
 title: "پھولوں کو مسل ڈالو"
 author: "محمد بلال اعظم"
 date: 2014-07-16
-slug: nazm-phoolon-ko-masal-dalo
+slug: phoolon-ko-masal-dalo
+form: nazm
+permalink: /urdu/poetry/nazm/phoolon-ko-masal-dalo/
 lang: ur
 ---
 

@@ -3,7 +3,9 @@ layout: post
 title: "جن کے انداز تھے ساون کی گھٹاؤں والے"
 author: "محمد بلال اعظم"
 date: 2014-04-13
-slug: ghazal-jin-ke-andaz-the
+slug: jin-ke-andaz-the
+form: ghazal
+permalink: /urdu/poetry/ghazal/jin-ke-andaz-the/
 lang: ur
 ---
 

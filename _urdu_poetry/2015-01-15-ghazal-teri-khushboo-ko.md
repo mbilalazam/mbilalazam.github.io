@@ -3,7 +3,9 @@ layout: post
 title: "تیری خوشبو کو بھی زنجیر نہیں کر سکتا"
 author: "محمد بلال اعظم"
 date: 2015-01-15
-slug: ghazal-teri-khushboo-ko
+slug: teri-khushboo-ko
+form: ghazal
+permalink: /urdu/poetry/ghazal/teri-khushboo-ko/
 lang: ur
 ---
 

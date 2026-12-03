@@ -3,7 +3,9 @@ layout: post
 title: "چراغ لے کے نکلنا یا شب بسر کرنا"
 author: "محمد بلال اعظم"
 date: 2020-04-01
-slug: ghazal-chiragh-le-ke-nikalna
+slug: chiragh-le-ke-nikalna
+form: ghazal
+permalink: /urdu/poetry/ghazal/chiragh-le-ke-nikalna/
 lang: ur
 ---
 

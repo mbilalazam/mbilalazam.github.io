@@ -3,7 +3,9 @@ layout: post
 title: "یوں ہی سہی"
 author: "محمد بلال اعظم"
 date: 2014-10-31
-slug: nazm-yoon-hi-sahi
+slug: yoon-hi-sahi
+form: nazm
+permalink: /urdu/poetry/nazm/yoon-hi-sahi/
 lang: ur
 ---
 

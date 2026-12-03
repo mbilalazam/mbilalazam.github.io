@@ -3,7 +3,9 @@ layout: post
 title: "اُس کے ہاتھوں میں بھی تیشہ نہ رہا میرے بعد"
 author: "محمد بلال اعظم"
 date: 2016-02-19
-slug: ghazal-us-ke-hathon-mein
+slug: us-ke-haathon-mein
+form: ghazal
+permalink: /urdu/poetry/ghazal/us-ke-haathon-mein/
 lang: ur
 ---
 

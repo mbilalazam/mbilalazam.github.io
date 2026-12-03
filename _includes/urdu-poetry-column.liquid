@@ -1,0 +1,29 @@
+{%- comment -%}
+  One form's column on /urdu/poetry/.
+
+  Parameters:
+    heading  the Urdu name of the form ("غزلیں")
+    poems    the documents in that form, already sorted
+    empty    what to say when there are none yet
+    full     true for a column that spans the whole grid row
+
+  Numbering runs oldest first and is drawn by a CSS counter rather than
+  the browser's list marker, so the number can be set apart from the
+  title. The order is deliberate: numbering the newest first would
+  renumber every poem in the column each time one is added, so a number
+  quoted anywhere would go stale.
+{%- endcomment -%}
+<section class="poetry-column{% if include.full %} poetry-column-full{% endif %}">
+  <h2 lang="ur" dir="rtl">{{ include.heading }}</h2>
+  {%- if include.poems.size > 0 -%}
+    <ol lang="ur" dir="rtl">
+      {%- for poem in include.poems -%}
+        <li>
+          <a href="{{ poem.url | relative_url }}">{{ poem.title }}</a>
+        </li>
+      {%- endfor -%}
+    </ol>
+  {%- else -%}
+    <p class="poetry-empty" lang="ur" dir="rtl">{{ include.empty }}</p>
+  {%- endif -%}
+</section>

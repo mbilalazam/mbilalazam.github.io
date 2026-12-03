@@ -3,7 +3,9 @@ layout: post
 title: "اس بار سمندر کا کنارہ بھی نہیں تھا"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-is-baar-samandar
+slug: is-baar-samandar
+form: ghazal
+permalink: /urdu/poetry/ghazal/is-baar-samandar/
 lang: ur
 ---
 

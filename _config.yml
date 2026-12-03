@@ -172,6 +172,12 @@ collections:
     permalink: /urdu/blogs/:title/
   urdu_poetry:
     output: true
+    # Fallback only. Each poem sets its own permalink in front matter,
+    # /urdu/poetry/:form/:slug/ -- ghazal, nazm, hamd or naat -- because a
+    # collection permalink has no placeholder for a front-matter key and
+    # so cannot express the form. A new poem needs both `form:` and
+    # `permalink:`; without them it lands here, at the flat path the
+    # stubs under _pages/redirects/urdu-poetry/ exist to retire.
     permalink: /urdu/poetry/:title/
 
 # -----------------------------------------------------------------------------

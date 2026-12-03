@@ -3,7 +3,9 @@ layout: post
 title: "اب ہے تعبیر کے دھوکے میں سرابوں کا سفر"
 author: "محمد بلال اعظم"
 date: 2020-07-05
-slug: ghazal-ab-hai-tabeer
+slug: ab-hai-tabeer
+form: ghazal
+permalink: /urdu/poetry/ghazal/ab-hai-tabeer/
 lang: ur
 ---
 

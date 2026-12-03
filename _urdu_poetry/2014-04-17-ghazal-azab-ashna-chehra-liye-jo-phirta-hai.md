@@ -3,7 +3,9 @@ layout: post
 title: "عذاب آشنا چہرہ لئے جو پھرتا ہے"
 author: "محمد بلال اعظم"
 date: 2014-04-17
-slug: ghazal-azab-ashna-chehra-liye-jo-phirta-hai
+slug: azab-ashna-chehra-liye-jo-phirta-hai
+form: ghazal
+permalink: /urdu/poetry/ghazal/azab-ashna-chehra-liye-jo-phirta-hai/
 lang: ur
 ---
 

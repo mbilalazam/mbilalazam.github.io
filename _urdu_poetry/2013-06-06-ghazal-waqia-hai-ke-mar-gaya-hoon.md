@@ -3,7 +3,9 @@ layout: post
 title: "واقعہ ہے کہ مر گیا ہوں میں"
 author: "محمد بلال اعظم"
 date: 2013-06-06
-slug: ghazal-waqia-hai-ke-mar-gaya-hoon
+slug: waqia-hai-ke-mar-gaya-hoon
+form: ghazal
+permalink: /urdu/poetry/ghazal/waqia-hai-ke-mar-gaya-hoon/
 lang: ur
 ---
 

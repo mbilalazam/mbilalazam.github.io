@@ -3,7 +3,9 @@ layout: post
 title: "موت جب ہاتھ مَلا کرتی ہے"
 author: "محمد بلال اعظم"
 date: 2016-02-18
-slug: ghazal-maut-jab-haath-mila-karti-hai
+slug: maut-jab-haath-mala-karti-hai
+form: ghazal
+permalink: /urdu/poetry/ghazal/maut-jab-haath-mala-karti-hai/
 lang: ur
 ---
 

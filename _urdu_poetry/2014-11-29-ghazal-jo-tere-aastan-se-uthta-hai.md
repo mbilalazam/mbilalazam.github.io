@@ -3,7 +3,9 @@ layout: post
 title: "جو ترے آستاں سے اٹھتا ہے"
 author: "محمد بلال اعظم"
 date: 2014-11-29
-slug: ghazal-jo-tere-aastan-se-uthta-hai
+slug: jo-tere-aastan-se-uthta-hai
+form: ghazal
+permalink: /urdu/poetry/ghazal/jo-tere-aastan-se-uthta-hai/
 lang: ur
 ---
 

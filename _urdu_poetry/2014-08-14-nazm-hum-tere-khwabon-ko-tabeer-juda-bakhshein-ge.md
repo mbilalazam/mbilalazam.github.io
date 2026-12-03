@@ -3,7 +3,9 @@ layout: post
 title: "ہم ترے خوابوں کو تعبیر جدا بخشیں گے"
 author: "محمد بلال اعظم"
 date: 2014-08-14
-slug: nazm-hum-tere-khwabon-ko-tabeer-juda-bakhshein-ge
+slug: hum-tere-khwabon-ko-tabeer-juda-bakhshein-ge
+form: nazm
+permalink: /urdu/poetry/nazm/hum-tere-khwabon-ko-tabeer-juda-bakhshein-ge/
 lang: ur
 ---
 

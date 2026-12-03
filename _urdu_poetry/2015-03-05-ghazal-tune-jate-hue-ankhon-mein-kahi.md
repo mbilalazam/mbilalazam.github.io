@@ -3,7 +3,9 @@ layout: post
 title: "وقتِ رخصت تھی گھٹن دل میں، نمی آنکھوں میں"
 author: "محمد بلال اعظم"
 date: 2015-03-05
-slug: ghazal-tune-jate-hue-ankhon-mein-kahi
+slug: waqt-e-rukhsat-thi-ghutan-dil-mein
+form: ghazal
+permalink: /urdu/poetry/ghazal/waqt-e-rukhsat-thi-ghutan-dil-mein/
 lang: ur
 ---
 

@@ -3,7 +3,9 @@ layout: post
 title: "ان جاگتی آنکھوں نے دیکھا، اک خواب سنہرے موسم کا"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-in-jagti-ankhon-ne-dekha
+slug: in-jaagti-aankhon-ne-dekha
+form: ghazal
+permalink: /urdu/poetry/ghazal/in-jaagti-aankhon-ne-dekha/
 lang: ur
 ---
 

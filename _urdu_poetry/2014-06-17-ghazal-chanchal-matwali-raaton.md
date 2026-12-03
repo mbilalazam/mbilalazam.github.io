@@ -3,7 +3,9 @@ layout: post
 title: "چنچل متوالی راتوں میں، مَیں یاد آؤں گا"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-chanchal-matwali-raaton
+slug: chanchal-matwali-raaton
+form: ghazal
+permalink: /urdu/poetry/ghazal/chanchal-matwali-raaton/
 lang: ur
 ---
 

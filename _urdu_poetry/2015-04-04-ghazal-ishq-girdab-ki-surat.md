@@ -3,7 +3,9 @@ layout: post
 title: "عشق گرداب کی صورت ہے سہارے واجب"
 author: "محمد بلال اعظم"
 date: 2015-04-04
-slug: ghazal-ishq-girdab-ki-surat
+slug: ishq-girdab-ki-surat
+form: ghazal
+permalink: /urdu/poetry/ghazal/ishq-girdab-ki-surat/
 lang: ur
 ---
 

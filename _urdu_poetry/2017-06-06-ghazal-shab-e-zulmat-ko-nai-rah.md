@@ -3,7 +3,9 @@ layout: post
 title: "شبِ ظلمت کو نئی راہ دکھاتے ہوئے آئے"
 author: "محمد بلال اعظم"
 date: 2017-06-06
-slug: ghazal-shab-e-zulmat-ko-nai-rah
+slug: shab-e-zulmat-ko-nayi-raah
+form: ghazal
+permalink: /urdu/poetry/ghazal/shab-e-zulmat-ko-nayi-raah/
 lang: ur
 ---
 

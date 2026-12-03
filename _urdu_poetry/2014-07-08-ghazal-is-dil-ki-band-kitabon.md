@@ -3,7 +3,9 @@ layout: post
 title: "اس دل کی بند کتابوں میں، کوئی شخص تمہارے بعد نہیں"
 author: "محمد بلال اعظم"
 date: 2014-07-08
-slug: ghazal-is-dil-ki-band-kitabon
+slug: is-dil-ki-band-kitabon
+form: ghazal
+permalink: /urdu/poetry/ghazal/is-dil-ki-band-kitabon/
 lang: ur
 ---
 

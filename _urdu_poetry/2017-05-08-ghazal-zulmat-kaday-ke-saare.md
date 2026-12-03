@@ -3,7 +3,9 @@ layout: post
 title: "ظلمت کدے کے سارے خداؤں کے فیصلے"
 author: "محمد بلال اعظم"
 date: 2017-05-08
-slug: ghazal-zulmat-kaday-ke-saare
+slug: zulmat-kade-ke-saare
+form: ghazal
+permalink: /urdu/poetry/ghazal/zulmat-kade-ke-saare/
 lang: ur
 ---
 

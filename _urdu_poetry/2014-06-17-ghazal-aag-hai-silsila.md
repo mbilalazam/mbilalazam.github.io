@@ -3,7 +3,9 @@ layout: post
 title: "آگ ہے سلسلہ محبت کا"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-aag-hai-silsila
+slug: aag-hai-silsila
+form: ghazal
+permalink: /urdu/poetry/ghazal/aag-hai-silsila/
 lang: ur
 ---
 

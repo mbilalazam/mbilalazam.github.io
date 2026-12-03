@@ -3,7 +3,9 @@ layout: post
 title: "راز ہوں راز ہی رہنا ہے مجھے"
 author: "محمد بلال اعظم"
 date: 2020-06-06
-slug: ghazal-raaz-hoon-raaz-hi-rehna
+slug: raaz-hoon-raaz-hi-rehna
+form: ghazal
+permalink: /urdu/poetry/ghazal/raaz-hoon-raaz-hi-rehna/
 lang: ur
 ---
 

@@ -3,7 +3,9 @@ layout: post
 title: "عمر بھر ہاتھ نہ امروز نہ فردا آیا"
 author: "محمد بلال اعظم"
 date: 2018-08-08
-slug: ghazal-umr-bhar-hath-na-aaya
+slug: umr-bhar-haath-na-aaya
+form: ghazal
+permalink: /urdu/poetry/ghazal/umr-bhar-haath-na-aaya/
 lang: ur
 ---
 

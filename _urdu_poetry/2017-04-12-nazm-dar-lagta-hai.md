@@ -4,7 +4,9 @@ title: "ڈر لگتا ہے۔۔۔"
 subtitle: "(آرمی پبلک پشاور کے شہید طلباء کے نام)"
 author: "محمد بلال اعظم"
 date: 2017-04-12
-slug: nazm-dar-lagta-hai
+slug: dar-lagta-hai
+form: nazm
+permalink: /urdu/poetry/nazm/dar-lagta-hai/
 lang: ur
 ---
 

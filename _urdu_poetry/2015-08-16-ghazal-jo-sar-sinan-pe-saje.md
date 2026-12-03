@@ -3,7 +3,9 @@ layout: post
 title: "جو سر سناں پہ سجے، وہ جھکاؤ چاہتے ہیں"
 author: "محمد بلال اعظم"
 date: 2015-08-16
-slug: ghazal-jo-sar-sinan-pe-saje
+slug: jo-sar-sinan-pe-saje
+form: ghazal
+permalink: /urdu/poetry/ghazal/jo-sar-sinan-pe-saje/
 lang: ur
 ---
 

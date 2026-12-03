@@ -3,7 +3,9 @@ layout: post
 title: "ایک جگنو ہے کہ منزل کے حوالے مانگے"
 author: "محمد بلال اعظم"
 date: 2014-02-01
-slug: ghazal-aik-jugnu-hai
+slug: aik-jugnu-hai
+form: ghazal
+permalink: /urdu/poetry/ghazal/aik-jugnu-hai/
 lang: ur
 ---
 

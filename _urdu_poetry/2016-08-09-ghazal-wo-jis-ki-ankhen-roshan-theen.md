@@ -3,7 +3,9 @@ layout: post
 title: "وہ جس کی آنکھیں روشن تھیں، وہ جس کا چہرہ سندر تھا"
 author: "محمد بلال اعظم"
 date: 2016-08-09
-slug: ghazal-wo-jis-ki-ankhen-roshan-theen
+slug: wo-jis-ki-aankhen-roshan-theen
+form: ghazal
+permalink: /urdu/poetry/ghazal/wo-jis-ki-aankhen-roshan-theen/
 lang: ur
 ---
 

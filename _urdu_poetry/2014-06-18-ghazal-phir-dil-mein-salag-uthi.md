@@ -3,7 +3,9 @@ layout: post
 title: "پھر دل میں سلگ اٹھی زنجیر کی خواہش"
 author: "محمد بلال اعظم"
 date: 2014-06-18
-slug: ghazal-phir-dil-mein-salag-uthi
+slug: phir-dil-mein-sulag-uthi
+form: ghazal
+permalink: /urdu/poetry/ghazal/phir-dil-mein-sulag-uthi/
 lang: ur
 ---
 

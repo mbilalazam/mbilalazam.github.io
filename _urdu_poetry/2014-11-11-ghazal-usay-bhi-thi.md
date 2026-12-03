@@ -3,7 +3,9 @@ layout: post
 title: "ضدی بلا کا تھا وہ، شکایت اُسے بھی تھی"
 author: "محمد بلال اعظم"
 date: 2014-11-11
-slug: ghazal-usay-bhi-thi
+slug: ziddi-bala-ka-tha-wo
+form: ghazal
+permalink: /urdu/poetry/ghazal/ziddi-bala-ka-tha-wo/
 lang: ur
 ---
 

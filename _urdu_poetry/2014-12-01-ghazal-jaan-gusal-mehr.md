@@ -3,7 +3,9 @@ layout: post
 title: "جاں گسل، مہر بہ لب ٹھہری ہے"
 author: "محمد بلال اعظم"
 date: 2014-12-01
-slug: ghazal-jaan-gusal-mehr
+slug: jaan-gusal-mehr
+form: ghazal
+permalink: /urdu/poetry/ghazal/jaan-gusal-mehr/
 lang: ur
 ---
 

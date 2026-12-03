@@ -3,7 +3,9 @@ layout: post
 title: "مجھ کو امکان کی سرحد سے پرے جانا تھا"
 author: "محمد بلال اعظم"
 date: 2018-09-09
-slug: ghazal-mujh-ko-imkan-ki-sarhad
+slug: mujh-ko-imkan-ki-sarhad
+form: ghazal
+permalink: /urdu/poetry/ghazal/mujh-ko-imkan-ki-sarhad/
 lang: ur
 ---
 

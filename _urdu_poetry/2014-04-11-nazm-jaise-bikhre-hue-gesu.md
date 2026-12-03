@@ -3,7 +3,9 @@ layout: post
 title: "جیسے بکھرے ہوئے گیسو"
 author: "محمد بلال اعظم"
 date: 2014-04-11
-slug: nazm-jaise-bikhre-hue-gesu
+slug: jaise-bikhre-hue-gesu
+form: nazm
+permalink: /urdu/poetry/nazm/jaise-bikhre-hue-gesu/
 lang: ur
 ---
 

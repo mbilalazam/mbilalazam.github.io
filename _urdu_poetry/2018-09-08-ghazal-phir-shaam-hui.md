@@ -3,7 +3,9 @@ layout: post
 title: "پھر شام ہوئی اور ڈرانے مجھے آئے"
 author: "محمد بلال اعظم"
 date: 2018-09-08
-slug: ghazal-phir-shaam-hui
+slug: phir-shaam-hui
+form: ghazal
+permalink: /urdu/poetry/ghazal/phir-shaam-hui/
 lang: ur
 ---
 

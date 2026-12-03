@@ -3,7 +3,9 @@ layout: post
 title: "شامِ وحشت سے کہو، دے مجھے لمحوں کا حساب"
 author: "محمد بلال اعظم"
 date: 2016-10-01
-slug: nazm-shaam-e-wahshat-se-kaho
+slug: shaam-e-wahshat-se-kaho
+form: nazm
+permalink: /urdu/poetry/nazm/shaam-e-wahshat-se-kaho/
 lang: ur
 ---
 

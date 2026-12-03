@@ -3,7 +3,9 @@ layout: post
 title: "کچھ ایسی اب کے چلی شہر میں ہوائے ہجر"
 author: "محمد بلال اعظم"
 date: 2014-05-31
-slug: ghazal-kuch-aisi-ab-ke-chali
+slug: kuch-aisi-ab-ke-chali
+form: ghazal
+permalink: /urdu/poetry/ghazal/kuch-aisi-ab-ke-chali/
 lang: ur
 ---
 

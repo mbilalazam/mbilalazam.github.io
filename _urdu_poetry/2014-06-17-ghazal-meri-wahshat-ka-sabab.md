@@ -3,7 +3,9 @@ layout: post
 title: "میری وحشت کا سبب پوچھو گے"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-meri-wahshat-ka-sabab
+slug: meri-wahshat-ka-sabab
+form: ghazal
+permalink: /urdu/poetry/ghazal/meri-wahshat-ka-sabab/
 lang: ur
 ---
 

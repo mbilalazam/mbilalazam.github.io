@@ -3,7 +3,9 @@ layout: post
 title: "ایک دنیا ہے مرے درپئے آزار جدا"
 author: "محمد بلال اعظم"
 date: 2018-08-09
-slug: ghazal-aik-dunya
+slug: aik-dunya
+form: ghazal
+permalink: /urdu/poetry/ghazal/aik-dunya/
 lang: ur
 ---
 

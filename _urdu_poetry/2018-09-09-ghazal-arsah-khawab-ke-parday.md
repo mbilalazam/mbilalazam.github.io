@@ -3,7 +3,9 @@ layout: post
 title: "عرصۂ خواب کے پردے میں چھپا لگتا ہے"
 author: "محمد بلال اعظم"
 date: 2018-09-09
-slug: ghazal-arsah-khawab-ke-parday
+slug: arsa-e-khwab-ke-parde
+form: ghazal
+permalink: /urdu/poetry/ghazal/arsa-e-khwab-ke-parde/
 lang: ur
 ---
 

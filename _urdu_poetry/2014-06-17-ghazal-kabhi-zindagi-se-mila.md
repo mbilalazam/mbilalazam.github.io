@@ -3,7 +3,9 @@ layout: post
 title: "کبھی زندگی سے ملا چاہتا ہوں"
 author: "محمد بلال اعظم"
 date: 2014-06-17
-slug: ghazal-kabhi-zindagi-se-mila
+slug: kabhi-zindagi-se-mila
+form: ghazal
+permalink: /urdu/poetry/ghazal/kabhi-zindagi-se-mila/
 lang: ur
 ---
 

@@ -3,7 +3,9 @@ layout: post
 title: "نور کا ہالہ مرے دھیان میں اترا اکثر"
 author: "محمد بلال اعظم"
 date: 2015-03-11
-slug: ghazal-noor-ka-hala-mere-dhiyan-mein-utra
+slug: noor-ka-hala-mere-dhyan-mein-utra
+form: ghazal
+permalink: /urdu/poetry/ghazal/noor-ka-hala-mere-dhyan-mein-utra/
 lang: ur
 ---
 

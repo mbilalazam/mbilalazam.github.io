@@ -3,7 +3,9 @@ layout: post
 title: "اونچا ہے مرا سر کہ میں مقتل میں کھڑا ہوں"
 author: "محمد بلال اعظم"
 date: 2013-05-14
-slug: ghazal-ocha-hai-mera-sar
+slug: ooncha-hai-mera-sar
+form: ghazal
+permalink: /urdu/poetry/ghazal/ooncha-hai-mera-sar/
 lang: ur
 ---
 
@@ -30,7 +32,7 @@ lang: ur
 میں ہجر کی راتوں میں نگینے سا جڑا ہوں<br><br>
 
 یہ مان چکا تُو مرا کچھ بھی نہیں لیکن<br>
-پاگل سا میں ابھی تری چوکھٹ پہ پڑا ہوں<br><br>
+پاگل سا میں اب بھی تری چوکھٹ پہ پڑا ہوں<br><br>
 
 جو بھی ہو خطائے دلِ ناداں، نہیں معلوم<br>
 بس اتنا ہے معلوم کہ میں تجھ پہ فدا ہوں<br><br>

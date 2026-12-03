@@ -3,7 +3,9 @@ layout: post
 title: "بیقراری سی بیقراری ہے"
 author: "محمد بلال اعظم"
 date: 2014-10-23
-slug: ghazal-beqarari-si-beqarari-hai
+slug: beqarari-si-beqarari-hai
+form: ghazal
+permalink: /urdu/poetry/ghazal/beqarari-si-beqarari-hai/
 lang: ur
 ---
 

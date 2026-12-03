@@ -3,7 +3,9 @@ layout: post
 title: "آؤ روٹھے ہوئے لوگوں کو منائیں ہم بھی"
 author: "محمد بلال اعظم"
 date: 2014-04-16
-slug: ghazal-aao-roothay-hue-logon
+slug: aao-roothe-hue-logon
+form: ghazal
+permalink: /urdu/poetry/ghazal/aao-roothe-hue-logon/
 lang: ur
 ---
 

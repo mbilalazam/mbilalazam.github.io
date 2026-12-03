@@ -3,7 +3,9 @@ layout: post
 title: "پھر شوقِ محبت نے کہیں کا نہیں چھوڑا"
 author: "محمد بلال اعظم"
 date: 2015-08-01
-slug: ghazal-phir-shauq-e-mohabbat
+slug: phir-shauq-e-mohabbat
+form: ghazal
+permalink: /urdu/poetry/ghazal/phir-shauq-e-mohabbat/
 lang: ur
 ---
 

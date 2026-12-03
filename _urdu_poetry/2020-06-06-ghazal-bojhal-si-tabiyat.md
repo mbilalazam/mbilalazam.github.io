@@ -3,7 +3,9 @@ layout: post
 title: "بوجھل سی طبیعت ہے، کوئی کام نہیں ہے"
 author: "محمد بلال اعظم"
 date: 2020-06-06
-slug: ghazal-bojhal-si-tabiyat
+slug: bojhal-si-tabiyat
+form: ghazal
+permalink: /urdu/poetry/ghazal/bojhal-si-tabiyat/
 lang: ur
 ---
 

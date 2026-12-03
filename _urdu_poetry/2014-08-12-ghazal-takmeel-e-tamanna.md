@@ -3,7 +3,9 @@ layout: post
 title: "ہو جائے کسی طور جو تکمیلِ تمنا"
 author: "محمد بلال اعظم"
 date: 2014-08-12
-slug: ghazal-takmeel-e-tamanna
+slug: takmeel-e-tamanna
+form: ghazal
+permalink: /urdu/poetry/ghazal/takmeel-e-tamanna/
 lang: ur
 ---
 

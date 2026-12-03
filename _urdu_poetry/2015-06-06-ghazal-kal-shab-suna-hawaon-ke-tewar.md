@@ -3,7 +3,9 @@ layout: post
 title: "کل شب سنا ہواؤں کے تیور بدل گئے"
 author: "محمد بلال اعظم"
 date: 2015-06-06
-slug: ghazal-kal-shab-suna-hawaon-ke-tewar
+slug: kal-shab-suna-hawaon-ke-tewar
+form: ghazal
+permalink: /urdu/poetry/ghazal/kal-shab-suna-hawaon-ke-tewar/
 lang: ur
 ---
 

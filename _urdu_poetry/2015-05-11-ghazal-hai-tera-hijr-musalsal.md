@@ -3,7 +3,9 @@ layout: post
 title: "ہے ترا ہجر مسلسل مری وحشت کے لئے"
 author: "محمد بلال اعظم"
 date: 2015-05-11
-slug: ghazal-hai-tera-hijr-musalsal
+slug: hai-tera-hijr-musalsal
+form: ghazal
+permalink: /urdu/poetry/ghazal/hai-tera-hijr-musalsal/
 lang: ur
 ---
 
