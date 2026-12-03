@@ -204,347 +204,347 @@ ninja.data = [{
           title: 'اونچا ہے مرا سر کہ میں مقتل میں کھڑا ہوں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-ocha-hai-mera-sar/";
+              window.location.href = "/urdu/poetry/ghazal/ooncha-hai-mera-sar/";
             },},{id: "urdu_poetry-واقعہ-ہے-کہ-مر-گیا-ہوں-میں",
           title: 'واقعہ ہے کہ مر گیا ہوں میں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-waqia-hai-ke-mar-gaya-hoon/";
+              window.location.href = "/urdu/poetry/ghazal/waqia-hai-ke-mar-gaya-hoon/";
             },},{id: "urdu_poetry-جان-تیری-جہان-تیرا-ہے",
           title: 'جان تیری، جہان تیرا ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-jaan-teri-jahaan-tera/";
+              window.location.href = "/urdu/poetry/ghazal/jaan-teri-jahaan-tera/";
             },},{id: "urdu_poetry-ایک-جگنو-ہے-کہ-منزل-کے-حوالے-مانگے",
           title: 'ایک جگنو ہے کہ منزل کے حوالے مانگے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-aik-jugnu-hai/";
+              window.location.href = "/urdu/poetry/ghazal/aik-jugnu-hai/";
             },},{id: "urdu_poetry-دل-بھٹکتا-ہی-رہا-خوابوں-میں-کیا-جانے-کہاں",
           title: 'دل بھٹکتا ہی رہا خوابوں میں کیا جانے کہاں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-dil-bhatakta-hi-raha-khawabon-mein/";
+              window.location.href = "/urdu/poetry/ghazal/dil-bhatakta-hi-raha-khwabon-mein/";
             },},{id: "urdu_poetry-یوں-تو-وہ-ساتھ-ساتھ-ہے-میرے",
           title: 'یوں تو وہ ساتھ ساتھ ہے میرے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-yoon-to-wo-sath-sath-hai-mere/";
+              window.location.href = "/urdu/poetry/ghazal/yoon-to-wo-saath-saath-hai-mere/";
             },},{id: "urdu_poetry-جیسے-بکھرے-ہوئے-گیسو",
           title: 'جیسے بکھرے ہوئے گیسو',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-jaise-bikhre-hue-gesu/";
+              window.location.href = "/urdu/poetry/nazm/jaise-bikhre-hue-gesu/";
             },},{id: "urdu_poetry-جن-کے-انداز-تھے-ساون-کی-گھٹاؤں-والے",
           title: 'جن کے انداز تھے ساون کی گھٹاؤں والے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-jin-ke-andaz-the/";
+              window.location.href = "/urdu/poetry/ghazal/jin-ke-andaz-the/";
             },},{id: "urdu_poetry-آؤ-روٹھے-ہوئے-لوگوں-کو-منائیں-ہم-بھی",
           title: 'آؤ روٹھے ہوئے لوگوں کو منائیں ہم بھی',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-aao-roothay-hue-logon/";
+              window.location.href = "/urdu/poetry/ghazal/aao-roothe-hue-logon/";
             },},{id: "urdu_poetry-عذاب-آشنا-چہرہ-لئے-جو-پھرتا-ہے",
           title: 'عذاب آشنا چہرہ لئے جو پھرتا ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-azab-ashna-chehra-liye-jo-phirta-hai/";
+              window.location.href = "/urdu/poetry/ghazal/azab-ashna-chehra-liye-jo-phirta-hai/";
             },},{id: "urdu_poetry-کچھ-ایسی-اب-کے-چلی-شہر-میں-ہوائے-ہجر",
           title: 'کچھ ایسی اب کے چلی شہر میں ہوائے ہجر',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-kuch-aisi-ab-ke-chali/";
+              window.location.href = "/urdu/poetry/ghazal/kuch-aisi-ab-ke-chali/";
             },},{id: "urdu_poetry-آگ-ہے-سلسلہ-محبت-کا",
           title: 'آگ ہے سلسلہ محبت کا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-aag-hai-silsila/";
+              window.location.href = "/urdu/poetry/ghazal/aag-hai-silsila/";
             },},{id: "urdu_poetry-چنچل-متوالی-راتوں-میں-مَیں-یاد-آؤں-گا",
           title: 'چنچل متوالی راتوں میں، مَیں یاد آؤں گا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-chanchal-matwali-raaton/";
+              window.location.href = "/urdu/poetry/ghazal/chanchal-matwali-raaton/";
             },},{id: "urdu_poetry-دیوانہ-ہوں-پتھر-سے-وفا-مانگ-رہا-ہوں",
           title: 'دیوانہ ہوں، پتھر سے وفا مانگ رہا ہوں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-deewana-hoon-pathar-se/";
+              window.location.href = "/urdu/poetry/ghazal/deewana-hoon-pathar-se/";
             },},{id: "urdu_poetry-ان-جاگتی-آنکھوں-نے-دیکھا-اک-خواب-سنہرے-موسم-کا",
           title: 'ان جاگتی آنکھوں نے دیکھا، اک خواب سنہرے موسم کا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-in-jagti-ankhon-ne-dekha/";
+              window.location.href = "/urdu/poetry/ghazal/in-jaagti-aankhon-ne-dekha/";
             },},{id: "urdu_poetry-اس-بار-سمندر-کا-کنارہ-بھی-نہیں-تھا",
           title: 'اس بار سمندر کا کنارہ بھی نہیں تھا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-is-baar-samandar/";
+              window.location.href = "/urdu/poetry/ghazal/is-baar-samandar/";
             },},{id: "urdu_poetry-کبھی-زندگی-سے-ملا-چاہتا-ہوں",
           title: 'کبھی زندگی سے ملا چاہتا ہوں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-kabhi-zindagi-se-mila/";
+              window.location.href = "/urdu/poetry/ghazal/kabhi-zindagi-se-mila/";
             },},{id: "urdu_poetry-کون-جانے-تری-جدائی-میں",
           title: 'کون جانے تری جدائی میں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-kon-janay-teri-judai-mein/";
+              window.location.href = "/urdu/poetry/ghazal/kaun-jaane-teri-judai-mein/";
             },},{id: "urdu_poetry-میری-وحشت-کا-سبب-پوچھو-گے",
           title: 'میری وحشت کا سبب پوچھو گے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-meri-wahshat-ka-sabab/";
+              window.location.href = "/urdu/poetry/ghazal/meri-wahshat-ka-sabab/";
             },},{id: "urdu_poetry-سوکھا-ہوا-جنگل-ہوں-مجھے-آگ-لگا-دو",
           title: 'سوکھا ہوا جنگل ہوں، مجھے آگ لگا دو',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-sookha-hua-jangal-hoon/";
+              window.location.href = "/urdu/poetry/ghazal/sookha-hua-jangal-hoon/";
             },},{id: "urdu_poetry-پھر-دل-میں-سلگ-اٹھی-زنجیر-کی-خواہش",
           title: 'پھر دل میں سلگ اٹھی زنجیر کی خواہش',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-phir-dil-mein-salag-uthi/";
+              window.location.href = "/urdu/poetry/ghazal/phir-dil-mein-sulag-uthi/";
             },},{id: "urdu_poetry-دل-گرفتہ-ہی-سہی-بزم-سجا-لی-جائے",
           title: 'دل گرفتہ ہی سہی، بزم سجا لی جائے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-dil-girifta-hi-sahi-bazm-saja-li-jaye/";
+              window.location.href = "/urdu/poetry/ghazal/dil-girifta-hi-sahi-bazm-saja-li-jaye/";
             },},{id: "urdu_poetry-اس-دل-کی-بند-کتابوں-میں-کوئی-شخص-تمہارے-بعد-نہیں",
           title: 'اس دل کی بند کتابوں میں، کوئی شخص تمہارے بعد نہیں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-is-dil-ki-band-kitabon/";
+              window.location.href = "/urdu/poetry/ghazal/is-dil-ki-band-kitabon/";
             },},{id: "urdu_poetry-میں-نے-بھی-سوچ-لیا-تھا-نہیں-ملنا-اُس-سے",
           title: 'میں نے بھی سوچ لیا تھا، نہیں ملنا اُس سے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-tere-ishq-ne-meri-adat-kar-di/";
+              window.location.href = "/urdu/poetry/ghazal/main-ne-bhi-soch-liya-tha/";
             },},{id: "urdu_poetry-پھولوں-کو-مسل-ڈالو",
           title: 'پھولوں کو مسل ڈالو',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-phoolon-ko-masal-dalo/";
+              window.location.href = "/urdu/poetry/nazm/phoolon-ko-masal-dalo/";
             },},{id: "urdu_poetry-عنوان-ہو-تم-جاناں",
           title: 'عنوان ہو تم جاناں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-unwan-ho-tum-janan/";
+              window.location.href = "/urdu/poetry/nazm/unwan-ho-tum-janan/";
             },},{id: "urdu_poetry-ہو-جائے-کسی-طور-جو-تکمیلِ-تمنا",
           title: 'ہو جائے کسی طور جو تکمیلِ تمنا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-takmeel-e-tamanna/";
+              window.location.href = "/urdu/poetry/ghazal/takmeel-e-tamanna/";
             },},{id: "urdu_poetry-ہم-ترے-خوابوں-کو-تعبیر-جدا-بخشیں-گے",
           title: 'ہم ترے خوابوں کو تعبیر جدا بخشیں گے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-hum-tere-khwabon-ko-tabeer-juda-bakhshein-ge/";
+              window.location.href = "/urdu/poetry/nazm/hum-tere-khwabon-ko-tabeer-juda-bakhshein-ge/";
             },},{id: "urdu_poetry-بیقراری-سی-بیقراری-ہے",
           title: 'بیقراری سی بیقراری ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-beqarari-si-beqarari-hai/";
+              window.location.href = "/urdu/poetry/ghazal/beqarari-si-beqarari-hai/";
             },},{id: "urdu_poetry-یوں-ہی-سہی",
           title: 'یوں ہی سہی',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-yoon-hi-sahi/";
+              window.location.href = "/urdu/poetry/nazm/yoon-hi-sahi/";
             },},{id: "urdu_poetry-ضدی-بلا-کا-تھا-وہ-شکایت-اُسے-بھی-تھی",
           title: 'ضدی بلا کا تھا وہ، شکایت اُسے بھی تھی',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-usay-bhi-thi/";
+              window.location.href = "/urdu/poetry/ghazal/ziddi-bala-ka-tha-wo/";
             },},{id: "urdu_poetry-جو-ترے-آستاں-سے-اٹھتا-ہے",
           title: 'جو ترے آستاں سے اٹھتا ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-jo-tere-aastan-se-uthta-hai/";
+              window.location.href = "/urdu/poetry/ghazal/jo-tere-aastan-se-uthta-hai/";
             },},{id: "urdu_poetry-جاں-گسل-مہر-بہ-لب-ٹھہری-ہے",
           title: 'جاں گسل، مہر بہ لب ٹھہری ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-jaan-gusal-mehr/";
+              window.location.href = "/urdu/poetry/ghazal/jaan-gusal-mehr/";
             },},{id: "urdu_poetry-تیری-خوشبو-کو-بھی-زنجیر-نہیں-کر-سکتا",
           title: 'تیری خوشبو کو بھی زنجیر نہیں کر سکتا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-teri-khushboo-ko/";
+              window.location.href = "/urdu/poetry/ghazal/teri-khushboo-ko/";
             },},{id: "urdu_poetry-وقتِ-رخصت-تھی-گھٹن-دل-میں-نمی-آنکھوں-میں",
           title: 'وقتِ رخصت تھی گھٹن دل میں، نمی آنکھوں میں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-tune-jate-hue-ankhon-mein-kahi/";
+              window.location.href = "/urdu/poetry/ghazal/waqt-e-rukhsat-thi-ghutan-dil-mein/";
             },},{id: "urdu_poetry-نور-کا-ہالہ-مرے-دھیان-میں-اترا-اکثر",
           title: 'نور کا ہالہ مرے دھیان میں اترا اکثر',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-noor-ka-hala-mere-dhiyan-mein-utra/";
+              window.location.href = "/urdu/poetry/ghazal/noor-ka-hala-mere-dhyan-mein-utra/";
             },},{id: "urdu_poetry-عشق-گرداب-کی-صورت-ہے-سہارے-واجب",
           title: 'عشق گرداب کی صورت ہے سہارے واجب',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-ishq-girdab-ki-surat/";
+              window.location.href = "/urdu/poetry/ghazal/ishq-girdab-ki-surat/";
             },},{id: "urdu_poetry-نے-دوست-ملے-ہم-کو-نہ-اغیار-مکمل",
           title: 'نے دوست ملے ہم کو، نہ اغیار مکمل',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-ne-dost-mile-humko-na-aghyar-mukammal/";
+              window.location.href = "/urdu/poetry/ghazal/ne-dost-mile-humko-na-aghyar-mukammal/";
             },},{id: "urdu_poetry-ہے-ترا-ہجر-مسلسل-مری-وحشت-کے-لئے",
           title: 'ہے ترا ہجر مسلسل مری وحشت کے لئے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-hai-tera-hijr-musalsal/";
+              window.location.href = "/urdu/poetry/ghazal/hai-tera-hijr-musalsal/";
             },},{id: "urdu_poetry-کل-شب-سنا-ہواؤں-کے-تیور-بدل-گئے",
           title: 'کل شب سنا ہواؤں کے تیور بدل گئے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-kal-shab-suna-hawaon-ke-tewar/";
+              window.location.href = "/urdu/poetry/ghazal/kal-shab-suna-hawaon-ke-tewar/";
             },},{id: "urdu_poetry-جب-بھی-چاہا-انہیں-لے-جائے-گا",
           title: 'جب بھی چاہا، انہیں لے جائے گا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-jab-bhi-chaha-unhain-le-jayega/";
+              window.location.href = "/urdu/poetry/ghazal/jab-bhi-chaha-unhein-le-jayega/";
             },},{id: "urdu_poetry-پھر-شوقِ-محبت-نے-کہیں-کا-نہیں-چھوڑا",
           title: 'پھر شوقِ محبت نے کہیں کا نہیں چھوڑا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-phir-shauq-e-mohabbat/";
+              window.location.href = "/urdu/poetry/ghazal/phir-shauq-e-mohabbat/";
             },},{id: "urdu_poetry-جب-عمر-بھر-نہ-آئیں-نبھانی-محبتیں",
           title: 'جب عمر بھر نہ آئیں نبھانی محبتیں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-jab-umr-bhar-na-aain/";
+              window.location.href = "/urdu/poetry/ghazal/jab-umr-bhar-na-aayein/";
             },},{id: "urdu_poetry-روز-ملنے-سے-تجھے-دل-کو-سکوں-ملتا-ہے",
           title: 'روز ملنے سے تجھے، دل کو سکوں ملتا ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-roz-milne-se-tujhe/";
+              window.location.href = "/urdu/poetry/ghazal/roz-milne-se-tujhe/";
             },},{id: "urdu_poetry-جو-سر-سناں-پہ-سجے-وہ-جھکاؤ-چاہتے-ہیں",
           title: 'جو سر سناں پہ سجے، وہ جھکاؤ چاہتے ہیں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-jo-sar-sinan-pe-saje/";
+              window.location.href = "/urdu/poetry/ghazal/jo-sar-sinan-pe-saje/";
             },},{id: "urdu_poetry-موت-جب-ہاتھ-مَلا-کرتی-ہے",
           title: 'موت جب ہاتھ مَلا کرتی ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-maut-jab-haath-mila-karti-hai/";
+              window.location.href = "/urdu/poetry/ghazal/maut-jab-haath-mala-karti-hai/";
             },},{id: "urdu_poetry-اُس-کے-ہاتھوں-میں-بھی-تیشہ-نہ-رہا-میرے-بعد",
           title: 'اُس کے ہاتھوں میں بھی تیشہ نہ رہا میرے بعد',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-us-ke-hathon-mein/";
+              window.location.href = "/urdu/poetry/ghazal/us-ke-haathon-mein/";
             },},{id: "urdu_poetry-وہ-جس-کی-آنکھیں-روشن-تھیں-وہ-جس-کا-چہرہ-سندر-تھا",
           title: 'وہ جس کی آنکھیں روشن تھیں، وہ جس کا چہرہ سندر تھا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-wo-jis-ki-ankhen-roshan-theen/";
+              window.location.href = "/urdu/poetry/ghazal/wo-jis-ki-aankhen-roshan-theen/";
             },},{id: "urdu_poetry-یزیدِ-وقت-نے-جب-بھی-فجورِ-عام-کیا",
           title: 'یزیدِ وقت نے جب بھی فجورِ عام کیا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-karbala-hum-ne/";
+              window.location.href = "/urdu/poetry/ghazal/yazeed-e-waqt-ne-jab-bhi/";
             },},{id: "urdu_poetry-شامِ-وحشت-سے-کہو-دے-مجھے-لمحوں-کا-حساب",
           title: 'شامِ وحشت سے کہو، دے مجھے لمحوں کا حساب',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-shaam-e-wahshat-se-kaho/";
+              window.location.href = "/urdu/poetry/nazm/shaam-e-wahshat-se-kaho/";
             },},{id: "urdu_poetry-یہ-دھوپ-چھاؤں-سی-گردش-جو-روزگار-میں-ہے",
           title: 'یہ دھوپ چھاؤں سی گردش جو روزگار میں ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-ye-dhoop-chhaon-si-gardish/";
+              window.location.href = "/urdu/poetry/ghazal/ye-dhoop-chhaon-si-gardish/";
             },},{id: "urdu_poetry-ڈر-لگتا-ہے",
           title: 'ڈر لگتا ہے۔۔۔',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-dar-lagta-hai/";
+              window.location.href = "/urdu/poetry/nazm/dar-lagta-hai/";
             },},{id: "urdu_poetry-ظلمت-کدے-کے-سارے-خداؤں-کے-فیصلے",
           title: 'ظلمت کدے کے سارے خداؤں کے فیصلے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-zulmat-kaday-ke-saare/";
+              window.location.href = "/urdu/poetry/ghazal/zulmat-kade-ke-saare/";
             },},{id: "urdu_poetry-شبِ-ظلمت-کو-نئی-راہ-دکھاتے-ہوئے-آئے",
           title: 'شبِ ظلمت کو نئی راہ دکھاتے ہوئے آئے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-shab-e-zulmat-ko-nai-rah/";
+              window.location.href = "/urdu/poetry/ghazal/shab-e-zulmat-ko-nayi-raah/";
             },},{id: "urdu_poetry-دیکھنے-سے-ڈرتا-ہوں",
           title: 'دیکھنے سے ڈرتا ہوں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/nazm-dekhne-se-darta-hoon/";
+              window.location.href = "/urdu/poetry/nazm/dekhne-se-darta-hoon/";
             },},{id: "urdu_poetry-وقتِ-موہوم-سے-معلوم-نیا-کیا-کرنا",
           title: 'وقتِ موہوم سے معلوم نیا کیا کرنا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-wakt-e-mohum-se-maloom-naya-kya-karna/";
+              window.location.href = "/urdu/poetry/ghazal/waqt-e-mauhoom-se-maloom-naya-kya-karna/";
             },},{id: "urdu_poetry-عمر-بھر-ہاتھ-نہ-امروز-نہ-فردا-آیا",
           title: 'عمر بھر ہاتھ نہ امروز نہ فردا آیا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-umr-bhar-hath-na-aaya/";
+              window.location.href = "/urdu/poetry/ghazal/umr-bhar-haath-na-aaya/";
             },},{id: "urdu_poetry-ایک-دنیا-ہے-مرے-درپئے-آزار-جدا",
           title: 'ایک دنیا ہے مرے درپئے آزار جدا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-aik-dunya/";
+              window.location.href = "/urdu/poetry/ghazal/aik-dunya/";
             },},{id: "urdu_poetry-چاند-نکلا-شبِ-رفتہ-نہ-ستارے-نکلے",
           title: 'چاند نکلا شبِ رفتہ، نہ ستارے نکلے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-chaand-nikla-shab-e-rafta/";
+              window.location.href = "/urdu/poetry/ghazal/chaand-nikla-shab-e-rafta/";
             },},{id: "urdu_poetry-آج-موسم-بھی-عجب-موسم-ہے",
           title: 'آج موسم بھی عجب موسم ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-aaj-mausam/";
+              window.location.href = "/urdu/poetry/ghazal/aaj-mausam/";
             },},{id: "urdu_poetry-میں-ہمہ-وقت-رہا-گم-شدہ-اپنے-جنوں-میں",
           title: 'میں ہمہ وقت رہا گم شدہ اپنے جنوں میں',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-main-hama-waqt-raha-gum-shuda/";
+              window.location.href = "/urdu/poetry/ghazal/main-hama-waqt-raha-gum-shuda/";
             },},{id: "urdu_poetry-پھر-شام-ہوئی-اور-ڈرانے-مجھے-آئے",
           title: 'پھر شام ہوئی اور ڈرانے مجھے آئے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-phir-shaam-hui/";
+              window.location.href = "/urdu/poetry/ghazal/phir-shaam-hui/";
             },},{id: "urdu_poetry-عرصۂ-خواب-کے-پردے-میں-چھپا-لگتا-ہے",
           title: 'عرصۂ خواب کے پردے میں چھپا لگتا ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-arsah-khawab-ke-parday/";
+              window.location.href = "/urdu/poetry/ghazal/arsa-e-khwab-ke-parde/";
             },},{id: "urdu_poetry-مجھ-کو-امکان-کی-سرحد-سے-پرے-جانا-تھا",
           title: 'مجھ کو امکان کی سرحد سے پرے جانا تھا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-mujh-ko-imkan-ki-sarhad/";
+              window.location.href = "/urdu/poetry/ghazal/mujh-ko-imkan-ki-sarhad/";
             },},{id: "urdu_poetry-چراغ-لے-کے-نکلنا-یا-شب-بسر-کرنا",
           title: 'چراغ لے کے نکلنا یا شب بسر کرنا',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-chiragh-le-ke-nikalna/";
+              window.location.href = "/urdu/poetry/ghazal/chiragh-le-ke-nikalna/";
             },},{id: "urdu_poetry-اب-تو-ہر-سمت-فرشتے-نظر-آتے-ہیں-مجھے",
           title: 'اب تو ہر سمت فرشتے نظر آتے ہیں مجھے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-ab-to-har-simt/";
+              window.location.href = "/urdu/poetry/ghazal/ab-to-har-simt/";
             },},{id: "urdu_poetry-بوجھل-سی-طبیعت-ہے-کوئی-کام-نہیں-ہے",
           title: 'بوجھل سی طبیعت ہے، کوئی کام نہیں ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-bojhal-si-tabiyat/";
+              window.location.href = "/urdu/poetry/ghazal/bojhal-si-tabiyat/";
             },},{id: "urdu_poetry-راز-ہوں-راز-ہی-رہنا-ہے-مجھے",
           title: 'راز ہوں راز ہی رہنا ہے مجھے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-raaz-hoon-raaz-hi-rehna/";
+              window.location.href = "/urdu/poetry/ghazal/raaz-hoon-raaz-hi-rehna/";
             },},{id: "urdu_poetry-اب-ہے-تعبیر-کے-دھوکے-میں-سرابوں-کا-سفر",
           title: 'اب ہے تعبیر کے دھوکے میں سرابوں کا سفر',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal-ab-hai-tabeer/";
+              window.location.href = "/urdu/poetry/ghazal/ab-hai-tabeer/";
             },},{id: "urdu_posts-کچھ-ذکر-پاکستان-کے-عالمی-شہرت-یافتہ-ماہرِ-طبیعیات-ڈاکٹر-ریاض-الدین-کا",
           title: 'کچھ ذکر پاکستان کے عالمی شہرت یافتہ ماہرِ طبیعیات ڈاکٹر ریاض الدین کا...',
           description: "ڈاکٹر ریاض الدین — پاکستان کے عظیم سائنسدان، نظری طبیعیات کے ماہر اور ڈاکٹر عبدالسلام کے شاگردِ رشید کا تفصیلی تعارف۔",
