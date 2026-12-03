@@ -165,7 +165,7 @@ ninja.data = [{
           section: "News",},{id: "news-new-dune-internal-note-hadronic-secondary-interaction-systematics-for-the-nd-lar-demonstrator-2-2-with-geant4reweight-dune-doc-38191",
           title: 'New DUNE internal note: Hadronic Secondary-Interaction Systematics for the ND-LAr Demonstrator (2×2) with...',
           description: "",
-          section: "News",},{id: "news-dune-paper-on-the-arxiv-event-reconstruction-of-low-energy-neutrino-interactions-in-dune-s-far-detectors-submitted-to-jcap",
+          section: "News",},{id: "news-dune-paper-on-the-arxiv-event-reconstruction-of-low-energy-neutrino-interactions-in-dune-s-far-detectors",
           title: 'DUNE paper on the arXiv: Event reconstruction of low-energy neutrino interactions in DUNE’s...',
           description: "",
           section: "News",},{id: "projects-when-spacetime-becomes-countable-causal-sets-and-the-fluctuating-lambda",
