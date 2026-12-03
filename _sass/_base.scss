@@ -1433,6 +1433,13 @@ figure.cover {
    languages. Deliberately quiet: it is a signpost for the minority of
    readers who want the other version, not a call to action. */
 .alt-language {
+  /* The banner is set in the direction of the language it is written in,
+     not of the page it sits on: the English line runs left-to-right from
+     the left, and the Urdu line right-to-left from the right, on either
+     page. An Urdu sentence laid out left-to-right reads as a translation
+     that was pasted in rather than written there. */
+  direction: ltr;
+  text-align: left;
   font-size: 0.9rem;
   margin-bottom: 1.5rem;
 

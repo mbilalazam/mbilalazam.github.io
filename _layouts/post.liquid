@@ -23,7 +23,7 @@ layout: default
 {% endif %}
 
 <div class="post{% if is_urdu %} urdu-page{% endif %}">
-  <header class="post-header">
+  <header class="post-header{% if is_urdu %} urdu-header{% endif %}">
     <h1
       class="post-title"
       {% if page.lang %}
@@ -34,25 +34,44 @@ layout: default
     </h1>
     {% if is_urdu %}
       {%- comment -%}
-        An Urdu post sets its byline and tags in Urdu. The English
-        "Created on ... by ..." ran inside a dir="rtl" header, so the
-        bidi algorithm reordered it on screen into "<name> Created on
-        August 09, 2020 by". Writing the whole line in Urdu removes the
-        mixed-direction run rather than trying to patch over it.
+        The Urdu header is the English article header mirrored: the same
+        title / subtitle / rule / byline-row / rule, run right-to-left
+        with the labels in Urdu.
+
+        It is rebuilt here rather than reached by switching these posts to
+        the distill layout. Distill's <d-byline> is drawn by
+        template.v2.js from the <d-front-matter> JSON, and it writes the
+        words AUTHORS, AFFILIATIONS and PUBLISHED into its own shadow DOM
+        in a left-to-right grid. Those labels cannot be translated and
+        that grid cannot be mirrored from our stylesheet, so an Urdu post
+        on the distill layout would carry an English byline no matter what
+        we did to it.
+
+        Everything is written in Urdu for the same reason the byline was
+        before: an English word inside a dir="rtl" line is a
+        mixed-direction run, which the bidi algorithm reorders on screen.
       {%- endcomment -%}
-      <p class="post-meta" lang="ur" dir="rtl">
-        {%- if page.author %}{{ page.author }} &nbsp;&middot;&nbsp; {% endif -%}
-        {% include urdu-date.liquid date=page.date %}
-      </p>
-      {% if tags != '' %}
-        <p class="post-tags" lang="ur" dir="rtl">
-          {%- for tag in page.tags -%}
-            {%- assign tag_label = site.data.urdu_tags[tag] | default: tag -%}
-            <a href="{{ tag | slugify | append: '/' | prepend: '/urdu/blogs/tag/' | relative_url }}">{{ tag_label }}</a>
-            {%- unless forloop.last %} &nbsp;&middot;&nbsp; {% endunless -%}
-          {%- endfor -%}
-        </p>
+      {% if page.description %}
+        <p class="post-subtitle" lang="ur" dir="rtl">{{ page.description }}</p>
       {% endif %}
+      <div class="urdu-byline" lang="ur" dir="rtl">
+        {% if page.author %}
+          <div>
+            <h3>مصنف</h3>
+            <p>{{ page.author }}</p>
+          </div>
+        {% endif %}
+        {% if page.affiliation %}
+          <div>
+            <h3>ادارہ</h3>
+            <p>{{ page.affiliation }}</p>
+          </div>
+        {% endif %}
+        <div>
+          <h3>تاریخِ اشاعت</h3>
+          <p>{% include urdu-date.liquid date=page.date %}</p>
+        </div>
+      </div>
     {% else %}
       <p class="post-meta">
         Created on {{ page.date | date: '%B %d, %Y' }}
@@ -112,6 +131,16 @@ layout: default
       {{ content }}
     </div>
   </article>
+
+  {% if is_urdu and tags != '' %}
+    <p class="post-tags" lang="ur" dir="rtl">
+      {%- for tag in page.tags -%}
+        {%- assign tag_label = site.data.urdu_tags[tag] | default: tag -%}
+        <a href="{{ tag | slugify | append: '/' | prepend: '/urdu/blogs/tag/' | relative_url }}">{{ tag_label }}</a>
+        {%- unless forloop.last %} &nbsp;&middot;&nbsp; {% endunless -%}
+      {%- endfor -%}
+    </p>
+  {% endif %}
 
   {% if page.citation %}
     {% include citation.liquid %}

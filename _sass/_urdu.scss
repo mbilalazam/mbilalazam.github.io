@@ -187,19 +187,22 @@ body .urdu-text,
 }
 
 /* =========================================================
-   Urdu post header — centred, Nastaleeq, scaled up
+   Urdu post header — the English article header, mirrored
    =========================================================
 
-   Nastaleeq sits visually smaller than a Latin face at the same
-   font-size, so an Urdu <h1> left at Bootstrap's 2.5rem reads as body
-   text rather than as a title. The whole header is centred, which is
-   how a title sits in an Urdu publication and matches the centred
-   header already used on /urdu/blogs/.
+   The English articles use the distill layout: a large bold title, a
+   grey subtitle, a rule, a row of labelled byline columns, a rule. The
+   Urdu header is the same thing run the other way -- right-aligned,
+   columns filling from the right, labels in Urdu.
 
-   These are scoped under .urdu-page .post-header so they override the
-   right-aligned .post-title[lang="ur"] rule above and the duplicate
-   one in _includes/urdu-style.liquid, both of which are two classes
-   deep against the three here. */
+   Sizes are not copied across from distill as numbers. Nastaleeq draws
+   roughly half the visual height of a Latin face at the same font-size,
+   so matching the number would have made every line half as prominent
+   as its English counterpart. The two headers are matched by how they
+   read on the page, not by their declared sizes.
+
+   The tag archives (/urdu/blogs/tag/:name/) share .post-header but not
+   .urdu-header, and stay centred: they are an index, not an article. */
 
 .urdu-page .post-header {
   direction: rtl;
@@ -210,45 +213,115 @@ body .urdu-text,
   direction: rtl;
   text-align: center;
   font-family: "Jameel Noori Nastaleeq", serif !important;
-  /* The inner calc() is load-bearing: do not "simplify" it away.
-     Written as clamp(2rem, 1.3rem + 2.8vw, 3rem), the minifier strips the
-     spaces to 1.3rem+2.8vw, and a CSS math function requires whitespace
-     around a binary + or - -- without it the parser reads +2.8vw as a
-     signed value and discards the whole declaration. The title then fell
-     back to font-size: inherit from _includes/urdu-style.liquid and
-     rendered at 16px, smaller than its own byline. Wrapped in calc() the
-     minifier unwraps the calc but keeps the spaces, which parses. */
-  font-size: clamp(2rem, calc(1.3rem + 2.8vw), 3rem);
-  line-height: 1.9;
+  /* No addition inside the clamp, deliberately: do not "improve" this
+     into clamp(2.2rem, 1.4rem + 3.2vw, 3.4rem) or any calc() wrapping of
+     that sum. jekyll-minifier, which runs only in the production build,
+     unwraps calc() and strips the spaces to 1.4rem+3.2vw; a CSS math
+     function requires whitespace around a binary + or -, so the parser
+     reads +3.2vw as a signed value, discards the whole declaration, and
+     the title falls back to font-size: inherit from
+     _includes/urdu-style.liquid -- 16px, smaller than its own byline.
+     The development build does not minify, so the broken form looks
+     correct locally and only fails on the live site. A single vw term
+     has nothing for the minifier to break. */
+  font-size: clamp(2.2rem, 4.8vw, 3.4rem);
+  line-height: 1.75;
   font-weight: 500;
   margin-bottom: 0.5rem;
 }
 
-.urdu-page .post-header .post-meta,
-.urdu-page .post-header .post-tags {
-  direction: rtl;
-  text-align: center;
-  font-family: "Jameel Noori Nastaleeq", serif !important;
-  font-size: 1.1rem;
-  line-height: 2;
+.urdu-page .urdu-header {
+  text-align: right;
+  padding-bottom: 0;
 }
 
-.urdu-page .post-header .post-tags {
-  padding-top: 0.35rem;
+.urdu-page .urdu-header .post-title {
+  text-align: right;
+  margin-bottom: 0.6rem;
+  /* Nastaleeq has no bold cut, so a weight above 400 does nothing; the
+     distill title's heft is approximated with a stroke instead, the same
+     trick already used for bold Urdu in prose but much lighter, because
+     at title size a heavy stroke closes up the knots of the script. */
+  -webkit-text-stroke: 0.4px currentcolor;
+}
+
+.urdu-page .urdu-header .post-subtitle {
+  direction: rtl;
+  text-align: right;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: clamp(1.4rem, 1.7vw, 1.9rem); /* see the note above: no sum here */
+  line-height: 2;
+  color: var(--global-text-color-light);
+  margin: 0 0 1.25rem;
+}
+
+/* The byline row: the mirror of distill's AUTHORS / AFFILIATIONS /
+   PUBLISHED columns, which fill from the left. Three tracks are declared
+   even when only two are filled, so the columns land in the same places
+   on every post however many fields it carries. */
+.urdu-byline {
+  direction: rtl;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem 2rem;
+  border-top: 1px solid var(--global-divider-color);
+  border-bottom: 1px solid var(--global-divider-color);
+  padding: 0.9rem 0;
+  margin-bottom: 1.5rem;
+
+  h3 {
+    font-family: "Jameel Noori Nastaleeq", serif !important;
+    /* Distill sets its labels in 12px small caps. Nastaleeq has no caps
+       and draws about half the height, so the same number would have
+       been unreadable; 1.15rem is the size at which the label reads as
+       quietly as "AUTHORS" does. */
+    font-size: 1.15rem;
+    font-weight: 400;
+    line-height: 1.9;
+    color: var(--global-text-color-light);
+    margin: 0;
+    padding: 0;
+    border: none;
+  }
+
+  p {
+    font-family: "Jameel Noori Nastaleeq", serif !important;
+    font-size: 1.3rem;
+    line-height: 1.9;
+    margin: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .urdu-byline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* The tag row sits at the foot of the article, where the English article
+   carries it: tags are worth more to someone who has finished reading
+   than to someone deciding whether to start. */
+.urdu-page .post-tags {
+  direction: rtl;
+  text-align: right;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: 1.2rem;
+  line-height: 2;
+  margin-top: 2rem;
 }
 
 /* The tags were unclickable text decorated with a hash icon, which is
    invisible to a crawler and does nothing for a reader either. They now
    link to /urdu/blogs/tag/:name/ and are underlined like links, so the
    hash is redundant. */
-.urdu-page .post-header .post-tags a {
+.urdu-page .post-tags a {
   color: var(--global-text-color-light);
   text-decoration: none;
   border-bottom: 1px solid var(--global-divider-color);
 }
 
-.urdu-page .post-header .post-tags a:hover,
-.urdu-page .post-header .post-tags a:focus {
+.urdu-page .post-tags a:hover,
+.urdu-page .post-tags a:focus {
   color: var(--global-theme-color);
   border-bottom-color: var(--global-theme-color);
 }
@@ -326,10 +399,7 @@ body .urdu-text,
   line-height: 1.9;
 }
 
-/* The banner sits at the start edge of the text column: the left on an
-   English page, and therefore the right on an Urdu one. Left-aligned
-   under a centred Urdu header it pointed against the page. */
-.urdu-page .alt-language {
+.alt-language[lang="ur"] {
   direction: rtl;
   text-align: right;
 }
