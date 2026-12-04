@@ -323,11 +323,11 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/naat/ta-abad-chamkein-ge-ye-noor-ke-haale-tere/";
-            },},{id: "urdu_poetry-",
-          title: '',
+            },},{id: "urdu_poetry-دل-گرفتہ-ہی-سہی-بزم-سجا-لی-جائے",
+          title: 'دل گرفتہ ہی سہی، بزم سجا لی جائے',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/2014-07-01-ghazal-dil-girifta-hi-sahi-bazm-saja-li-jaye/";
+              window.location.href = "/urdu/poetry/ghazal/dil-girifta-hi-sahi-bazm-saja-li-jaye/";
             },},{id: "urdu_poetry-اِس-دل-کی-بند-کتابوں-میں-کوئی-شخص-تمھارے-بعد-نہیں",
           title: 'اِس دل کی بند کتابوں میں، کوئی شخص تمھارے بعد نہیں',
           description: "",
