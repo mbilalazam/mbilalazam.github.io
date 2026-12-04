@@ -303,11 +303,26 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/sookha-hua-jangal-hoon/";
+            },},{id: "urdu_poetry-مجھے-بخش-دے-مری-لاج-رکھ-مجھے-ایسا-کوئی-کمال-دے",
+          title: 'مجھے بخش دے، مری لاج رکھ، مجھے ایسا کوئی کمال دے',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/hamd/mujhe-bakhsh-de-meri-laaj-rakh/";
             },},{id: "urdu_poetry-پھر-دل-میں-سلگ-اٹھی-زنجیر-کی-خواہش",
           title: 'پھر دل میں سلگ اٹھی زنجیر کی خواہش',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/phir-dil-mein-sulag-uthi/";
+            },},{id: "urdu_poetry-خالق-تری-ﷺ-تعریف-میں-خود-محوِ-ثنا-ہے",
+          title: 'خالق تری (ﷺ) تعریف میں خود محوِ ثنا ہے',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/naat/khaliq-teri-tareef-mein-khud-mahw-e-sana-hai/";
+            },},{id: "urdu_poetry-تا-ابد-چمکیں-گے-یہ-نور-کے-ہالے-تیرے-ﷺ",
+          title: 'تا ابد چمکیں گے یہ نور کے ہالے تیرے (ﷺ)',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/naat/ta-abad-chamkein-ge-ye-noor-ke-haale-tere/";
             },},{id: "urdu_poetry-دل-گرفتہ-ہی-سہی-بزم-سجا-لی-جائے",
           title: 'دل گرفتہ ہی سہی، بزم سجا لی جائے',
           description: "",
@@ -513,6 +528,21 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/phir-shaam-hui/";
+            },},{id: "urdu_poetry-ہست-اور-نیست-کی-دنیا-کا-نشاں-تجھ-ﷺ-سے-ہے",
+          title: 'ہست اور نیست کی دنیا کا نشاں تجھ (ﷺ) سے ہے',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/naat/hast-aur-neest-ki-dunya-ka-nishan-tujh-se-hai/";
+            },},{id: "urdu_poetry-متفرق-نعتیہ-اشعار",
+          title: 'متفرق نعتیہ اشعار',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/naat/mutafarriq-naatiya-ashaar/";
+            },},{id: "urdu_poetry-قریۂ-نور-نگاہوں-میں-بسا-کر-آئے",
+          title: 'قریۂ نور نگاہوں میں بسا کر آئے',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/naat/qarya-e-noor-nigahon-mein-basa-kar-aaye/";
             },},{id: "urdu_poetry-عرصۂ-خواب-کے-پردے-میں-چھپا-لگتا-ہے",
           title: 'عرصۂ خواب کے پردے میں چھپا لگتا ہے',
           description: "",
@@ -543,6 +573,16 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/raaz-hoon-raaz-hi-rehna/";
+            },},{id: "urdu_poetry-تسبیحِ-محمدﷺ-میں-یوں-مصروف-قلم-ہو",
+          title: 'تسبیحِ محمدﷺ میں یوں مصروف قلم ہو',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/naat/tasbeeh-e-muhammad-mein-yoon-masroof-qalam-ho/";
+            },},{id: "urdu_poetry-تُو-ﷺ-نے-اغیار-کو-اپنوں-کے-برابر-سمجھا",
+          title: 'تُو (ﷺ) نے اغیار کو اپنوں کے برابر سمجھا',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/naat/tu-ne-aghyar-ko-apnon-ke-barabar-samjha/";
             },},{id: "urdu_poetry-اب-ہے-تعبیر-کے-دھوکے-میں-سرابوں-کا-سفر",
           title: 'اب ہے تعبیر کے دھوکے میں سرابوں کا سفر',
           description: "",
