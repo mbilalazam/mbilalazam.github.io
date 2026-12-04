@@ -348,6 +348,16 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/nazm/unwan-ho-tum-janan/";
+            },},{id: "urdu_poetry-فردیات-متفرق-و-نا-مکمل-اشعار",
+          title: 'فردیات/متفرق و نا مکمل اشعار',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/ghazal/faradiyat-mutafarriq-ashaar/";
+            },},{id: "urdu_poetry-میری-یاد-ہو-گی-نثری-نظم",
+          title: 'میری یاد ہو گی (نثری نظم)',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/nazm/meri-yaad-ho-gi/";
             },},{id: "urdu_poetry-ہو-جائے-کسی-طور-جو-تکمیلِ-تمنا",
           title: 'ہو جائے کسی طور جو تکمیلِ تمنا',
           description: "",
@@ -399,7 +409,7 @@ ninja.data = [{
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/noor-ka-hala-mere-dhyan-mein-utra/";
             },},{id: "urdu_poetry-عشق-گرداب-کی-صورت-ہے-سہارے-واجب",
-          title: 'عشق گرداب کی صورت ہے سہارے واجب',
+          title: 'عشق گرداب کی صورت ہے سہارے، واجب',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/ishq-girdab-ki-surat/";
@@ -553,8 +563,8 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/mujh-ko-imkan-ki-sarhad/";
-            },},{id: "urdu_poetry-چراغ-لے-کے-نکلنا-یا-شب-بسر-کرنا",
-          title: 'چراغ لے کے نکلنا یا شب بسر کرنا',
+            },},{id: "urdu_poetry-چراغ-لے-کے-نکلنا-کہ-شب-بسر-کرنا",
+          title: 'چراغ لے کے نکلنا کہ شب بسر کرنا',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/chiragh-le-ke-nikalna/";
@@ -588,6 +598,16 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/ab-hai-tabeer/";
+            },},{id: "urdu_poetry-تم-سے-زیادہ-کون-حسیں-ہے",
+          title: 'تم سے زیادہ کون حسیں ہے!',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/nazm/tum-se-zyada-kaun-haseen-hai/";
+            },},{id: "urdu_poetry-گریہ",
+          title: 'گریہ',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/nazm/girya/";
             },},{id: "urdu_posts-کچھ-ذکر-پاکستان-کے-عالمی-شہرت-یافتہ-ماہرِ-طبیعیات-ڈاکٹر-ریاض-الدین-کا",
           title: 'کچھ ذکر پاکستان کے عالمی شہرت یافتہ ماہرِ طبیعیات ڈاکٹر ریاض الدین کا...',
           description: "ڈاکٹر ریاض الدین — پاکستان کے عظیم سائنسدان، نظری طبیعیات کے ماہر اور ڈاکٹر عبدالسلام کے شاگردِ رشید کا تفصیلی تعارف۔",
