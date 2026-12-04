@@ -4,7 +4,7 @@ title: "نئی حکومت اور سائنسی شعور"
 author: "محمد بلال اعظم"
 date: 2018-07-31
 lang: ur
-tags: [urdu, blog, science, pakistan]
+tags: [science, policy, pakistan]
 # Converted from "Nayi Hukoomat aur Scienci Shaoor.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Nayi Hukoomat aur Scienci Shaoor.docx".
 ---

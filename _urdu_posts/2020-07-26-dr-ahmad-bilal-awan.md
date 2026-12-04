@@ -4,7 +4,7 @@ title: "ڈاکٹر احمد بلال اعوان"
 author: "محمد بلال اعظم"
 date: 2020-07-26
 lang: ur
-tags: [urdu, blog, science, interview]
+tags: [profile, interview, science]
 # Converted from "Dr. Ahmad Bilal Awan.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Dr. Ahmad Bilal Awan.docx".
 ---

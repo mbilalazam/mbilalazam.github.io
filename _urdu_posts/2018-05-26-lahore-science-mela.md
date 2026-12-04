@@ -4,7 +4,7 @@ title: "لاہور سائنس میلہ"
 author: "محمد بلال اعظم"
 date: 2018-05-26
 lang: ur
-tags: [urdu, blog, science, pakistan]
+tags: [science, outreach, pakistan]
 # Converted from "Lahore Science Mela 02.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Lahore Science Mela 02.docx".
 ---

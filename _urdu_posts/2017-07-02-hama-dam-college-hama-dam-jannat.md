@@ -4,7 +4,7 @@ title: "ہمہ دم کالج۔۔۔ ہمہ دم جنت"
 author: "محمد بلال اعظم"
 date: 2017-07-02
 lang: ur
-tags: [urdu, blog, education, sahiwal]
+tags: [memoir, education, sahiwal]
 # Converted from "Ae Meri Madar-e-Ilmi.docx".
 # Dated from the earliest copy of this article on disk, "My Poetry/Ae Meri Madar-e-Ilmi - Copy.docx".
 ---

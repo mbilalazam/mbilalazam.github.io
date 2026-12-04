@@ -4,7 +4,7 @@ title: "آئی ایل ایم میں احبابِ دلآویز کے ساتھ ای
 author: "محمد بلال اعظم"
 date: 2017-04-10
 lang: ur
-tags: [urdu, blog, sahiwal, education]
+tags: [memoir, education, sahiwal]
 # Converted from "Barbecue Night at ILM College, Sahiwal (01-Nov-2016).docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Barbecue Night at ILM College, Sahiwal (01-Nov-2016).docx".
 ---

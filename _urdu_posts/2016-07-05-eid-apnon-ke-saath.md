@@ -4,7 +4,7 @@ title: "عید 'اپنوں' کے ساتھ"
 author: "محمد بلال اعظم"
 date: 2016-07-05
 lang: ur
-tags: [urdu, blog, society]
+tags: [memoir, society]
 # Converted from "Old Homes, Orphans, Security Gaurds on Eid - Blog.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Old Homes on Eid.docx".
 ---

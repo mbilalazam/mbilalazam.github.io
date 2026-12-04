@@ -4,7 +4,7 @@ title: "دل کو پیٹوں کہ۔۔۔"
 author: "محمد بلال اعظم"
 date: 2017-07-04
 lang: ur
-tags: [urdu, blog, science, pakistan]
+tags: [science, education, pakistan]
 # Converted from "Dil Ko Peetoun Ke....docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Dil Ko Peetoun Ke ....pdf".
 ---

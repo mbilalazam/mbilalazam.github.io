@@ -4,7 +4,7 @@ title: "محمد احسان اللہ خان"
 author: "محمد بلال اعظم"
 date: 2017-01-03
 lang: ur
-tags: [urdu, blog, human-rights, pakistan]
+tags: [profile, human-rights, translation]
 # Converted from "Ehsan Ullah Khan (Translation).docx".
 # An Urdu translation of the English Wikipedia article "Ehsan Ullah Khan",
 # identified by its five section headings, the 9 February 1947 Gwadar

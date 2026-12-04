@@ -4,7 +4,7 @@ title: "ڈاکٹر عمران انور"
 author: "محمد بلال اعظم"
 date: 2020-08-25
 lang: ur
-tags: [urdu, blog, mathematics, interview]
+tags: [profile, interview, mathematics]
 thumbnail: /assets/img/posts/2020-08-25-dr-imran-anwar/image1.jpg
 # Converted from "Dr. Imran Anwar - Urdu.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Dr. Imran Anwar - Urdu.docx".

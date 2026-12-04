@@ -7,9 +7,8 @@ lang: ur
 alternate_language:
   lang: en
   url: /blog/2019/riazuddin/
-tags: [urdu, blog, riazuddin, physics, pakistan]
+tags: [profile, physics, abdus-salam, pakistan]
 image: /assets/img/posts/riazuddin/riazuddin_cover.jpg
-description: "ڈاکٹر ریاض الدین — پاکستان کے عظیم سائنسدان، نظری طبیعیات کے ماہر اور ڈاکٹر عبدالسلام کے شاگردِ رشید کا تفصیلی تعارف۔"
 ---
 
 <div class="urdu-text" lang="ur" dir="rtl">

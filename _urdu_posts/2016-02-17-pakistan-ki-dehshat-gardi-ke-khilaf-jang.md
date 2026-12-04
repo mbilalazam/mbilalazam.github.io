@@ -4,7 +4,7 @@ title: "پاکستان کی عالمی امن کے لئے دہشت گردی کے
 author: "محمد بلال اعظم"
 date: 2016-02-17
 lang: ur
-tags: [urdu, blog, pakistan, society]
+tags: [society, politics, pakistan]
 # Converted from "Pakistan ki Aalmi Aman ke liye Dhehshat Gardi ke Khilaaf Jang.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Pakistan ki Aalmi Aman ke liye Dhehshat Gardi ke Khilaaf Jang.docx".
 ---

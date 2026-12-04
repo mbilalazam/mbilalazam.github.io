@@ -4,7 +4,7 @@ title: "حلقہ اربابِ ذوق ساہیوال، اردو کا مستقبل
 author: "محمد بلال اعظم"
 date: 2020-07-26
 lang: ur
-tags: [urdu, blog, adab, sahiwal]
+tags: [adab, urdu-language, sahiwal]
 # Converted from "Halqa-e-Arbab-e-Zauq, Urdu ka Mustaqbil aur IkkeesviN Sadi.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Halqa-e-Arbab-e-Zauq, Urdu ka Mustaqbil aur IkkeesviN Sadi.docx".
 ---
