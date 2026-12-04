@@ -591,3 +591,56 @@ body .urdu-text,
   padding-top: 0.75rem;
   border-top: 1px solid var(--global-divider-color);
 }
+
+/* =========================================================
+   Urdu articles converted from the Word originals
+   ========================================================= */
+
+/* A section heading or an interview question inside an Urdu article.
+   The manuscript marks these by making the whole paragraph bold, which
+   is a Word convention, not a typographic one -- Nastaleeq has no bold
+   cut, so reproducing it would mean a synthetic stroke. They are marked
+   here by being headings instead, which is also what they are. */
+.urdu-text h2,
+.urdu-text h3 {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: right;
+  font-weight: 500;
+  line-height: 1.9;
+  margin: 2rem 0 0.75rem;
+}
+
+.urdu-text h3 {
+  font-size: 1.5rem;
+}
+
+.urdu-text h2 {
+  font-size: 1.7rem;
+}
+
+/* An image caption carried over from the Word original. */
+.urdu-text .urdu-caption {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: center;
+  font-size: 1.15rem;
+  line-height: 1.9;
+}
+
+/* The signature block the Word originals end with -- "مترجم: ...", the
+   writer's city, the magazine. Kept because it says more than the
+   byline does, set quietly because it is not part of the article. */
+.urdu-text .urdu-note {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 2;
+  color: var(--global-text-color-light);
+  margin-top: 2rem;
+}
+
+.urdu-text a {
+  color: var(--global-theme-color);
+}
