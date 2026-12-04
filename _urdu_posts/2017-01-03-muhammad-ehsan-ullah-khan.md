@@ -6,10 +6,19 @@ date: 2017-01-03
 lang: ur
 tags: [urdu, blog, human-rights, pakistan]
 # Converted from "Ehsan Ullah Khan (Translation).docx".
+# An Urdu translation of the English Wikipedia article "Ehsan Ullah Khan",
+# identified by its five section headings, the 9 February 1947 Gwadar
+# birth, September 1967 Bhatta Mazdoor Mahaz, the 40,000 children, the
+# Canary Islands visit of April 2016, and the Kailash Satyarthi quotation
+# of 7 May 2015, all of which match. Wikipedia is CC BY-SA 4.0, so the
+# translation is a derivative work and the attribution on the page is
+# required, not a courtesy.
 # Dated from the earliest copy of this article on disk, "My Articles/Ehsan Ullah Khan (Translation).docx".
 ---
 
 <div class="urdu-text" lang="ur" dir="rtl">
+
+<p class="urdu-source" lang="ur" dir="rtl">یہ تحریر انگریزی ویکیپیڈیا کے مضمون <a href="https://en.wikipedia.org/wiki/Ehsan_Ullah_Khan" target="_blank" rel="noopener" dir="ltr">Ehsan Ullah Khan</a> کا اردو ترجمہ ہے، جو CC BY-SA 4.0 کے تحت دستیاب ہے۔</p>
 
 <p>محمد احسان اللہ خان 9 فروری 1947ء کو گوادر بلوچستان میں پیدا ہوئے۔ آپ بانڈڈ لیبر لبریشن فرنٹ پاکستان کے بانی ہیں۔ اس تنظیم نے پاکستان میں ایک لاکھ سے زائد غلام مزدوروں کو رہائی دلوائی۔ احسان اللہ خان نے بھٹہ مزدوروں کے حقوق کے لئے برک کِلن ورکرز فرنٹ کی بنیاد رکھی اور بانڈڈ لیبر لبریشن فرنٹ (گلوبل) بھی قائم کی۔ یہ تنظیمیں پاکستان اور جنوبی ایشیاء میں بندھوا مزدور پہ ہونے والے مظالم اور مزدور بچوں کے ساتھ برتے گئے غلامانہ  رویے کے خلاف آواز بلند کرتی ہیں۔ آپ سویڈن میں گلوبل مارچ کے نیشنل کوآرڈینیٹر بھی رہے۔</p>
 

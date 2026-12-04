@@ -680,3 +680,18 @@ blockquote.urdu-quote p:last-child {
   color: var(--global-text-color-light);
   margin: -0.5rem 0 1.25rem;
 }
+
+/* Where a translated article says what it was translated from. It is the
+   first thing in the article because a reader should know before they
+   start, not after. */
+.urdu-text .urdu-source {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: right;
+  font-size: 1.1rem;
+  line-height: 2;
+  color: var(--global-text-color-light);
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
