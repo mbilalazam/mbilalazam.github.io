@@ -566,3 +566,28 @@ body .urdu-text,
   color: var(--global-text-color-light);
   margin: -0.5rem 0 0.5rem;
 }
+
+/* The manuscript's two ٭ footnotes -- the gloss on شہرِ ضیا, and the
+   dedication on one couplet of نذرِ جعفر شیرازی. The marker is a ٭ in the
+   verse itself, so it is lifted out of the line rather than left to sit
+   on the baseline as though it were a word, and the note is set below
+   the poem at the size of the byline labels. */
+.urdu-page .post-content .urdu-fn {
+  font-size: 0.7em;
+  vertical-align: super;
+  line-height: 0;
+  color: var(--global-text-color-light);
+}
+
+.urdu-page .post-content .urdu-footnote {
+  direction: rtl;
+  text-align: right;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: 1.15rem;
+  line-height: 2;
+  color: var(--global-text-color-light);
+  max-width: 44rem;
+  margin: 1.5rem auto 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--global-divider-color);
+}

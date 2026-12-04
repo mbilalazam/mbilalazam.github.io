@@ -344,11 +344,11 @@ sort_last: true
 
 <hr class="urdu-sep">
 
+<p class="urdu-note" lang="ur">(جون سے معذرت)</p>
 <div class="urdu-poetry" lang="ur">
 اب مجھے یاد بھی نہیں رہتا<br>
 "تم مری کون سی محبت ہو"
 </div>
-<p class="urdu-note" lang="ur">(جون سے معذرت)</p>
 
 <hr class="urdu-sep">
 
