@@ -32,16 +32,22 @@ urdu: true
   {%- assign hamd = poems | where: 'form', 'hamd' -%}
   {%- assign naat = poems | where: 'form', 'naat' -%}
   {%- assign hamd_naat = hamd | concat: naat | sort: 'date' -%}
-  {%- comment -%}
-    Anything marked sort_last drops to the foot of the column whatever
-    its date -- متفرق نعتیہ اشعار, a gathering of odd couplets, which
-    belongs after the complete poems.
-  {%- endcomment -%}
-  {%- assign hn_last = hamd_naat | where: 'sort_last', true -%}
-  {%- assign hn_rest = hamd_naat | where_exp: 'p', 'p.sort_last != true' -%}
-  {%- assign hamd_naat = hn_rest | concat: hn_last -%}
   {%- assign nazmein = poems | where: 'form', 'nazm' -%}
   {%- assign ghazlein = poems | where: 'form', 'ghazal' -%}
+
+  {%- comment -%}
+    Anything marked sort_last drops to the foot of its own column
+    whatever its date: متفرق نعتیہ اشعار and فردیات/متفرق و نا مکمل
+    اشعار, gatherings of odd couplets, which belong after the complete
+    poems. Applied to every column, not just the first -- the ghazal
+    miscellany was landing in the middle of its column by date.
+  {%- endcomment -%}
+  {%- assign hn_last = hamd_naat | where: 'sort_last', true -%}
+  {%- assign hamd_naat = hamd_naat | where_exp: 'p', 'p.sort_last != true' | concat: hn_last -%}
+  {%- assign nz_last = nazmein | where: 'sort_last', true -%}
+  {%- assign nazmein = nazmein | where_exp: 'p', 'p.sort_last != true' | concat: nz_last -%}
+  {%- assign gh_last = ghazlein | where: 'sort_last', true -%}
+  {%- assign ghazlein = ghazlein | where_exp: 'p', 'p.sort_last != true' | concat: gh_last -%}
 
   <div class="poetry-columns">
     {% include urdu-poetry-column.liquid heading="حمد و نعت" poems=hamd_naat empty="ابھی تک کوئی حمد یا نعت شامل نہیں کی گئی۔" full=true %}

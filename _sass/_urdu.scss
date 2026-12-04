@@ -536,3 +536,33 @@ body .urdu-text,
   border-top: 1px solid var(--global-divider-color);
   opacity: 1;
 }
+
+/* Free verse and prose poems -- گریہ, میری یاد ہو گی.
+
+   The manuscript sets these with Word's "justified" (jc="both"), while
+   the ghazals and the metrical nazms use "distributed" (jc="distribute"),
+   which stretches the last line of every stanza out to the measure too.
+   .urdu-poetry does the distributed version; this modifier returns the
+   last line to its natural width and widens the measure, because these
+   lines are long and uneven and stretching each one pulls the poem
+   apart. Written after .urdu-poetry so it wins the tie at equal
+   specificity when both classes are on the element. */
+.urdu-poetry-free {
+  max-width: 44rem;
+  text-align: justify;
+  text-align-last: auto;
+}
+
+/* The occasion a piece was written on, as the manuscript gives it in
+   parentheses -- "(جون سے معذرت)". Set apart from the verse: run in as a
+   line it would be read as part of the poem, and justified it would be
+   stretched across the measure like one. */
+.urdu-page .post-content .urdu-note {
+  direction: rtl;
+  text-align: center;
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: var(--global-text-color-light);
+  margin: -0.5rem 0 0.5rem;
+}
