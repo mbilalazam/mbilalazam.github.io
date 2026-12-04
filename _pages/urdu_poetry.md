@@ -49,10 +49,10 @@ urdu: true
   {%- assign gh_last = ghazlein | where: 'sort_last', true -%}
   {%- assign ghazlein = ghazlein | where_exp: 'p', 'p.sort_last != true' | concat: gh_last -%}
 
-  <div class="poetry-columns">
-    {% include urdu-poetry-column.liquid heading="حمد و نعت" poems=hamd_naat empty="ابھی تک کوئی حمد یا نعت شامل نہیں کی گئی۔" full=true %}
-    {% include urdu-poetry-column.liquid heading="نظمیں" poems=nazmein empty="ابھی تک کوئی نظم شامل نہیں کی گئی۔" %}
-    {% include urdu-poetry-column.liquid heading="غزلیں" poems=ghazlein empty="ابھی تک کوئی غزل شامل نہیں کی گئی۔" %}
+  <div class="urdu-index">
+    {% include urdu-index-card.liquid heading="حمد و نعت" items=hamd_naat empty="ابھی تک کوئی حمد یا نعت شامل نہیں کی گئی۔" full=true %}
+    {% include urdu-index-card.liquid heading="نظمیں" items=nazmein empty="ابھی تک کوئی نظم شامل نہیں کی گئی۔" %}
+    {% include urdu-index-card.liquid heading="غزلیں" items=ghazlein empty="ابھی تک کوئی غزل شامل نہیں کی گئی۔" %}
   </div>
 
   {%- if poems.size == 0 -%}

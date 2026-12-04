@@ -1,6 +1,6 @@
 ---
 layout: post
-title: ""دل گرفتہ ہی سہی، بزم سجا لی جائے""
+title: "دل گرفتہ ہی سہی، بزم سجا لی جائے"
 author: "محمد بلال اعظم"
 date: 2014-07-01
 slug: dil-girifta-hi-sahi-bazm-saja-li-jaye

@@ -56,31 +56,34 @@ urdu: true
   {%- endif -%}
 
   {%- comment -%}
-    The posts are grouped under the sections in _data/urdu_categories.yml
-    rather than run together in one list. Each post carries exactly one
-    `category`, so it appears in exactly one section and the page reads
-    as a table of contents. Anything without a recognised category falls
-    into a last section rather than disappearing.
+    The posts are listed by section, in the same card an index entry
+    takes on /urdu/poetry/: heading, then the titles numbered. Sections
+    and their order come from _data/urdu_categories.yml. Each post
+    carries exactly one `category`, so it appears in exactly one card,
+    and anything with an unrecognised one falls into a last card rather
+    than disappearing from the page.
   {%- endcomment -%}
   {%- assign shown = "" | split: "" -%}
-  {%- for section in site.data.urdu_categories -%}
-    {%- assign group = urdu_docs | where: "category", section.key -%}
-    {%- if group.size > 0 -%}
-      {%- assign shown = shown | concat: group -%}
-      <h2 class="urdu-blog-section" lang="ur" dir="rtl">{{ section.label }}</h2>
-      {% include urdu-blog-list.liquid posts=group %}
-    {%- endif -%}
-  {%- endfor -%}
+  <div class="urdu-index">
+    {%- for section in site.data.urdu_categories -%}
+      {%- assign group = urdu_docs | where: "category", section.key -%}
+      {%- if group.size > 0 -%}
+        {%- assign shown = shown | concat: group -%}
+        {% include urdu-index-card.liquid heading=section.label items=group %}
+      {%- endif -%}
+    {%- endfor -%}
 
-  {%- assign rest = "" | split: "" -%}
-  {%- for post in urdu_docs -%}
-    {%- unless shown contains post -%}{%- assign one = "" | split: "" | push: post -%}
-      {%- assign rest = rest | concat: one -%}{%- endunless -%}
-  {%- endfor -%}
-  {%- if rest.size > 0 -%}
-    <h2 class="urdu-blog-section" lang="ur" dir="rtl">متفرق</h2>
-    {% include urdu-blog-list.liquid posts=rest %}
-  {%- endif -%}
+    {%- assign rest = "" | split: "" -%}
+    {%- for post in urdu_docs -%}
+      {%- unless shown contains post -%}
+        {%- assign one = "" | split: "" | push: post -%}
+        {%- assign rest = rest | concat: one -%}
+      {%- endunless -%}
+    {%- endfor -%}
+    {%- if rest.size > 0 -%}
+      {% include urdu-index-card.liquid heading="متفرق" items=rest %}
+    {%- endif -%}
+  </div>
 
   {%- if urdu_docs.size == 0 -%}
     <p>ابھی تک کوئی اردو بلاگ پوسٹ نہیں ہے۔</p>

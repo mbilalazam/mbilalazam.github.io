@@ -441,7 +441,7 @@ blockquote.urdu-quote p:last-child {
    In right-to-left flow the first of those two lands on the right, so
    they read نظمیں then غزلیں from the right. */
 
-.poetry-columns {
+.urdu-index {
   direction: rtl;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -450,17 +450,17 @@ blockquote.urdu-quote p:last-child {
   align-items: start;
 }
 
-.poetry-column-full {
+.urdu-index-card-full {
   grid-column: 1 / -1;
 }
 
 @media (max-width: 640px) {
-  .poetry-columns {
+  .urdu-index {
     grid-template-columns: 1fr;
   }
 }
 
-.poetry-column {
+.urdu-index-card {
   border: 1px solid var(--global-divider-color);
   border-radius: 6px;
   overflow: hidden;
@@ -518,7 +518,7 @@ blockquote.urdu-quote p:last-child {
     }
   }
 
-  .poetry-empty {
+  .urdu-index-empty {
     font-family: "Jameel Noori Nastaleeq", serif !important;
     direction: rtl;
     text-align: center;
@@ -694,26 +694,4 @@ blockquote.urdu-quote p:last-child {
   margin: 0 0 1.5rem;
   padding-bottom: 0.75rem;
   border-bottom: 1px solid var(--global-divider-color);
-}
-
-/* The section headings on /urdu/blogs/. The page groups its posts under
-   them, so the heading has to read as a divider between groups rather
-   than as another title in the list: hence the rule above it and the
-   quieter weight. */
-.urdu-page .urdu-blog-section {
-  font-family: "Jameel Noori Nastaleeq", serif !important;
-  direction: rtl;
-  text-align: right;
-  font-size: 1.8rem;
-  line-height: 2;
-  font-weight: 500;
-  color: var(--global-theme-color);
-  /* No rule of its own: .post-list already draws one under every entry,
-     so a border here put two hairlines a few pixels apart at every
-     section break. The space and the colour do the separating. */
-  margin: 3rem 0 0.75rem;
-}
-
-.urdu-page .urdu-blog-section:first-of-type {
-  margin-top: 1rem;
 }

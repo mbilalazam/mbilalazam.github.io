@@ -1,9 +1,12 @@
 {%- comment -%}
-  One form's column on /urdu/poetry/.
+  One card in an index: a heading and a numbered list of links.
+
+  Used by /urdu/poetry/ for each verse form and by /urdu/blogs/ for
+  each category.
 
   Parameters:
     heading  the Urdu name of the form ("غزلیں")
-    poems    the documents in that form, already sorted
+    items    the documents in that card, already sorted
     empty    what to say when there are none yet
     full     true for a column that spans the whole grid row
 
@@ -13,17 +16,17 @@
   renumber every poem in the column each time one is added, so a number
   quoted anywhere would go stale.
 {%- endcomment -%}
-<section class="poetry-column{% if include.full %} poetry-column-full{% endif %}">
+<section class="urdu-index-card{% if include.full %} urdu-index-card-full{% endif %}">
   <h2 lang="ur" dir="rtl">{{ include.heading }}</h2>
-  {%- if include.poems.size > 0 -%}
+  {%- if include.items.size > 0 -%}
     <ol lang="ur" dir="rtl">
-      {%- for poem in include.poems -%}
+      {%- for poem in include.items -%}
         <li>
           <a href="{{ poem.url | relative_url }}">{{ poem.title }}</a>
         </li>
       {%- endfor -%}
     </ol>
   {%- else -%}
-    <p class="poetry-empty" lang="ur" dir="rtl">{{ include.empty }}</p>
+    <p class="urdu-index-empty" lang="ur" dir="rtl">{{ include.empty }}</p>
   {%- endif -%}
 </section>
