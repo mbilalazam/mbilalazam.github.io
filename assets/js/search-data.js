@@ -608,11 +608,71 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/nazm/girya/";
+            },},{id: "urdu_posts-پاکستان-کی-عالمی-امن-کے-لئے-دہشت-گردی-کے-خلاف-جنگ",
+          title: 'پاکستان کی عالمی امن کے لئے دہشت گردی کے خلاف جنگ',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/pakistan-ki-dehshat-gardi-ke-khilaf-jang/";
+            },},{id: "urdu_posts-عید-39-اپنوں-39-کے-ساتھ",
+          title: 'عید &amp;#39;اپنوں&amp;#39; کے ساتھ',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/eid-apnon-ke-saath/";
+            },},{id: "urdu_posts-محمد-احسان-اللہ-خان",
+          title: 'محمد احسان اللہ خان',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/muhammad-ehsan-ullah-khan/";
+            },},{id: "urdu_posts-آئی-ایل-ایم-میں-احبابِ-دلآویز-کے-ساتھ-ایک-شام",
+          title: 'آئی ایل ایم میں احبابِ دلآویز کے ساتھ ایک شام',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/ilm-college-mein-ek-shaam/";
+            },},{id: "urdu_posts-ہمہ-دم-کالج-ہمہ-دم-جنت",
+          title: 'ہمہ دم کالج۔۔۔ ہمہ دم جنت',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/hama-dam-college-hama-dam-jannat/";
+            },},{id: "urdu_posts-دل-کو-پیٹوں-کہ",
+          title: 'دل کو پیٹوں کہ۔۔۔',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/dil-ko-peetoun-ke/";
+            },},{id: "urdu_posts-سائنسی-سوسائیٹیاں-اور-نمائشی-میلے",
+          title: 'سائنسی سوسائیٹیاں اور نمائشی میلے',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/science-societies-aur-numaishi-mele/";
+            },},{id: "urdu_posts-لاہور-سائنس-میلہ",
+          title: 'لاہور سائنس میلہ',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/lahore-science-mela/";
+            },},{id: "urdu_posts-نئی-حکومت-اور-سائنسی-شعور",
+          title: 'نئی حکومت اور سائنسی شعور',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/nai-hukoomat-aur-scienci-shaoor/";
+            },},{id: "urdu_posts-ڈاکٹر-احمد-بلال-اعوان",
+          title: 'ڈاکٹر احمد بلال اعوان',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/dr-ahmad-bilal-awan/";
+            },},{id: "urdu_posts-حلقہ-اربابِ-ذوق-ساہیوال-اردو-کا-مستقبل-اور-اکیسویں-صدی",
+          title: 'حلقہ اربابِ ذوق ساہیوال، اردو کا مستقبل اور اکیسویں صدی',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/halqa-e-arbab-e-zauq-aur-urdu-ka-mustaqbil/";
             },},{id: "urdu_posts-کچھ-ذکر-پاکستان-کے-عالمی-شہرت-یافتہ-ماہرِ-طبیعیات-ڈاکٹر-ریاض-الدین-کا",
           title: 'کچھ ذکر پاکستان کے عالمی شہرت یافتہ ماہرِ طبیعیات ڈاکٹر ریاض الدین کا...',
           description: "ڈاکٹر ریاض الدین — پاکستان کے عظیم سائنسدان، نظری طبیعیات کے ماہر اور ڈاکٹر عبدالسلام کے شاگردِ رشید کا تفصیلی تعارف۔",
           section: "Urdu_posts",handler: () => {
               window.location.href = "/urdu/blogs/urdu-riazuddin/";
+            },},{id: "urdu_posts-ڈاکٹر-عمران-انور",
+          title: 'ڈاکٹر عمران انور',
+          description: "",
+          section: "Urdu_posts",handler: () => {
+              window.location.href = "/urdu/blogs/dr-imran-anwar/";
             },},{
         id: 'social-email',
         title: 'email',
