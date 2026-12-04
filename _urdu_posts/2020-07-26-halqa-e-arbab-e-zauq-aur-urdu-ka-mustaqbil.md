@@ -5,6 +5,7 @@ author: "محمد بلال اعظم"
 date: 2020-07-26
 lang: ur
 tags: [adab, urdu-language, sahiwal]
+category: adab
 # Converted from "Halqa-e-Arbab-e-Zauq, Urdu ka Mustaqbil aur IkkeesviN Sadi.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Halqa-e-Arbab-e-Zauq, Urdu ka Mustaqbil aur IkkeesviN Sadi.docx".
 ---

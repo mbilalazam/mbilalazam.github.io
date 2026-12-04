@@ -55,21 +55,32 @@ urdu: true
     <hr>
   {%- endif -%}
 
-  {%- comment %} LIST ALL URDU POSTS {%- endcomment -%}
-  <ul class="post-list" style="font-family: 'Jameel Noori Nastaleeq', serif;">
-    {%- for post in urdu_docs -%}
-      <li>
-        <h3><a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        {% if post.description %}<p>{{ post.description }}</p>{% endif %}
-        <p class="post-meta">
-          <i class="fa-solid fa-calendar fa-sm"></i> {% include urdu-date.liquid date=post.date %}
-          &nbsp; &middot; &nbsp;
-          {% assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 %}
-          {{ read_time }} منٹ پڑھنے کا وقت
-        </p>
-      </li>
-    {%- endfor -%}
-  </ul>
+  {%- comment -%}
+    The posts are grouped under the sections in _data/urdu_categories.yml
+    rather than run together in one list. Each post carries exactly one
+    `category`, so it appears in exactly one section and the page reads
+    as a table of contents. Anything without a recognised category falls
+    into a last section rather than disappearing.
+  {%- endcomment -%}
+  {%- assign shown = "" | split: "" -%}
+  {%- for section in site.data.urdu_categories -%}
+    {%- assign group = urdu_docs | where: "category", section.key -%}
+    {%- if group.size > 0 -%}
+      {%- assign shown = shown | concat: group -%}
+      <h2 class="urdu-blog-section" lang="ur" dir="rtl">{{ section.label }}</h2>
+      {% include urdu-blog-list.liquid posts=group %}
+    {%- endif -%}
+  {%- endfor -%}
+
+  {%- assign rest = "" | split: "" -%}
+  {%- for post in urdu_docs -%}
+    {%- unless shown contains post -%}{%- assign one = "" | split: "" | push: post -%}
+      {%- assign rest = rest | concat: one -%}{%- endunless -%}
+  {%- endfor -%}
+  {%- if rest.size > 0 -%}
+    <h2 class="urdu-blog-section" lang="ur" dir="rtl">متفرق</h2>
+    {% include urdu-blog-list.liquid posts=rest %}
+  {%- endif -%}
 
   {%- if urdu_docs.size == 0 -%}
     <p>ابھی تک کوئی اردو بلاگ پوسٹ نہیں ہے۔</p>

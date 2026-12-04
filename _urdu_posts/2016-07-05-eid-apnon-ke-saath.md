@@ -5,6 +5,7 @@ author: "محمد بلال اعظم"
 date: 2016-07-05
 lang: ur
 tags: [memoir, society]
+category: memoir
 # Converted from "Old Homes, Orphans, Security Gaurds on Eid - Blog.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Old Homes on Eid.docx".
 ---

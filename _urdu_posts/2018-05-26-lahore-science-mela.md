@@ -5,6 +5,7 @@ author: "محمد بلال اعظم"
 date: 2018-05-26
 lang: ur
 tags: [science, outreach, pakistan]
+category: science
 # Converted from "Lahore Science Mela 02.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Lahore Science Mela 02.docx".
 ---

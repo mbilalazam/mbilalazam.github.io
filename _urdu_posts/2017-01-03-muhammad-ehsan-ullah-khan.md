@@ -5,6 +5,7 @@ author: "محمد بلال اعظم"
 date: 2017-01-03
 lang: ur
 tags: [profile, human-rights, translation]
+category: profile
 # Converted from "Ehsan Ullah Khan (Translation).docx".
 # An Urdu translation of the English Wikipedia article "Ehsan Ullah Khan",
 # identified by its five section headings, the 9 February 1947 Gwadar

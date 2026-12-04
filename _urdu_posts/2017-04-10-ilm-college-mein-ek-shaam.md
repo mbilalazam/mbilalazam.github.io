@@ -5,6 +5,7 @@ author: "محمد بلال اعظم"
 date: 2017-04-10
 lang: ur
 tags: [memoir, education, sahiwal]
+category: memoir
 # Converted from "Barbecue Night at ILM College, Sahiwal (01-Nov-2016).docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Barbecue Night at ILM College, Sahiwal (01-Nov-2016).docx".
 ---

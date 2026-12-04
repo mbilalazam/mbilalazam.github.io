@@ -5,6 +5,7 @@ author: "محمد بلال اعظم"
 date: 2017-07-04
 lang: ur
 tags: [science, education, pakistan]
+category: science
 # Converted from "Dil Ko Peetoun Ke....docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Dil Ko Peetoun Ke ....pdf".
 ---

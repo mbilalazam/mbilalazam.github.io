@@ -1,0 +1,16 @@
+# The sections /urdu/blogs/ groups its posts under, in this order.
+#
+# One category per post, unlike tags: a post appears in exactly one
+# section, so the page reads as a table of contents rather than as the
+# same thirteen posts shuffled into overlapping piles. The key matches
+# the `category` in a post's front matter.
+- key: profile
+  label: شخصیات
+- key: science
+  label: سائنس اور معاشرہ
+- key: memoir
+  label: یادداشتیں
+- key: adab
+  label: ادب و زبان
+- key: society
+  label: سماج و سیاست

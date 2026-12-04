@@ -5,6 +5,7 @@ author: "محمد بلال اعظم"
 date: 2018-01-11
 lang: ur
 tags: [science, outreach, pakistan]
+category: science
 thumbnail: /assets/img/posts/2018-01-11-science-societies-aur-numaishi-mele/image1.jpeg
 # Converted from "Science Societies aur Maley.docx".
 # Dated from the earliest copy of this article on disk, "My Articles/Science Societies aur Maley.docx".

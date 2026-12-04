@@ -8,6 +8,7 @@ alternate_language:
   lang: en
   url: /blog/2019/riazuddin/
 tags: [profile, physics, abdus-salam, pakistan]
+category: profile
 image: /assets/img/posts/riazuddin/riazuddin_cover.jpg
 ---
 
