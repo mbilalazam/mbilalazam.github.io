@@ -248,13 +248,13 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/aao-roothe-hue-logon/";
-            },},{id: "urdu_poetry-عذاب-آشنا-چہرہ-لئے-جو-پھرتا-ہے",
-          title: 'عذاب آشنا چہرہ لئے جو پھرتا ہے',
+            },},{id: "urdu_poetry-عذاب-آشنا-چہرہ-لیے-جو-پھرتا-ہے",
+          title: 'عذاب آشنا چہرہ لیے جو پھرتا ہے',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/azab-ashna-chehra-liye-jo-phirta-hai/";
-            },},{id: "urdu_poetry-کچھ-ایسی-اب-کے-چلی-شہر-میں-ہوائے-ہجر",
-          title: 'کچھ ایسی اب کے چلی شہر میں ہوائے ہجر',
+            },},{id: "urdu_poetry-کچھ-ایسی-اب-کے-چلی-شہر-میں-ہواے-ہجر",
+          title: 'کچھ ایسی اب کے چلی شہر میں ہواے ہجر',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/kuch-aisi-ab-ke-chali/";
@@ -273,13 +273,13 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/deewana-hoon-pathar-se/";
-            },},{id: "urdu_poetry-ان-جاگتی-آنکھوں-نے-دیکھا-اک-خواب-سنہرے-موسم-کا",
-          title: 'ان جاگتی آنکھوں نے دیکھا، اک خواب سنہرے موسم کا',
+            },},{id: "urdu_poetry-اِن-جاگتی-آنکھوں-نے-دیکھا-اک-خواب-سنہرے-موسم-کا",
+          title: 'اِن جاگتی آنکھوں نے دیکھا، اک خواب سنہرے موسم کا',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/in-jaagti-aankhon-ne-dekha/";
-            },},{id: "urdu_poetry-اس-بار-سمندر-کا-کنارہ-بھی-نہیں-تھا",
-          title: 'اس بار سمندر کا کنارہ بھی نہیں تھا',
+            },},{id: "urdu_poetry-اِس-بار-سمندر-کا-کنارہ-بھی-نہیں-تھا",
+          title: 'اِس بار سمندر کا کنارہ بھی نہیں تھا',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/is-baar-samandar/";
@@ -323,13 +323,13 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/naat/ta-abad-chamkein-ge-ye-noor-ke-haale-tere/";
-            },},{id: "urdu_poetry-دل-گرفتہ-ہی-سہی-بزم-سجا-لی-جائے",
-          title: 'دل گرفتہ ہی سہی، بزم سجا لی جائے',
+            },},{id: "urdu_poetry-",
+          title: '',
           description: "",
           section: "Urdu_poetry",handler: () => {
-              window.location.href = "/urdu/poetry/ghazal/dil-girifta-hi-sahi-bazm-saja-li-jaye/";
-            },},{id: "urdu_poetry-اس-دل-کی-بند-کتابوں-میں-کوئی-شخص-تمہارے-بعد-نہیں",
-          title: 'اس دل کی بند کتابوں میں، کوئی شخص تمہارے بعد نہیں',
+              window.location.href = "/urdu/poetry/2014-07-01-ghazal-dil-girifta-hi-sahi-bazm-saja-li-jaye/";
+            },},{id: "urdu_poetry-اِس-دل-کی-بند-کتابوں-میں-کوئی-شخص-تمھارے-بعد-نہیں",
+          title: 'اِس دل کی بند کتابوں میں، کوئی شخص تمھارے بعد نہیں',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/is-dil-ki-band-kitabon/";
@@ -418,8 +418,8 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/ne-dost-mile-humko-na-aghyar-mukammal/";
-            },},{id: "urdu_poetry-ہے-ترا-ہجر-مسلسل-مری-وحشت-کے-لئے",
-          title: 'ہے ترا ہجر مسلسل مری وحشت کے لئے',
+            },},{id: "urdu_poetry-ہے-ترا-ہجر-مسلسل-مری-وحشت-کے-لیے",
+          title: 'ہے ترا ہجر مسلسل مری وحشت کے لیے',
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/ghazal/hai-tera-hijr-musalsal/";
