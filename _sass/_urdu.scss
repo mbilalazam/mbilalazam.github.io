@@ -506,3 +506,33 @@ body .urdu-text,
     padding: 1rem;
   }
 }
+
+/* The ٭٭٭ divider between the self-contained pieces on a page that holds
+   several of them, such as متفرق نعتیہ اشعار. It is the manuscript's own
+   separator rather than a rule, which is how the pieces are divided in
+   the book.
+
+   It is set outside .urdu-poetry deliberately: that class justifies its
+   last line, which would smear three characters across the measure. */
+/* The thematic break between the self-contained pieces on a page that
+   holds several of them, such as متفرق نعتیہ اشعار.
+
+   A short hairline rather than the manuscript's ٭٭٭: the same
+   var(--global-divider-color) line that brackets the byline above it and
+   outlines the cards on /urdu/poetry/, so the page reads as part of the
+   site and the mark follows the theme into dark mode. An <hr> is also
+   what this is semantically -- a thematic break, not a line of verse.
+
+   Three classes deep on purpose. _includes/urdu-style.liquid emits an
+   inline <style> with .post-content [lang='ur'] { text-align: justify },
+   two classes in the <head> after main.css, so a two-class rule here
+   loses the tie; and Bootstrap's own hr rule has to be overridden for
+   the width, margin and opacity. */
+.urdu-page .post-content hr.urdu-sep {
+  width: 4.5rem;
+  max-width: 40%;
+  margin: 1rem auto 2.25rem;
+  border: 0;
+  border-top: 1px solid var(--global-divider-color);
+  opacity: 1;
+}

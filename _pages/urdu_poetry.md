@@ -32,6 +32,14 @@ urdu: true
   {%- assign hamd = poems | where: 'form', 'hamd' -%}
   {%- assign naat = poems | where: 'form', 'naat' -%}
   {%- assign hamd_naat = hamd | concat: naat | sort: 'date' -%}
+  {%- comment -%}
+    Anything marked sort_last drops to the foot of the column whatever
+    its date -- متفرق نعتیہ اشعار, a gathering of odd couplets, which
+    belongs after the complete poems.
+  {%- endcomment -%}
+  {%- assign hn_last = hamd_naat | where: 'sort_last', true -%}
+  {%- assign hn_rest = hamd_naat | where_exp: 'p', 'p.sort_last != true' -%}
+  {%- assign hamd_naat = hn_rest | concat: hn_last -%}
   {%- assign nazmein = poems | where: 'form', 'nazm' -%}
   {%- assign ghazlein = poems | where: 'form', 'ghazal' -%}
 
