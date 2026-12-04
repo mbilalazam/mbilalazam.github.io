@@ -49,6 +49,4 @@ tags: [urdu, blog, science, pakistan]
 
 <p class="urdu-verse">اب جس کے جی میں آئے، وہی پائے روشنی<br>ہم نے تو دل جلا کے سرِ عام رکھ دیا</p>
 
-<p class="urdu-note">محمد بلال اعظم</p>
-
 </div>

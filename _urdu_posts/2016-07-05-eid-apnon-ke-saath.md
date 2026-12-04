@@ -41,6 +41,4 @@ tags: [urdu, blog, society]
 
 <p>ہمارے سر پہ ہیں جو ہاتھ برکتوں والے</p>
 
-<p class="urdu-note">(محمد بلال اعظم)</p>
-
 </div>

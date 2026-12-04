@@ -110,15 +110,38 @@ body .urdu-text,
   font-style: normal !important;
 }
 
-/* For RTL: intentionally reversed to show opening quote on right side */
-.urdu-quote::before {
-  content: "”"; /* opening (right) */
+/* The quotation marks are supplied here, once, and the text of the quote
+   carries none of its own -- the Word originals opened variously with
+   ’’, ” or a plain ", and the stylesheet was adding its pair on top of
+   whichever one was there, so every quotation began and ended with two
+   marks.
+
+   ’’ opens and ‘‘ closes, which is the Urdu convention and the one most
+   of the originals use. In a right-to-left block ::before sits at the
+   right edge, which is where a quotation opens, and ::after at the left.
+
+   The marks hang off the first and last paragraph rather than off the
+   blockquote itself. A quotation that runs to several paragraphs is one
+   blockquote, and a mark on the block would be laid out after the last
+   paragraph as a line of its own instead of closing its final sentence. */
+.urdu-quote > p:first-child::before,
+p.urdu-quote::before {
+  content: "’’";
   margin-left: 0.25rem;
 }
 
-.urdu-quote::after {
-  content: "“"; /* closing (right) */
+.urdu-quote > p:last-child::after,
+p.urdu-quote::after {
+  content: "‘‘";
   margin-right: 0.25rem;
+}
+
+blockquote.urdu-quote p {
+  margin: 0 0 0.75rem;
+}
+
+blockquote.urdu-quote p:last-child {
+  margin-bottom: 0;
 }
 
 /* =========================================================
@@ -643,4 +666,17 @@ body .urdu-text,
 
 .urdu-text a {
   color: var(--global-theme-color);
+}
+
+/* The reference a quotation cites -- "(الجاثیہ 45:13)". It sits outside
+   the blockquote because it is not part of what was said: left inside,
+   the closing mark would fall after the citation and so enclose it. */
+.urdu-text .urdu-cite {
+  font-family: "Jameel Noori Nastaleeq", serif !important;
+  direction: rtl;
+  text-align: left;
+  font-size: 1.1rem;
+  line-height: 2;
+  color: var(--global-text-color-light);
+  margin: -0.5rem 0 1.25rem;
 }

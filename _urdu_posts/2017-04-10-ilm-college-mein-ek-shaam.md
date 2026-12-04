@@ -27,6 +27,4 @@ tags: [urdu, blog, sahiwal, education]
 
 <p class="urdu-verse">جلتا رہے دیا، جو روشن ہے</p>
 
-<p class="urdu-note">(محمد بلال اعظم)</p>
-
 </div>
