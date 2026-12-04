@@ -665,7 +665,7 @@ ninja.data = [{
               window.location.href = "/urdu/blogs/halqa-e-arbab-e-zauq-aur-urdu-ka-mustaqbil/";
             },},{id: "urdu_posts-کچھ-ذکر-پاکستان-کے-عالمی-شہرت-یافتہ-ماہرِ-طبیعیات-ڈاکٹر-ریاض-الدین-کا",
           title: 'کچھ ذکر پاکستان کے عالمی شہرت یافتہ ماہرِ طبیعیات ڈاکٹر ریاض الدین کا...',
-          description: "ڈاکٹر ریاض الدین — پاکستان کے عظیم سائنسدان، نظری طبیعیات کے ماہر اور ڈاکٹر عبدالسلام کے شاگردِ رشید کا تفصیلی تعارف۔",
+          description: "",
           section: "Urdu_posts",handler: () => {
               window.location.href = "/urdu/blogs/urdu-riazuddin/";
             },},{id: "urdu_posts-ڈاکٹر-عمران-انور",
