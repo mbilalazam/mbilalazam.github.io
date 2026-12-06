@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /projects/project_spine_camera_synchronization_patch/
-title: "SPINE Camera Synchronization: Multi-View Event Display Sync"
+title: "Synchronizing Camera Motion Across Plotly 3D Scenes"
 redirect: /projects/plotly-camera-sync/
 nav: false
 sitemap: false

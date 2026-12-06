@@ -1,38 +1,24 @@
 ---
 layout: page
-title: "SPINE Camera Synchronization: Multi-View Event Display Sync"
-description: A JavaScript patch that syncs camera motion between the reconstructed and truth 3D scenes in SPINE's Plotly displays.
+title: "Synchronizing Camera Motion Across Plotly 3D Scenes"
+description: Fifty lines of JavaScript that keep several Plotly 3D scenes pointing the same way, with a liquid-argon event display as the worked example.
 img: assets/img/project_spine_camera_synchronization_patch/spine_gemini_cover.png
 importance: 1
 category: work
 related_publications: false
 ---
 
----
+## The Problem
 
-## The Problem: Unsynchronized Visualization
+Plotly can place several 3D scenes in one HTML page, side by side, which is the natural way to compare two versions of the same object. Each scene, though, keeps its own camera. Rotate one and the others stay where they were, so putting both panels at the same angle is something you do by hand, every single time.
 
-When analyzing neutrino detector data with [SPINE](https://github.com/DeepLearnPhysics/spine), you need to compare two representations of the same event side-by-side:
-- **Reconstructed particles**: what the detector and its algorithms measure
-- **Truth particles**: what actually happened in simulation
-
-SPINE generates interactive Plotly 3D scenes for both. But the cameras don't sync — rotate one view and the other stays put. For hundreds of events in your analysis, this friction adds up.
+Plotly does give you the pieces to fix this. It exposes each scene's camera in the layout and fires an event whenever one of them moves. Nothing connects the scenes to each other, but the hooks to connect them are there.
 
 ---
 
 ## How It Works
 
-A single `sync_camera.js` file (~50 lines) listens to Plotly's layout update events. When you move the camera in one scene, it mirrors that change to all other scenes.
-
-The approach:
-- Listens for camera changes on any scene
-- Extracts the camera data from the event
-- Applies it to all other scenes
-- Uses a flag to prevent infinite loops
-
-No modifications to SPINE. No dependencies beyond Plotly (already in use).
-
-Here's the core mechanism:
+The patch is one file, `sync_camera.js`, about fifty lines. It listens for `plotly_relayout`, works out which scene's camera moved, and copies that camera to the others. A flag is held while it does so, because applying the change fires the same event again and without the flag it would loop.
 
 {% raw %}
 ```javascript
@@ -74,13 +60,13 @@ console.log("Camera synchronization enabled.");
 ```
 {% endraw %}
 
+The scene names come from the array at the top. The default, `['scene', 'scene2']`, covers a two-panel figure. Add names to it for more panels and nothing else has to change.
+
 ---
 
-## Integration Methods
+## Adding It to a Page
 
-**Option 1: Manual HTML Integration**
-
-Place `sync_camera.js` in the same directory as your SPINE-generated HTML file, then add this line before the closing `</body>` tag:
+**Option 1: a script tag.** Put `sync_camera.js` beside the generated HTML file and add one line before the closing `</body>` tag.
 
 {% raw %}
 ```html
@@ -88,9 +74,7 @@ Place `sync_camera.js` in the same directory as your SPINE-generated HTML file, 
 ```
 {% endraw %}
 
-**Option 2: Automated Notebook Integration**
-
-Use the provided Jupyter notebook to automatically inject the script after generating a SPINE visualization:
+**Option 2: inject it from Python.** If the HTML is written by a script, append the same code to the file after writing it.
 
 {% raw %}
 ```python
@@ -136,20 +120,18 @@ def add_camera_sync_to_html(html_file_path):
     with open(html_file_path, 'w', encoding='utf-8') as f:
         f.write(new_html_content)
 
-# Usage after SPINE visualization
-visualize_and_sync(entry_number=28, reco_interaction_id=0)
-add_camera_sync_to_html('MR6_0000492_entry_28_reco_0_truth_0.html')
+# Usage: call it on the HTML file once the figure has been written
+add_camera_sync_to_html('event_display.html')
 ```
 {% endraw %}
 
-Both approaches take seconds and require no changes to your analysis pipeline.
-
+Neither option cares what produced the figure. Any page with more than one Plotly 3D scene will do.
 
 ---
 
-## Workflow Integration
+## Where I Used It: SPINE Event Displays
 
-The accompanying Jupyter notebook shows complete integration with DUNE's simulation:
+The patch came out of a real annoyance. [SPINE](https://github.com/DeepLearnPhysics/spine) is a reconstruction framework for liquid-argon neutrino detectors, and its event display draws two Plotly 3D scenes side by side: the reconstructed particles, which are what the detector and its algorithms measure, and the truth particles, which are what the simulation actually did. Comparing them properly means viewing both from the same angle.
 
 {% raw %}
 ```python
@@ -183,31 +165,15 @@ def visualize_and_sync(entry_number, reco_interaction_id, truth_interaction_id=N
 ```
 {% endraw %}
 
----
-
-## Design Approach
-
-This is a user-level extension that doesn't modify SPINE. It:
-- Works alongside the framework
-- Can be added or removed without changing analysis code
-- Stays transparent and readable
-- Scales to any number of 3D scenes
-
-The implementation respects SPINE's architecture while solving a real workflow problem.
+One caveat. I wrote this against an older version of SPINE, and a later version may well synchronize the two scenes on its own, so check before adding anything. That does not affect the JavaScript, which never knew about SPINE in the first place.
 
 ---
 
-## Impact
+## Extending It
 
-Examining hundreds of events for systematic uncertainties or edge cases is faster when you don't have to manually align two views. The synced camera reduces cognitive load and saves time across a full analysis.
-
-Early comparisons of reco vs. truth multiplicity distributions, vertex positions, and particle kinematics become immediate visual checks rather than tedious manual alignment exercises.
+The same handler pattern applies to anything else Plotly reports through `plotly_relayout` or its sibling events, so synchronized hover or shared annotations would work the same way: catch the event, identify the source, apply it to the rest, and hold a flag while you do.
 
 ---
 
-## Next Steps
-
-Similar event handlers could synchronize hover interactions, shared annotations, or other cross-scene features. The architecture supports easy extension for other visualization needs.
-
-**Repository**: [SPINE-Camera-Synchronization-Patch](http://github.com/mbilalazam/SPINE-Camera-Synchronization-Patch/)  
-**Framework**: [SPINE - Deep Learning Physics Event Display](https://github.com/DeepLearnPhysics/spine)  
+**Repository**: [SPINE-Camera-Synchronization-Patch](http://github.com/mbilalazam/SPINE-Camera-Synchronization-Patch/)<br>
+**Plotly event reference**: [plotly_relayout and friends](https://plotly.com/javascript/plotlyjs-events/)
