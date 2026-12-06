@@ -1,7 +1,7 @@
 ---
 layout: page
 title: The Strange Symmetry of Majorana Fermions
-description: From coffee mugs to quantum computers — how topology meets superconductivity in the hunt for self-conjugate particles.
+description: How topology and superconductivity combine in the search for particles that are their own antiparticles.
 img: assets/img/project_majorana/majorana_cover_gemini.png
 importance: 1
 category: work

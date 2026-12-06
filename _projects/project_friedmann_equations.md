@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "How the Universe Learned to Expand: The Story of the Friedmann Equations"
-description: A brief journey through the insight that turned Einstein’s geometry into the heartbeat of an evolving cosmos.
+description: What happens when Einstein’s field equations are applied to a universe filled evenly with matter.
 img: assets/img/project_friedmann_equations/friedmann_cover.png
 importance: 2
 category: work

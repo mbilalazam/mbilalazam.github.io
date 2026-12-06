@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "When Spacetime Becomes Countable: Causal Sets and the Fluctuating Lambda"
-description: How discreteness, causality, and quantum uncertainty might explain the ever-changing cosmological constant.
+description: A model in which spacetime is discrete and the cosmological constant fluctuates rather than staying fixed.
 img: assets/img/project_cst_fluctuating_lambda/causal_set_cover.png
 importance: 2
 category: work

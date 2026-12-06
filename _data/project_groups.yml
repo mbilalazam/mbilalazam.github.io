@@ -1,0 +1,21 @@
+# Grouping for /projects/, mirroring how _data/repositories.yml drives
+# /repositories/. Kept here rather than in each file's front matter so a
+# group can carry a blurb and reordering is a one-file edit.
+#
+# Only the first group has a blurb. The other two headings say what they
+# are, so a line underneath would only repeat them.
+groups:
+  - name: Coursework and Thesis Projects
+    blurb: Semester research projects and thesis work from my MS in physics at LUMS.
+    slugs:
+      - project_majorana
+      - project_cst_fluctuating_lambda
+      - project_geometry_of_qm
+      - project_volume_of_closed_universe
+      - project_friedmann_equations
+  - name: Course Material
+    slugs:
+      - project_rmsop_2026_ml
+  - name: Code and Tools
+    slugs:
+      - project_spine_camera_synchronization_patch

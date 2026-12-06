@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "SPINE Camera Synchronization: Multi-View Event Display Sync"
-description: A lightweight JavaScript patch for synchronizing camera motion between reconstructed and truth 3D scenes in SPINE/Plotly visualizations
+description: A JavaScript patch that syncs camera motion between the reconstructed and truth 3D scenes in SPINE's Plotly displays.
 img: assets/img/project_spine_camera_synchronization_patch/spine_gemini_cover.png
 importance: 1
 category: work

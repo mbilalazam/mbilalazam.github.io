@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "An Introduction to Machine Learning for Physicists"
-description: A five-lecture short course taught at the 6th Dr. Riaz ud Din Memorial School on Physics, University of Agriculture Faisalabad, August 2026
+description: A five-lecture short course taught at the 6th Dr. Riaz ud Din Memorial School on Physics, University of Agriculture Faisalabad, August 2026.
 img: assets/img/project_rmsop_2026_ml/rmsop_titlepage_cover.png
 importance: 1
 category: work
