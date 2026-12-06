@@ -8,51 +8,36 @@ category: work
 related_publications: false
 ---
 
-> *Einstein built the universe on geometry. Friedmann made it breathe.*
+## Einstein's Static Universe
+
+Einstein published the general theory of relativity in 1915. It described gravity as geometry: matter bends spacetime, and that bending is what we experience as a force. But the equations had a property he did not want. Left alone, they would not hold a universe still. A universe filled with matter had to expand or contract.
+
+Einstein wanted a static cosmos, so he added a term to the equations. The cosmological constant was chosen to balance the pull of matter exactly, and with it the equations did allow a universe that stays the same size. The balance was put in by hand, though, and it only held for as long as nobody solved the equations without assuming the answer first.
 
 ---
 
-## A Reluctant Beginning
+## Friedmann's 1922 Result
 
-When Albert Einstein published his general theory of relativity in 1915, he gave the universe a mathematical language to describe **how matter bends spacetime**. What he didn’t expect was that his equations refused to stay still. The math wanted the universe to expand or contract — anything but remain static.  
+That is what Alexander Friedmann did. In 1922 the Russian physicist took the same field equations and fed them one simplifying assumption: fill the universe evenly with matter and energy, a cosmological fluid with no special place in it. Under that assumption the equations become tractable.
 
-Einstein resisted. To save a peaceful, eternal cosmos, he inserted an extra term — the **cosmological constant** — to hold the universe in balance. For a while, that mathematical trick worked.  
-
-Until a young Russian physicist, **Alexander Friedmann**, quietly challenged it.
+What comes out is a single function of time, the scale factor, which says how far apart two galaxies are at any given moment. Everything else follows from it. The curvature of space, the density of its contents, and the eventual fate of the universe are all tied to how that one number changes. Depending on what the universe is made of, the solutions expand, collapse, or oscillate. None of them stand still.
 
 ---
 
-## Friedmann’s Leap
+## Hubble's Observation
 
-In 1922, Friedmann took Einstein’s field equations and applied them to a **cosmological fluid** — a universe filled evenly with matter and energy. What he found was astonishing: the geometry of spacetime itself demanded change.  
-
-Space could **stretch or shrink**, driven by its own content. The curvature of the universe, its energy density, and its fate were all encoded in a single evolving parameter — the **scale factor**, describing how distances between galaxies grow or collapse with time.
-
-In that single leap, Friedmann turned Einstein’s static universe into a dynamic one — a cosmos that could expand, contract, or even oscillate.
+For a few years that stayed a statement about mathematics. Then Edwin Hubble observed that distant galaxies are receding from us, which is to say the scale factor really was growing. The universe was expanding, as the unmodified equations had said it should, and Einstein reportedly called the cosmological constant his greatest blunder. The term did not stay buried, though. It is the same one cosmologists now use for dark energy.
 
 ---
 
-## The Confirmation
+## The Two Equations
 
-When **Edwin Hubble** later observed that distant galaxies were indeed receding, it became clear that Friedmann’s mathematics wasn’t just elegant — it was right. The universe was expanding. Einstein reportedly called his cosmological constant “his greatest blunder,” though history would later vindicate it as the seed of modern **dark energy**.
+Behind all of this sit the two relationships Friedmann derived. The first connects the rate at which the universe expands to the density of whatever fills it and to the curvature of space. The second connects the acceleration of that expansion to the density again, and to the pressure. Between them they answer how fast the universe is growing and whether that growth is speeding up or slowing down.
 
----
-
-## The Equations that Shaped Cosmology
-
-The two relationships Friedmann uncovered — between expansion, density, pressure, and curvature — became the **backbone of modern cosmology**. Every cosmic model since, from the Big Bang to inflation to dark energy, begins with them.  
-
-They tell us how the universe evolves, how fast it expands, and how it might end. They are, in essence, the *heartbeat of the cosmos.*
+Cosmology has been built on the pair ever since. The Big Bang, inflation and dark energy are arguments about what belongs on the right-hand side of those two equations rather than about the equations themselves.
 
 ---
 
-## A Note for the Curious
+## The Full Derivation
 
-This short reflection distills the essence of a much longer journey — one that starts from Einstein’s field equations and walks through the full tensor derivation step by step.  
-
-📄 You can read the complete mathematical derivation here: [Derivation of Friedmann Equations (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/friedmann_equations_derivation.pdf)
-
----
-
-> *Sometimes the deepest revolutions in physics begin not with new equations — but with letting the old ones speak freely.*
-
+Everything above skips the tensor algebra that gets you there. The full derivation, starting from Einstein's field equations and working through each step, is in [Derivation of Friedmann Equations (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/friedmann_equations_derivation.pdf).
