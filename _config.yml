@@ -91,6 +91,12 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
+# Pinned cards at the top of /blog/. Off: with eight posts they repeated
+# four of them directly above the list. Set to true to bring them back --
+# worth doing once the archive is long enough that the top of the list is
+# no longer the whole of it. The posts keep their `featured: true`.
+blog_featured: false
+
 blog_name: Asymptotic Reflections # blog_name will be displayed in your blog page
 blog_description: Essays and explainers, mostly about physics
 permalink: /blog/:year/:title/

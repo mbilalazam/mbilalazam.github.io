@@ -1456,3 +1456,23 @@ figure.cover {
     }
   }
 }
+
+/* Every thumbnail in the blog list is drawn in the same box, and shown
+   whole inside it.
+
+   The old inline "height: 90%" made each picture a share of its own
+   row, so a post with a two-line description got a shorter one than a
+   post with three, and the column came out ragged.
+
+   The box is square and the fit is `contain`, not `cover`, because
+   these images have no common shape: five are 1024x1024, one is 720x503
+   (1.43), one 234x300 (0.78) and one 399x546 (0.73). No crop box exists
+   that shows all of them whole -- cover would cut the top and bottom off
+   the portraits and the sides off the landscape. Square suits the five
+   squares exactly and letterboxes the other three rather than cropping
+   them. */
+.post-list .post-thumbnail {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}

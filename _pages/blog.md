@@ -5,7 +5,10 @@ title: Blog
 nav: true
 nav_order: 1
 pagination:
-  enabled: true
+  # Off: eight posts over five a page put three of them behind a "next"
+  # link, and with the pinned cards gone nothing else surfaced them.
+  # Set to true when the archive outgrows one page.
+  enabled: false
   collection: posts
   permalink: /page/:num/
   per_page: 5
@@ -56,8 +59,12 @@ pagination:
   </div>
   {% endif %}
 
+{% comment %}
+  Pinned cards, shown only when site.blog_featured is on. See _config.yml:
+  with eight posts they repeated four of them directly above the list.
+{% endcomment %}
 {% assign featured_posts = site.posts | where: "featured", "true" %}
-{% if featured_posts.size > 0 %}
+{% if site.blog_featured and featured_posts.size > 0 %}
 <br>
 
 <div class="container featured-posts">
@@ -147,12 +154,13 @@ pagination:
         &nbsp; &middot; &nbsp; {{ post.external_source }}
         {% endif %}
       </p>
+      {% comment %}
+        No year chip here: the date is printed directly above it, so the
+        chip repeated it. The year archives are still reachable -- every
+        post's own tag row links its year.
+      {% endcomment %}
       <p class="post-tags">
-        <a href="{{ year | prepend: '/blog/' | relative_url }}">
-          <i class="fa-solid fa-calendar fa-sm"></i> {{ year }} </a>
-
           {% if tags != "" %}
-          &nbsp; &middot; &nbsp;
             {% for tag in post.tags %}
             <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag }}</a>
               {% unless forloop.last %}
@@ -178,7 +186,7 @@ pagination:
 </div>
 
   <div class="col-sm-3">
-    <img class="card-img" src="{{ post.thumbnail | relative_url }}" style="object-fit: cover; height: 90%" alt="image">
+    <img class="card-img post-thumbnail" src="{{ post.thumbnail | relative_url }}" alt="{{ post.title }}">
   </div>
 </div>
 {% endif %}
