@@ -27,7 +27,7 @@ nav_order: 6
         course delivered in hybrid mode at the 6th Dr.
         <a href="/blog/2019/riazuddin/">Riazuddin</a> Memorial School on Physics, organised by the
         Department of Physics. Full notes, slides, and notebooks are on the
-        <a href="/projects/project_rmsop_2026_ml/">course page</a>.
+        <a href="/projects/machine-learning-for-physicists/">course page</a>.
       </p>
     </div>
   </div>

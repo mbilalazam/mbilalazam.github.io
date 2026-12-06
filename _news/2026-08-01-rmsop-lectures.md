@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Taught a five-lecture course, _An Introduction to Machine Learning for Physicists_, at the 6th Riazuddin Memorial School on Physics in Faisalabad. [Notes, slides and notebooks](/projects/project_rmsop_2026_ml/) are online.
+Taught a five-lecture course, _An Introduction to Machine Learning for Physicists_, at the 6th Riazuddin Memorial School on Physics in Faisalabad. [Notes, slides and notebooks](/projects/machine-learning-for-physicists/) are online.

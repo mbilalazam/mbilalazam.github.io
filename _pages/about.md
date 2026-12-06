@@ -38,4 +38,4 @@ Most of my time goes to the 2×2 demonstrator — the prototype of DUNE’s liqu
 
 My master’s thesis at LUMS in Pakistan was on dark energy in [causal set theory](/blog/2021/causal-metric-hypothesis-I/), where spacetime is built from discrete events instead of a smooth manifold. I still write about quantum gravity here when I get the chance.
 
-Teaching is the part of this work I enjoy most. I have taught at undergraduate and graduate level since 2013, most recently a five-lecture course on [machine learning for physicists](/projects/project_rmsop_2026_ml/) at the Riazuddin Memorial School in Faisalabad this August. I also write in Urdu and English: poetry, and essays about physics for people who don’t do physics.
+Teaching is the part of this work I enjoy most. I have taught at undergraduate and graduate level since 2013, most recently a five-lecture course on [machine learning for physicists](/projects/machine-learning-for-physicists/) at the Riazuddin Memorial School in Faisalabad this August. I also write in Urdu and English: poetry, and essays about physics for people who don’t do physics.

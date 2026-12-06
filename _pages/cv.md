@@ -199,7 +199,7 @@ _styles: >
         <a href="https://lums.edu.pk/">LUMS</a>,
         the <a href="https://uosahiwal.edu.pk/">University of Sahiwal</a>,
         <a href="https://www.nu.edu.pk/">FAST</a>, and the
-        <a href="/projects/project_rmsop_2026_ml/">Riazuddin Memorial School</a> in Faisalabad
+        <a href="/projects/machine-learning-for-physicists/">Riazuddin Memorial School</a> in Faisalabad
       </dd>
       <dt><a href="/projects/">Projects</a></dt>
       <dd>Write-ups and code from my research and teaching</dd>

@@ -8,14 +8,14 @@ groups:
   - name: Coursework and Thesis Projects
     blurb: Semester research projects and thesis work from my MS in physics at LUMS.
     slugs:
-      - project_majorana
-      - project_cst_fluctuating_lambda
-      - project_geometry_of_qm
-      - project_volume_of_closed_universe
-      - project_friedmann_equations
+      - majorana-fermions
+      - causal-sets-fluctuating-lambda
+      - geometry-of-quantum-mechanics
+      - volume-of-a-closed-universe
+      - friedmann-equations
   - name: Course Material
     slugs:
-      - project_rmsop_2026_ml
+      - machine-learning-for-physicists
   - name: Code and Tools
     slugs:
-      - project_spine_camera_synchronization_patch
+      - plotly-camera-sync
