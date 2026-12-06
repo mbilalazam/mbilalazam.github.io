@@ -8,58 +8,50 @@ category: work
 related_publications: false
 ---
 
-> *Quantum mechanics was never just algebra — it was geometry wearing complex numbers.*
+## Phase Space and Hilbert Space
+
+Classical and quantum mechanics are usually presented as opposites. One has objects moving along definite paths, the other has probabilities and waves. Both are answers to the same question, though: how does a physical system change over time.
+
+In classical mechanics every possible state of a system is a point in a geometric map called phase space, and the coordinates of that point are a position and a momentum. The laws of motion say how the points move, tracing out continuous paths, and the energy of the system determines the shape of those paths.
+
+Quantum mechanics appears to drop all of this. A system is described by a wavefunction, a vector carrying all the possible outcomes of a measurement. The vectors live in an abstract space called Hilbert space, and Schrödinger's equation governs how they move. On a first reading the geometry has been replaced by algebra and complex numbers.
 
 ---
 
-## From Curves to Equations
+## Where the Geometry Went
 
-Classical mechanics and quantum mechanics are often described as opposites. One deals with moving objects that follow clear paths; the other speaks in probabilities and waves. But at their core, both are about describing how physical systems change over time — and the difference between them is more about language than about substance.
+One detail says otherwise. Multiplying a wavefunction by any complex number leaves the physical state unchanged, so the vector itself is not what carries the physics. Its direction is.
 
-In classical mechanics, every possible state of a system can be shown as a point in a kind of geometric map called *phase space*. Each point marks a specific position and momentum, and the laws of motion tell us how these points move and form continuous paths. Energy gives shape to this motion, defining the graceful curves that describe how systems evolve.
+Collect every possible direction and you have a different space, the projective Hilbert space. It is not flat. It is curved, and like any curved surface it comes with a way of measuring distance, which here means how far apart two states are, and a way of describing flow, which means how one state turns smoothly into another.
 
-Quantum mechanics looks different at first. It replaces those curves with equations. A quantum system is described by a *wavefunction*, a kind of mathematical vector that captures all the possible outcomes of a measurement. These vectors live in an abstract mathematical space called **Hilbert space**, and their motion is guided by **Schrödinger’s equation**. It can seem like geometry has vanished — replaced by pure algebra and complex numbers. But that is not quite true.
-
----
-
-## Where Geometry Hides
-
-A small but important detail reveals where the geometry went. In quantum mechanics, if you multiply a wavefunction by any complex number, you still describe the same physical state. So what really matters is not the vector itself, but its *orientation* — its direction inside that mathematical space. If we collect all these possible directions, we get a new kind of space called the **projective Hilbert space**. This space is not flat like a graph; it is curved, more like a landscape with hills and valleys. And just like any landscape, it has built-in rules for measuring *distance* (how far two states are from each other) and *flow* (how one state can smoothly change into another).
-  
-Those two features — how we measure distance and how we describe change — give the space a geometric character. In simpler terms, quantum states do not move through ordinary space. They move through a *space of possibilities* — one that has its own geometry.
+Those two things are what make a space geometric. Quantum states do not move through ordinary space. They move through a space of possibilities that has a geometry of its own.
 
 ---
 
 ## Motion in the Space of States
 
-This geometric point of view gives new meaning to Schrödinger’s equation. It’s not just a formula telling a wavefunction how to evolve — it’s a rule for how a point moves across this curved landscape of possible states. Energy defines the shape of the landscape, and the system follows the natural slopes and curves within it.  
+Read that way, Schrödinger's equation stops being a formula for updating a wavefunction and becomes a rule for how a point travels across a curved surface. The energy of the system fixes the shape of the surface, and the state follows its slopes.
 
-Each physical quantity we can measure — like energy, momentum, or spin — corresponds to a particular “direction of motion” through this landscape. When a quantum state changes, it is like a point tracing a path across that surface, guided by the system’s internal structure.
-
-So even in the abstract world of quantum theory, the idea of *motion through space* survives — it is just that the “space” is no longer physical but conceptual.
+Each measurable quantity, whether energy or momentum or spin, picks out a direction of motion across that surface. A quantum state changing is a point tracing a path.
 
 ---
 
-## A Common Structure
+## Poisson Brackets and Commutators
 
-This connection goes even further. In classical physics, when two quantities — say, position and momentum — influence each other, their relationship is expressed through a mathematical operation called the **Poisson bracket**. In quantum mechanics, the same idea appears in the form of the **commutator**, which tells us how two measurements affect each other when done in sequence.  
+The parallel runs deeper than the picture. In classical physics, the way two quantities such as position and momentum influence each other is written as a Poisson bracket. In quantum mechanics the same relationship appears as a commutator, which says how two measurements affect each other when they are performed one after the other.
 
-Mathematically, these two structures have the same shape. That means the underlying logic of classical motion and quantum motion is remarkably similar — they are two expressions of the same geometric framework, one in the everyday world and the other in the microscopic one.
-
----
-
-## The Broader View
-
-Seen this way, classical and quantum mechanics are not separate realities but different levels of description. Classical physics describes movement across an ordinary geometric space. Quantum physics describes movement across a complex, curved space of possibilities.  
-
-The quantum world did not abandon geometry — it extended it into new dimensions. The difference lies not in abandoning the old language, but in discovering that geometry can also exist in abstract form.
+The two have the same mathematical shape, which is to say classical motion and quantum motion are one structure written out in two settings.
 
 ---
 
-## A Note for the Curious
+## Two Levels of Description
 
-📄 Curious for more detail? [Read the full technical report (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/project_geometry_of_qm.pdf)
+On this reading classical and quantum mechanics describe different spaces rather than different realities. Classical physics is movement across an ordinary geometric space. Quantum physics is movement across a curved space of possibilities.
+
+The geometry never went away. It moved into a more abstract setting.
 
 ---
 
-> *At its heart, quantum theory is not a rejection of geometry, but its continuation — written in a new mathematical language.*
+## The Full Report
+
+The complete treatment is in [the technical report (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/project_geometry_of_qm.pdf).
