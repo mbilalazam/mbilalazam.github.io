@@ -172,37 +172,37 @@ ninja.data = [{
           title: 'When Spacetime Becomes Countable: Causal Sets and the Fluctuating Lambda',
           description: "A model in which spacetime is discrete and the cosmological constant fluctuates rather than staying fixed.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/project_cst_fluctuating_lambda/";
+              window.location.href = "/projects/causal-sets-fluctuating-lambda/";
             },},{id: "projects-how-the-universe-learned-to-expand-the-story-of-the-friedmann-equations",
           title: 'How the Universe Learned to Expand: The Story of the Friedmann Equations',
           description: "What happens when Einstein’s field equations are applied to a universe filled evenly with matter.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/project_friedmann_equations/";
+              window.location.href = "/projects/friedmann-equations/";
             },},{id: "projects-when-quantum-became-geometry-the-hidden-shape-of-hilbert-space",
           title: 'When Quantum Became Geometry: The Hidden Shape of Hilbert Space',
           description: "Quantum states live on a curved space, and Schrödinger’s equation describes motion across it.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/project_geometry_of_qm/";
-            },},{id: "projects-the-strange-symmetry-of-majorana-fermions",
-          title: 'The Strange Symmetry of Majorana Fermions',
-          description: "How topology and superconductivity combine in the search for particles that are their own antiparticles.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/project_majorana/";
+              window.location.href = "/projects/geometry-of-quantum-mechanics/";
             },},{id: "projects-an-introduction-to-machine-learning-for-physicists",
           title: 'An Introduction to Machine Learning for Physicists',
           description: "A five-lecture short course taught at the 6th Dr. Riaz ud Din Memorial School on Physics, University of Agriculture Faisalabad, August 2026.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/project_rmsop_2026_ml/";
-            },},{id: "projects-spine-camera-synchronization-multi-view-event-display-sync",
-          title: 'SPINE Camera Synchronization: Multi-View Event Display Sync',
-          description: "A JavaScript patch that syncs camera motion between the reconstructed and truth 3D scenes in SPINE&#39;s Plotly displays.",
+              window.location.href = "/projects/machine-learning-for-physicists/";
+            },},{id: "projects-the-strange-symmetry-of-majorana-fermions",
+          title: 'The Strange Symmetry of Majorana Fermions',
+          description: "How topology and superconductivity combine in the search for particles that are their own antiparticles.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/project_spine_camera_synchronization_patch/";
+              window.location.href = "/projects/majorana-fermions/";
+            },},{id: "projects-synchronizing-camera-motion-across-plotly-3d-scenes",
+          title: 'Synchronizing Camera Motion Across Plotly 3D Scenes',
+          description: "Fifty lines of JavaScript that keep several Plotly 3D scenes pointing the same way, with a liquid-argon event display as the worked example.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/plotly-camera-sync/";
             },},{id: "projects-how-big-is-everything-the-geometry-and-volume-of-a-closed-universe",
           title: 'How Big Is Everything? The Geometry and Volume of a Closed Universe',
           description: "How large a universe that curves back on itself can be, and what its volume implies about dark energy.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/project_volume_of_closed_universe/";
+              window.location.href = "/projects/volume-of-a-closed-universe/";
             },},{id: "urdu_poetry-اونچا-ہے-مرا-سر-کہ-میں-مقتل-میں-کھڑا-ہوں",
           title: 'اونچا ہے مرا سر کہ میں مقتل میں کھڑا ہوں',
           description: "",
