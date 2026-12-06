@@ -8,92 +8,74 @@ category: work
 related_publications: false
 ---
 
-> *If space could bend, could it also close upon itself — turning infinity into a cosmic circle?*
+## Three Possible Geometries
 
----
+General relativity ties the shape of the universe to what is in it: matter tells spacetime how to curve, and the curvature tells matter how to move. Depending on how much there is, the universe takes one of three shapes.
 
-## The Shapes of Infinity
-
-The universe is not only expanding — it’s *shaped*.  
-Einstein’s theory of general relativity taught us that **matter tells spacetime how to curve**, and in return, **spacetime tells matter how to move**. That curvature can give the universe one of three grand destinies:
-
-- A **flat universe**, endless and balanced, like a vast cosmic sheet;
-- An **open universe**, curved outward like a saddle, destined to expand forever;
-- And a **closed universe**, a celestial sphere where space loops back on itself — finite, yet without edges.
+- A flat universe, endless and balanced, like a sheet with no edge.
+- An open universe, curved outward like a saddle, expanding forever.
+- A closed universe, curving back on itself like a sphere, finite but with no boundary.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid 
+    {% include figure.liquid
        path="assets/img/project_volume_of_closed_universe/geometry_of_universe.jpg"
-       title="Geometry of the Universe — the three possible cosmic curvatures: open, flat, and closed."
+       title="The three possible cosmic curvatures: open, flat and closed"
        alt="Three cosmic geometries side by side: a saddle-shaped open universe, a flat universe and a spherical closed universe"
        class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
-Geometry of the Universe — the three possible cosmic curvatures: open, flat, and closed.  
+The three possible curvatures of the universe: open, flat and closed.
 <span style="font-size: 0.9em; color: gray;">Image credit: NASA/GSFC via <a href="https://phys.org/news/2015-05-universe.html" target="_blank">Phys.org</a></span>
 </div>
 
-
-Each possibility emerges from the same family of equations that first made the cosmos breathe — the **Friedmann equations**.  
-(If you’d like to revisit their origin story, see [How the Universe Learned to Expand?](https://mbilalazam.github.io/projects/project_friedmann_equations/))
+All three come out of the same family of equations, the Friedmann equations. Their origin is covered in [How the Universe Learned to Expand?](/projects/friedmann-equations/).
 
 ---
 
-## Measuring the Unmeasurable
+## The Four-Volume of a Closed Universe
 
-If the universe were closed, one could — at least in principle — travel far enough in one direction and return to the starting point, much like circumnavigating the Earth. But in a four–dimensional spacetime, this looping geometry raises a profound question:  
+In a closed universe you could in principle travel far enough in one direction and arrive back where you started, in the way you can circumnavigate the Earth. That raises a question with no obvious answer: how big is a universe like that?
 
-**What is the volume of such a universe?**
+The quantity to compute is not the volume of space at an instant but the four-volume, the region of spacetime enclosed by the past light cone. That cone contains everything we can see or influence.
 
-The answer lies not in ordinary three-dimensional space, but in the **four–volume** — the total spacetime region enclosed by the **past light cone**. That cone defines everything we can see or influence; it’s the boundary of cosmic memory.
-
-By starting from the closed **Friedmann–Lemaître–Robertson–Walker (FLRW)** metric and integrating the spacetime volume along this cone, we can capture how the universe’s curvature and expansion jointly shape the *geometry of causality* itself.
+Getting at it means starting from the closed Friedmann-Lemaître-Robertson-Walker metric and integrating the spacetime volume along the cone, which brings the curvature and the expansion of the universe into a single expression.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid 
+    {% include figure.liquid
        path="assets/img/project_volume_of_closed_universe/light_cone_diagram.svg"
-       title="Light cone in 2D space plus a time dimension, more commonly referred to as ‘Spacetime.’"
+       title="Light cone in two space dimensions plus time, with the future and past cones meeting at the present"
        alt="Double light cone in two space dimensions plus time, with future and past cones meeting at the present"
        class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
-Light cone in 2D space plus a time dimension, more commonly referred to as <em>spacetime</em>.  
+Light cone in 2D space plus a time dimension, more commonly referred to as <em>spacetime</em>.
 <span style="font-size: 0.9em; color: gray;">Image credit: Wikipedia via <a href="https://en.wikipedia.org/wiki/Light_cone" target="_blank">Light Cone</a></span>
 </div>
 
 ---
 
-## The Curved Volume of Reality
+## What Curvature Does to the Volume
 
-In a perfectly flat spacetime, the volume inside a light cone grows smoothly with time — like a pyramid of light expanding through emptiness. 
+In flat spacetime the volume inside a light cone grows smoothly with time, the cone widening into empty space.
 
-But in a **closed universe**, curvature bends those paths inward. The light that might have escaped in a flat cosmos now curves back, subtly altering the volume we compute.
-
-That tiny geometric difference encodes profound physics: it is the imprint of the universe’s shape written into its spacetime structure. Through a series of curvature corrections, we can expand the closed-universe volume term by term — each correction a faint mathematical echo of how curved the cosmos truly is.
+A closed universe bends those paths inward. Light that would have carried on in a flat cosmos curves back instead, and the volume you compute changes with it. The difference is small, but it is where the shape of the universe shows up, and it can be written out as a series of curvature corrections, term by term.
 
 ---
 
-## From Curved Continuum to Quantum Grain
+## Why the Volume Matters for Causal Sets
 
-Why care about the exact four–volume of a curved universe? Because in **causal set theory**, spacetime is not smooth at all — it is built from discrete “atoms” of spacetime. Each tiny element corresponds to a fundamental unit of volume, and the number of such elements in a region determines its geometry.
+There is a reason to want that expression exactly rather than approximately. In causal set theory spacetime is not smooth. It is made of discrete elements, each one a fundamental unit of volume, and the number of elements in a region fixes its geometry.
 
-In this framework, the **cosmological constant** — the mysterious energy driving the universe’s acceleration — is predicted to **fluctuate inversely with the total spacetime volume**. That makes the analytic expression for the closed-universe volume more than just a geometric curiosity — it becomes the bridge between quantum discreteness and cosmic expansion.
+In that framework the cosmological constant, the energy driving the acceleration of the universe, is predicted to fluctuate inversely with the total spacetime volume. So the analytic four-volume of a closed universe is not only a geometric result. It is what connects the discreteness to the expansion.
 
-This is the geometry that could make the universe *breathe* not just classically, but quantum mechanically. 
-If you’d like to see how this idea unfolds further, continue to [Causal Set Theory and the Fluctuating Λ Hypothesis](https://mbilalazam.github.io/projects/project_cst_fluctuating_lambda/).
-
----
-
-## A Note for the Curious
-
-The full mathematical derivation — starting from the FLRW metric, integrating over the past light cone, and expanding in powers of curvature — is presented in detail in the document below. It serves as the continuum foundation for modeling quantum fluctuations in spacetime volume.
-
-📄 [Download the complete derivation (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/project_volume_of_closed_universe.pdf)
+That thread continues in [Causal Set Theory and the Fluctuating Λ Hypothesis](/projects/causal-sets-fluctuating-lambda/).
 
 ---
 
-> *In the end, measuring the universe’s volume is not about how much space it contains —  but about how much story is written into its shape.*
+## The Full Derivation
+
+The derivation runs from the FLRW metric, through the integral over the past light cone, to the expansion in powers of curvature, and it is the continuum foundation for modelling quantum fluctuations in spacetime volume. It is in [the complete derivation (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/project_volume_of_closed_universe.pdf).
