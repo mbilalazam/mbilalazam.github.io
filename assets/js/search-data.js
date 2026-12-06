@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "Write-ups and code from my research and teaching.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -170,37 +170,37 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "projects-when-spacetime-becomes-countable-causal-sets-and-the-fluctuating-lambda",
           title: 'When Spacetime Becomes Countable: Causal Sets and the Fluctuating Lambda',
-          description: "How discreteness, causality, and quantum uncertainty might explain the ever-changing cosmological constant.",
+          description: "A model in which spacetime is discrete and the cosmological constant fluctuates rather than staying fixed.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_cst_fluctuating_lambda/";
             },},{id: "projects-how-the-universe-learned-to-expand-the-story-of-the-friedmann-equations",
           title: 'How the Universe Learned to Expand: The Story of the Friedmann Equations',
-          description: "A brief journey through the insight that turned Einstein’s geometry into the heartbeat of an evolving cosmos.",
+          description: "What happens when Einstein’s field equations are applied to a universe filled evenly with matter.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_friedmann_equations/";
             },},{id: "projects-when-quantum-became-geometry-the-hidden-shape-of-hilbert-space",
           title: 'When Quantum Became Geometry: The Hidden Shape of Hilbert Space',
-          description: "A journey into the deep structure of quantum mechanics — where complex vectors curve into geometry and Schrödinger’s equation becomes a Hamiltonian flow.",
+          description: "Quantum states live on a curved space, and Schrödinger’s equation describes motion across it.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_geometry_of_qm/";
             },},{id: "projects-the-strange-symmetry-of-majorana-fermions",
           title: 'The Strange Symmetry of Majorana Fermions',
-          description: "From coffee mugs to quantum computers — how topology meets superconductivity in the hunt for self-conjugate particles.",
+          description: "How topology and superconductivity combine in the search for particles that are their own antiparticles.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_majorana/";
             },},{id: "projects-an-introduction-to-machine-learning-for-physicists",
           title: 'An Introduction to Machine Learning for Physicists',
-          description: "A five-lecture short course taught at the 6th Dr. Riaz ud Din Memorial School on Physics, University of Agriculture Faisalabad, August 2026",
+          description: "A five-lecture short course taught at the 6th Dr. Riaz ud Din Memorial School on Physics, University of Agriculture Faisalabad, August 2026.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_rmsop_2026_ml/";
             },},{id: "projects-spine-camera-synchronization-multi-view-event-display-sync",
           title: 'SPINE Camera Synchronization: Multi-View Event Display Sync',
-          description: "A lightweight JavaScript patch for synchronizing camera motion between reconstructed and truth 3D scenes in SPINE/Plotly visualizations",
+          description: "A JavaScript patch that syncs camera motion between the reconstructed and truth 3D scenes in SPINE&#39;s Plotly displays.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_spine_camera_synchronization_patch/";
             },},{id: "projects-how-big-is-everything-the-geometry-and-volume-of-a-closed-universe",
           title: 'How Big Is Everything? The Geometry and Volume of a Closed Universe',
-          description: "A story about the universe’s possible shapes — open, flat, or closed — and how its very volume might whisper secrets about the quantum nature of spacetime.",
+          description: "How large a universe that curves back on itself can be, and what its volume implies about dark energy.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/project_volume_of_closed_universe/";
             },},{id: "urdu_poetry-اونچا-ہے-مرا-سر-کہ-میں-مقتل-میں-کھڑا-ہوں",
