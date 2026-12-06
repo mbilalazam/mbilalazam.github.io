@@ -8,132 +8,122 @@ category: work
 related_publications: false
 ---
 
-> *What if the smooth fabric of spacetime were not continuous at all, but woven from discrete, causally ordered “atoms of events”?*
-
----
-
 ## From Continuum to Countable Spacetime
 
-For over a century, physicists have admired the elegance of Einstein’s **general relativity** — a theory where gravity is nothing but the curvature of spacetime. Yet deep down, something feels incomplete. At the smallest scales, where quantum mechanics reigns, the continuous geometry of spacetime begins to lose meaning.  
+General relativity describes gravity as the curvature of spacetime, and it has held up for over a century. The trouble shows up at the smallest scales, where quantum mechanics applies and a continuous geometry stops making sense.
 
-**Causal set theory (CST)** proposes a radical shift: spacetime is not smooth but *discrete* — composed of elementary building blocks called **spacetime atoms**, each connected by the simple rule of cause and effect. Geometry, distance, and curvature emerge only from the *order* of these atoms and the *number* of them.  
+Causal set theory takes the other option. Spacetime is not smooth but discrete, built from elementary elements connected only by the relation of cause and effect. Geometry, distance and curvature are not put in by hand. They emerge from the order of those elements and from how many of them there are.
 
-> “Geometry = Order + Number.” — *Rafael Sorkin*
+> "Geometry = Order + Number." *(Rafael Sorkin)*
 
-This simple equation turns the smooth continuum into a countable structure, where causality replaces coordinates and discreteness becomes the essence of geometry.
-
----
-
-## Counting the Universe
-
-In causal set cosmology, every region of spacetime contains only a finite number of fundamental elements, or **satoms**. Counting them gives you the volume of the universe.  
-
-If the universe expands, the number of satoms grows — and with it, the total spacetime volume. But quantum mechanics insists that conjugate quantities can never be known exactly. In CST, **volume** and **cosmological constant ($\Lambda$)** act as such a conjugate pair, linked by an uncertainty relation:
-
-$$
-\Delta \Lambda \, \Delta \mathcal{V} \sim 1
-$$
-
-This relation means that if the spacetime volume fluctuates, so must $\Lambda$ — the quantity that drives cosmic acceleration.  
-
-$\Lambda$, once thought to be a fixed constant, begins to **breathe**: it fluctuates around zero, its magnitude shrinking as the universe grows larger. This beautifully explains why today’s dark energy density is *tiny but nonzero* — the right order of magnitude without fine-tuning.
+Causality replaces coordinates, and the continuum becomes something you can count.
 
 ---
 
-## The Constant That Wouldn’t Die
+## Einstein's Cosmological Constant
 
-When Einstein first introduced the cosmological constant ($\Lambda$) in 1917, his goal was modest but misguided — he wanted the universe to be static. Gravity alone would make it collapse, so he added $\Lambda$ as a gentle cosmic repulsion to hold the heavens in balance.
+The other half of this story is a term that has been in and out of cosmology for a century. Einstein added the cosmological constant $\Lambda$ in 1917 for a specific and, as it turned out, mistaken purpose. He wanted a static universe, gravity on its own would have made it collapse, and $\Lambda$ supplied the repulsion that held the balance.
 
-A decade later, Edwin Hubble discovered that the universe was expanding. Realizing his equation already predicted such behavior without $\Lambda$, Einstein reportedly called the constant his “greatest blunder.” He removed it, believing it made his theory unnecessarily ugly.
+A decade later Hubble found that the universe is expanding. The unmodified equations had allowed for that all along, so Einstein dropped the term and reportedly called it his greatest blunder.
 
-Yet, in one of the great ironies of science, $\Lambda$ returned — not as a blemish, but as a cornerstone. Modern cosmology shows that the universe’s expansion is accelerating, driven by a form of energy that behaves exactly like Einstein’s discarded constant.
-
-Today, what he once saw as an aesthetic flaw has become one of the pillars of our understanding of the cosmos — a quiet reminder that even the most brilliant equations can have afterlives their creators never imagined.
+It came back anyway. The expansion of the universe is accelerating, driven by something that behaves exactly like the term he discarded. Why that something is as small as it is, and not zero, is the question causal set theory has an answer for.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-10 mt-3 mt-md-0">
-    {% include figure.liquid 
+    {% include figure.liquid
        path="assets/img/project_cst_fluctuating_lambda/ch_04_einstein_lambda_blackboard_vintage.png"
-       title="Einstein writing his field equations, with the cosmological constant term ($\Lambda$) faintly highlighted."
+       title="Einstein at a blackboard, with the cosmological constant term highlighted in his field equations"
        alt="Illustration of Einstein at a blackboard writing his field equations, with the cosmological constant term highlighted"
        class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
-A reimagined scene of Einstein introducing the cosmological constant — a symbol of balance he once rejected, yet one that later defined our understanding of an accelerating universe.  
+Einstein introducing the cosmological constant into his field equations.
 <span style="font-size: 0.9em; color: gray;">(Conceptual illustration generated with Gemini)</span>
 </div>
 
+---
+
+## Counting the Universe
+
+That answer begins with counting. If a region of spacetime holds a finite number of elements, counting them gives its volume. In causal set cosmology these elements are called satoms, and the volume of the universe is simply how many of them it contains.
+
+An expanding universe therefore accumulates satoms as time passes. But quantum mechanics does not let conjugate quantities be sharp at the same time, and in causal set theory the volume and the cosmological constant $\Lambda$ form exactly such a pair:
+
+$$
+\Delta \Lambda \, \Delta \mathcal{V} \sim 1
+$$
+
+So if the volume fluctuates, $\Lambda$ has to fluctuate with it, and $\Lambda$ is the quantity that drives cosmic acceleration. Rather than sitting at a fixed value it varies around zero, with a magnitude that falls as the universe grows. What comes out is a dark energy density that is tiny but not zero, of roughly the observed size, with nothing tuned by hand.
 
 ---
 
-## Sprinkling Causality
+## Keeping Lorentz Invariance
 
-But how can discreteness coexist with relativity, where no observer is preferred?  
+A discrete spacetime invites an immediate objection. Build it from a regular lattice and you single out directions and frames, which is exactly what relativity forbids.
 
-Causal set theory preserves **Lorentz invariance** by generating spacetime through a *Poisson sprinkling* — randomly placing points in a region so that no direction or frame is special. When boosted or rotated, the distribution remains statistically identical.  
-
-In this way, discreteness and symmetry are reconciled: a universe that is random at the smallest scales but smooth and symmetric at large ones.
+Causal set theory gets around this by placing the points at random, through a Poisson sprinkling that favours no direction and no frame. Boost or rotate the result and the distribution is statistically unchanged. The theory is random at the smallest scales and smooth and symmetric at large ones.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid 
+    {% include figure.liquid
        path="assets/img/project_cst_fluctuating_lambda/ch_04_lorentz_boost.jpg"
-       title="Graphical Visualization of Poisson sprinkling to preserve Lorentz invariance in causal set theory"
+       title="Poisson sprinkling before and after a Lorentz boost, showing the distribution is statistically unchanged"
        alt="Scatter of randomly sprinkled points before and after a Lorentz boost, showing the distribution is statistically unchanged"
        class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
-Graphical visualization of Poisson sprinkling illustrating Lorentz invariance in causal set theory.  
+Poisson sprinkling, illustrating how causal set theory keeps Lorentz invariance.
 <span style="font-size: 0.9em; color: gray;">Image credit: <a href="https://mathweb.ucsd.edu/~drideout/" target="_blank">David Rideout</a></span>
 </div>
 
 ---
 
-## Fluctuating Λ: The Everpresent Constant
+## The Fluctuating Λ
 
-In the CST framework, the cosmological constant becomes an *emergent and fluctuating quantity*. As the universe grows, the number of satoms $N$ increases, and the uncertainty in $\Lambda$ decreases as:
+With the sprinkling in place, the size of the fluctuation follows from the count. As the universe grows and the number of satoms $N$ increases, the uncertainty in $\Lambda$ falls:
 
 $$
 \Delta \Lambda \sim \frac{1}{\sqrt{N}}
 $$
 
-Early in cosmic history — when $N$ was small — fluctuations were large, making $\Lambda$ a wild, jittery field influencing cosmic dynamics. As the universe expanded, the fluctuations calmed, leaving behind a gentle residual acceleration: the one we now call **dark energy**.
+Early on, when $N$ was small, the fluctuations were large and $\Lambda$ was a jittery field with a strong effect on cosmic dynamics. As the universe expanded they settled, leaving the small residual acceleration now called dark energy.
 
-Numerical simulations (following Sorkin, Ahmed, and collaborators) show that this fluctuating $\Lambda$ naturally tracks the dominant energy density of the universe — radiation at early times, matter later on — always remaining of the same order of magnitude. It’s an elegant resolution to the infamous **fine-tuning** and **coincidence** puzzles of dark energy.
+Numerical simulations, following Sorkin, Ahmed and collaborators, show that this fluctuating $\Lambda$ tracks whichever energy density dominates at the time, radiation early on and matter later, staying the same order of magnitude throughout. That is what makes the model worth taking seriously: the fine-tuning and coincidence problems of dark energy do not arise, because $\Lambda$ was never independent of the rest of the contents.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid 
+    {% include figure.liquid
        path="assets/img/project_cst_fluctuating_lambda/ch_04_flat_lambda_paper_01.jpg"
-       title="Evolution of energy densities of different contents for $\alpha = 0.01$"
+       title="Evolution of the energy densities for alpha = 0.01"
        alt="Plot of radiation, matter and fluctuating dark-energy densities against time, staying comparable in magnitude"
        class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
-Evolution of energy densities for different components of the universe, showing the fluctuating cosmological constant tracking matter and radiation densities.  
+Evolution of the energy densities of the different components, with the fluctuating cosmological constant tracking matter and radiation.
 <span style="font-size: 0.9em; color: gray;">Image credit: <a href="https://journals.aps.org/prd/pdf/10.1103/PhysRevD.69.103523" target="_blank">Ahmed et&nbsp;al.&nbsp;(2004)</a></span>
 </div>
 
+---
 
+## The Closed Universe
+
+Close the universe and the behaviour gets more intricate. Simulations show $\Lambda$ oscillating around zero with a slight preference for positive values, which is enough to drive an expansion consistent with what we observe. The universe neither sits still nor repeats itself.
+
+In that picture dark energy is not an ingredient added to the universe. It is a statistical consequence of spacetime being discrete.
 
 ---
 
-## A Universe That Breathes
+## What This Means for Quantum Gravity
 
-In a closed universe, these fluctuations take on a more intricate rhythm.  
-Simulations reveal that $\Lambda$ oscillates around zero, slightly favoring positive values — enough to drive an expanding universe consistent with present-day observations. The result is a cosmos that *breathes*: contracting and expanding in delicate balance, never static, never identical.  
+Causal set theory does more than adjust general relativity. It changes what spacetime is taken to be, with order in place of geometry and discreteness in place of continuity, and the smoothness we observe becomes an artefact of looking at large scales.
 
-The model not only respects observational constraints but also offers a profound conceptual shift — dark energy becomes a **statistical echo** of spacetime discreteness.
+On that view $\Lambda$ is not an external constant waiting to be explained. It is what you get by adding up a very large number of microscopic events.
 
 ---
 
-## Toward a Quantum Gravity of Order and Number
+## The Full Report
 
-Causal set theory doesn’t just modify general relativity — it redefines what spacetime *is*. By replacing geometry with order, and continuity with discreteness, it points to a vision of quantum gravity where the universe’s smoothness is merely an illusion of scale.
-
-Perhaps $\Lambda$ isn’t a mysterious external constant at all, but the *collective whisper* of countless microscopic events — each a grain in the ever-growing tapestry of spacetime.
-
-📄 Curious for more detail? [Read the full technical report (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/cst_fluctuating_lambda_project.pdf)
+The complete treatment is in [the technical report (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/cst_fluctuating_lambda_project.pdf).
