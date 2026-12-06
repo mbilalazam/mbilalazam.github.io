@@ -8,106 +8,117 @@ category: work
 related_publications: false
 ---
 
-At first glance, a coffee mug and a donut seem completely unrelated. But to a topologist, both belong to the same family — each has one hole. This playful example hides a deep truth: two shapes can look different yet be *fundamentally the same* if one can be stretched or reshaped into the other without cutting or gluing.
+A coffee mug and a donut look nothing alike, but a topologist treats them as the same object. Each has exactly one hole, and you can deform one into the other by stretching, without cutting or gluing. What matters is not the shape but the feature that survives every smooth deformation.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid 
-       path="assets/img/project_majorana/fig1_mug_donut.png" 
-       title="Topology in everyday life — a coffee mug and a donut share the same topological feature: one hole." 
+    {% include figure.liquid
+       path="assets/img/project_majorana/fig1_mug_donut.png"
+       title="A coffee mug and a donut, equivalent in topology because each has one hole"
        alt="A coffee mug and a donut side by side, illustrating that both are topologically equivalent with one hole"
        class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
-A simple yet powerful analogy: in topology, a coffee mug and a donut are equivalent because each has one continuous hole.  
+In topology a coffee mug and a donut are the same object, because each has one hole.
 <span style="font-size: 0.9em; color: gray;">(Image created using Gemini 2.5 Pro)</span>
 </div>
 
-
-Now imagine applying that idea not to objects, but to the **quantum world**. Here, it is not pottery but **wavefunctions** that bend and twist. If one quantum state can be transformed smoothly into another without breaking its energy gap, they share the same *topology*.  This simple geometric principle now defines a whole branch of modern physics — one that connects mathematics, materials science, and the foundations of **quantum computing**.
-
-📄 Curious for more detail? [Read the full technical report (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/topological_majorana_project.pdf)
+The same question can be asked of quantum states instead of pottery. If one state can be turned into another smoothly, without closing the energy gap, the two share a topology. That one idea runs through everything below, and it is what links the mathematics to real materials and eventually to quantum computing.
 
 ---
 
-## From Coffee Cups to Quantum Matter
+## Topology in Quantum Matter
 
-The realization that geometry could protect quantum behavior changed condensed-matter physics forever. **Topological insulators**, discovered in the mid-2000s, are a perfect example: they conduct electricity only on their edges while remaining insulating inside. The reason is not chemistry — it is topology. Their conducting states are protected by the geometry of the system’s wavefunctions.
+Geometry protecting quantum behaviour is not a thought experiment. Topological insulators, found in the mid-2000s, conduct electricity along their edges while the interior stays insulating. Chemistry does not account for this. The conducting edge states are protected by the geometry of the system's wavefunctions, which is why small imperfections in the material cannot remove them.
 
-Physicists soon wondered: could superconductors show something similar? It turned out they could — and the result was even stranger. Certain superconductors can host **topologically protected quasiparticles** that exist at exactly zero energy. These ghostly excitations behave like **Majorana fermions** — particles that are their own antiparticles.
+The obvious next question was whether superconductors do something similar. They do, and what they produce is stranger: topologically protected quasiparticles sitting at exactly zero energy. These behave like Majorana fermions, particles that are their own antiparticles.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/project_majorana/fig1_particle_hole_symmetry.png" title="Figure 1. Particle–hole symmetry, the cornerstone of superconductivity" alt="Two energy-versus-momentum band diagrams joined by an equals sign, one marking a filled electron state and the other an empty hole state, labelled 'same state'" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/project_majorana/fig1_particle_hole_symmetry.png" title="Particle-hole symmetry, the cornerstone of superconductivity" alt="Two energy-versus-momentum band diagrams joined by an equals sign, one marking a filled electron state and the other an empty hole state, labelled 'same state'" class="img-fluid rounded z-depth-1" %}
   </div>
 </div>
 <div class="caption">
-Topology gives quantum matter a kind of geometric protection — a symmetry so deep that it cannot be broken by small imperfections.
+Particle-hole symmetry in a superconductor: a filled electron state and an empty hole state describe the same excitation.
 </div>
 
 ---
 
 ## The Geometry Behind Quantum States
 
-Inside a crystal, electrons do not just bounce randomly. Their motion follows wave-like patterns described by something called a *Bloch Hamiltonian* — a mathematical map of how energy changes with momentum. As electrons move through this “momentum space,” their wavefunctions twist and turn, accumulating what is known as a **Berry phase**.  
+To see where that protection comes from, look at how electrons move inside a crystal. Their motion is described by a Bloch Hamiltonian, a map of how energy varies with momentum. As an electron travels through this momentum space its wavefunction twists, picking up what is called a Berry phase.
 
-This twisting gives rise to a **Chern number**, an integer that acts like a topological fingerprint for the material. Changing that number would require tearing the system’s quantum fabric — like punching an extra hole in a donut to make a pretzel. It is nature’s way of saying: *you can bend, but you can’t break me without changing who I am.*
+That twisting gives an integer, the Chern number, which works as a topological fingerprint for the material. Changing it means tearing the structure rather than bending it, in the way that punching a second hole in a donut turns it into a pretzel.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/project_majorana/fig2_sommerfeld_landau.png" title="Figure 2. From classical to quantum: electrons reshape their identities inside a crystal" alt="Two energy level diagrams: panel (a) shows electron-like levels above and hole-like levels below the Fermi energy; panel (b) shows them superimposed under particle-hole conjugation" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/project_majorana/fig2_sommerfeld_landau.png" title="Electron-like and hole-like levels around the Fermi energy, and the two superimposed under particle-hole conjugation" alt="Two energy level diagrams: panel (a) shows electron-like levels above and hole-like levels below the Fermi energy; panel (b) shows them superimposed under particle-hole conjugation" class="img-fluid rounded z-depth-1" %}
   </div>
+</div>
+<div class="caption">
+Electron-like levels sit above the Fermi energy and hole-like levels below it (a). Superimposed under particle-hole conjugation, each electron state is matched by a hole state (b).
 </div>
 
 ---
 
-## When Electrons Start Dancing
+## Superconductivity and Particle-Hole Symmetry
 
-Cool a metal far enough, and something magical happens: electrons stop colliding and start moving in pairs. These pairs — called **Cooper pairs** — glide through the material as one collective wave, producing the phenomenon of **superconductivity**. But within this perfect dance lies a curious symmetry. 
+Cool a metal far enough and its electrons stop scattering independently and bind into pairs. These Cooper pairs move through the material as one collective wave, and that is what superconductivity is.
 
-Every electron has a mirror partner — a “hole” — and together they form a new kind of excitation called a **Bogoliubov quasiparticle**. At certain points, the electron and its mirror become indistinguishable. That is where the magic happens: they merge into a **Majorana mode**, a state that is both matter and mirror at once.
+The paired state brings a symmetry with it. Every electron has a counterpart, a hole, and an excitation of the superconductor is a mixture of the two, called a Bogoliubov quasiparticle. At zero energy the electron and hole parts of that mixture become indistinguishable, so the excitation is its own counterpart. That is a Majorana mode.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/project_majorana/fig3_excitation_comparison.png" title="Figure 3. Comparison of excitations in normal and superconducting states" alt="Energy-versus-momentum curves comparing the normal state, where bands cross zero, with the superconducting state, where a gap of 2Δ opens" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/project_majorana/fig3_excitation_comparison.png" title="Excitations in the normal and superconducting states, with a gap of 2 delta opening where the normal-state bands cross zero" alt="Energy-versus-momentum curves comparing the normal state, where bands cross zero, with the superconducting state, where a gap of 2Δ opens" class="img-fluid rounded z-depth-1" %}
   </div>
+</div>
+<div class="caption">
+Excitations in the normal and superconducting states. Where the normal-state bands cross zero energy, superconductivity opens a gap of 2Δ.
 </div>
 
 ---
 
-## The Simplest Playground: The Kitaev Chain
+## The Kitaev Chain
 
-To understand this phenomenon in its purest form, physicists often turn to a simple theoretical model called the **Kitaev chain** — a one-dimensional chain of spinless superconducting sites. When the right balance of parameters is struck, something extraordinary happens: two **zero-energy modes** appear at opposite ends of the chain.
+The cleanest place to watch this happen is a toy model, the Kitaev chain: a one-dimensional row of spinless superconducting sites. For the right choice of parameters, two zero-energy modes appear, one at each end.
 
-Each end behaves like *half* of a particle, and only when they come together do they form a complete quantum state. They are inseparable twins, sharing one identity — the physical realization of **Majorana fermions**.
+Neither end holds a whole particle. Each carries half of one, and only the two taken together make up a single ordinary quantum state.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/project_majorana/fig5_majorana_chain.png" title="Figure 5. The 1-D Majorana chain, showing edge-localized zero modes" alt="One-dimensional chain of six sites with hopping amplitude t between neighbours and pairing amplitude Δ" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/project_majorana/fig5_majorana_chain.png" title="The one-dimensional Kitaev chain, with zero modes localised at its two ends" alt="One-dimensional chain of six sites with hopping amplitude t between neighbours and pairing amplitude Δ" class="img-fluid rounded z-depth-1" %}
   </div>
+</div>
+<div class="caption">
+The Kitaev chain: sites coupled by a hopping amplitude t and a pairing amplitude Δ, with the two zero modes localised at opposite ends.
 </div>
 
 ---
 
-## From Theory to Quantum Technology
+## Majorana's Idea and Quantum Computing
 
-In 1937, the Italian physicist **Ettore Majorana** proposed a radical idea: a particle that is its own antiparticle, obeying the condition
+The particle itself was proposed in 1937 by the Italian physicist Ettore Majorana, as a solution satisfying
 
 $$
 \psi = \psi^*.
 $$
 
-In high-energy physics, such particles have remained elusive. But in the quiet world of condensed matter, their *echoes* may already exist — hidden in superconductors and nanowires.  
+Nothing matching it has turned up in high-energy physics. Condensed matter is a different case, because there the condition can be met by an excitation rather than by a particle, and superconductors and nanowires are where those excitations may already exist.
 
-When two Majorana modes are exchanged, their joint quantum state changes in a way that depends on the order of exchange — a property called **non-Abelian statistics**. This makes them promising candidates for **topological quantum computing**, where information could be stored nonlocally and made resistant to noise.
+What makes the modes useful is how they behave when moved around one another. Exchanging two Majorana modes changes the joint quantum state, and the change depends on the order the exchanges happen in. This is called non-Abelian statistics, and it is the basis of topological quantum computing: the information sits in the pair rather than at either end, so local noise cannot easily corrupt it.
 
 <div class="row justify-content-sm-center">
   <div class="col-sm-8 mt-3 mt-md-0">
-    {% include figure.liquid path="assets/img/project_majorana/fig6_trivial_vs_topological.png" title="Figure 6. Comparison of trivial and topological superconducting spectra" alt="Two plots of the d(k) vector in the dx-dz plane: for |μ| > 2t the loop misses the origin (trivial superconductor); for |μ| < 2t it encloses the origin (topological superconductor)" class="img-fluid rounded z-depth-1" %}
+    {% include figure.liquid path="assets/img/project_majorana/fig6_trivial_vs_topological.png" title="Trivial and topological superconducting spectra, distinguished by whether the loop traced by d(k) encloses the origin" alt="Two plots of the d(k) vector in the dx-dz plane: for |μ| > 2t the loop misses the origin (trivial superconductor); for |μ| < 2t it encloses the origin (topological superconductor)" class="img-fluid rounded z-depth-1" %}
   </div>
+</div>
+<div class="caption">
+The loop traced by d(k) in the dx-dz plane. It misses the origin for |μ| > 2t, giving a trivial superconductor, and encloses it for |μ| < 2t, giving a topological one.
 </div>
 
 ---
 
-Majorana fermions are more than theoretical curiosities — they are symbols of a new kind of physics. They connect the abstract beauty of mathematics with the tangible power of materials science and quantum technology. Somewhere in the chilled silence of a superconducting wire, physicists are still listening for their whisper — the perfect harmony of matter and mirror.
+## The Full Report
+
+This page leaves out the algebra. The complete treatment, with the derivations behind each figure, is in [the technical report (PDF)](https://github.com/mbilalazam/mbilalazam.github.io/blob/main/assets/pdf/topological_majorana_project.pdf).
