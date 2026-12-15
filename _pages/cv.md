@@ -134,12 +134,12 @@ _styles: >
       <dt><span class="badge-toc">2021 – present</span></dt>
       <dd>
         Ph.D., Physics — <a href="https://www.iit.edu/">Illinois Institute of Technology</a>, Chicago<br>
-        <span class="cv-note" style="margin-top: 0">Supervisor: Prof. Zelimir Djurcic</span>
+        <span class="cv-note" style="margin-top: 0">Supervisor: <a href="https://inspirehep.net/authors/1023592">Prof. Dr. Zelimir Djurcic</a></span>
       </dd>
       <dt><span class="badge-toc">2017 – 2019</span></dt>
       <dd>
         M.S., Physics — <a href="https://lums.edu.pk/">Lahore University of Management Sciences</a>, Lahore<br>
-        <span class="cv-note" style="margin-top: 0">Thesis: <i>Dark Energy in Causal Set Theory</i> · Supervisor: Prof. Maqbool Ahmed</span>
+        <span class="cv-note" style="margin-top: 0">Thesis: <i>Dark Energy in Causal Set Theory</i> · Supervisor: <a href="https://scholar.google.com/citations?user=oJOFZhcAAAAJ&amp;hl=en">Prof. Dr. Maqbool Ahmed</a></span>
       </dd>
       <dt><span class="badge-toc">2013 – 2015</span></dt>
       <dd>M.Sc., Physics — Bahauddin Zakariya University, Multan</dd>
