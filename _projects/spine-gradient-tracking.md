@@ -27,6 +27,4 @@ train:
       - prefix: network.grappa_shower
 ```
 
-Leaving `depth` out gives a norm per parameter; `depth: 1` groups by immediate child.
-
 This came out of my GrapPA shower optimization work for the DUNE 2×2 at Argonne, with [Prof. Dr. Zelimir Djurcic](https://inspirehep.net/authors/1023592).
