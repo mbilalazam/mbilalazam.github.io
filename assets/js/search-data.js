@@ -616,6 +616,16 @@ ninja.data = [{
           description: "",
           section: "Urdu_poetry",handler: () => {
               window.location.href = "/urdu/poetry/nazm/girya/";
+            },},{id: "urdu_poetry-یادِ-گزشتگاں-کا-نمکدان-مت-اٹھا",
+          title: 'یادِ گزشتگاں کا نمکدان مت اٹھا',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/ghazal/yaad-e-guzishtagan-ka-namakdan/";
+            },},{id: "urdu_poetry-جنبش-اِس-طور-مرے-پیکرِ-نخچیر-میں-ہو",
+          title: 'جنبش اِس طور مرے پیکرِ نخچیر میں ہو',
+          description: "",
+          section: "Urdu_poetry",handler: () => {
+              window.location.href = "/urdu/poetry/ghazal/jumbish-is-taur-mere-paikar/";
             },},{id: "urdu_posts-پاکستان-کی-عالمی-امن-کے-لئے-دہشت-گردی-کے-خلاف-جنگ",
           title: 'پاکستان کی عالمی امن کے لئے دہشت گردی کے خلاف جنگ',
           description: "",
