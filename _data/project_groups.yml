@@ -19,3 +19,4 @@ groups:
   - name: Code and Tools
     slugs:
       - plotly-camera-sync
+      - spine-gradient-tracking
