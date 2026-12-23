@@ -39,7 +39,7 @@ ninja.data = [{
           },
         },{id: "nav-cv",
           title: "CV",
-          description: "A summary — the PDF has the full record.",
+          description: "Education, current work, skills, funding and outreach.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -168,6 +168,9 @@ ninja.data = [{
           section: "News",},{id: "news-dune-paper-on-the-arxiv-event-reconstruction-of-low-energy-neutrino-interactions-in-dune-s-far-detectors",
           title: 'DUNE paper on the arXiv: Event reconstruction of low-energy neutrino interactions in DUNE’s...',
           description: "",
+          section: "News",},{id: "news-gradient-diagnostics-from-my-grappa-shower-work-with-prof-dr-zelimir-djurcic-at-argonne-are-now-part-of-spine-merged-in-dec-2026-with-me-as-co-author",
+          title: 'Gradient diagnostics from my GrapPA shower work with Prof. Dr. Zelimir Djurcic at...',
+          description: "",
           section: "News",},{id: "projects-when-spacetime-becomes-countable-causal-sets-and-the-fluctuating-lambda",
           title: 'When Spacetime Becomes Countable: Causal Sets and the Fluctuating Lambda',
           description: "A model in which spacetime is discrete and the cosmological constant fluctuates rather than staying fixed.",
@@ -198,6 +201,11 @@ ninja.data = [{
           description: "Fifty lines of JavaScript that keep several Plotly 3D scenes pointing the same way, with a liquid-argon event display as the worked example.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/plotly-camera-sync/";
+            },},{id: "projects-gradient-diagnostics-for-grappa-training-in-spine",
+          title: 'Gradient Diagnostics for GrapPA Training in SPINE',
+          description: "Gradient norms that keep the same names whether GrapPA trains on its own or inside the full chain, so the two runs can be compared.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/spine-gradient-tracking/";
             },},{id: "projects-how-big-is-everything-the-geometry-and-volume-of-a-closed-universe",
           title: 'How Big Is Everything? The Geometry and Volume of a Closed Universe',
           description: "How large a universe that curves back on itself can be, and what its volume implies about dark energy.",
