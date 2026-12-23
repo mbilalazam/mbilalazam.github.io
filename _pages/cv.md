@@ -2,7 +2,7 @@
 layout: page
 permalink: /cv/
 title: CV
-description: A summary — the PDF has the full record.
+description: Education, current work, skills, funding and outreach.
 nav: true
 nav_order: 5
 
@@ -124,7 +124,7 @@ _styles: >
       <a href="https://github.com/mbilalazam" target="_blank">GitHub</a>
       <a href="https://github.com/teckyonAI" target="_blank">Teckyon AI</a>
     </div>
-    <p class="cv-note">PDF last updated August 2026.</p>
+    <p class="cv-note">PDF last updated September 2026.</p>
   </div>
 
   <!-- Education -->
@@ -175,7 +175,7 @@ _styles: >
       <dt>Computing</dt>
       <dd>C · C++ · Python · Julia · ROOT · Bash · Git · LaTeX</dd>
       <dt>Machine learning</dt>
-      <dd>PyTorch · TensorFlow · CUDA · deep learning · neural networks · hyperparameter optimisation · HPC workflows</dd>
+      <dd>PyTorch · TensorFlow · CUDA · deep learning · neural networks · hyperparameter optimization · HPC workflows</dd>
       <dt>Physics and analysis</dt>
       <dd>
         Neutrino–argon interaction analysis · charged-particle multiplicity measurements · unfolding and
@@ -184,6 +184,53 @@ _styles: >
         calibration · cosmology and causal set theory
       </dd>
     </dl>
+  </div>
+
+  <!-- Certifications -->
+  <div class="card mt-3 p-3">
+    <h3 class="card-title font-weight-medium">Certifications</h3>
+    <dl class="cv-rows cv-rows-dated">
+      <dt><span class="badge-toc">2024</span></dt>
+      <dd>
+        <a href="https://openbadgefactory.com/v1/assertion/f2cc7ba7186aa3c54c5c59ceff29b3561bacc11f">AI for Science on Supercomputers: Advanced</a> &mdash; Argonne National Laboratory<br>
+        <span class="cv-note" style="margin-top: 0">Eight-session AI-driven science training programme at the Argonne Leadership Computing Facility</span>
+      </dd>
+    </dl>
+  </div>
+
+  <!-- Media -->
+  <div class="card mt-3 p-3">
+    <h3 class="card-title font-weight-medium">Media</h3>
+    <dl class="cv-rows cv-rows-dated">
+      <dt><span class="badge-toc">July 2026</span></dt>
+      <dd>
+        <a href="https://www.facebook.com/reel/3374058389418623">Why do we spend our lives chasing particles we can&rsquo;t even see?</a><br>
+        <span class="cv-note" style="margin-top: 0">Video interview for the #Neutrino70 series on <a href="https://www.facebook.com/Fermilab/reels/">Fermilab</a>&rsquo;s social media</span>
+      </dd>
+      <dt><span class="badge-toc">July 2025</span></dt>
+      <dd>
+        <a href="https://www.instagram.com/p/DMP_b2VOVO2/?img_index=2">Talk on the DUNE near detector prototype at New Perspectives</a><br>
+        <span class="cv-note" style="margin-top: 0">Featured by <a href="https://www.instagram.com/dunescience/">@dunescience</a> on Instagram</span>
+      </dd>
+    </dl>
+  </div>
+
+  <!-- Service and outreach -->
+  <div class="card mt-3 p-3">
+    <h3 class="card-title font-weight-medium">Service and Outreach</h3>
+    <dl class="cv-rows cv-rows-dated">
+      <dt><span class="badge-toc">2023 &ndash; 2026</span></dt>
+      <dd>
+        <a href="https://www.imsa.edu/">Illinois Mathematics and Science Academy</a> interns programme, Argonne National Laboratory, every autumn<br>
+        <span class="cv-note" style="margin-top: 0">Assistant to <a href="https://inspirehep.net/authors/1023592">Prof. Dr. Zelimir Djurcic</a></span>
+      </dd>
+      <dt><span class="badge-toc">2022</span></dt>
+      <dd>Check-in judge, Regional Bridge Building Contest, Chicago</dd>
+    </dl>
+    <p class="cv-note">
+      Member of the <a href="https://www.aps.org/">American Physical Society</a> since 2023, and a life member of the
+      <a href="https://khwarizmi.org/">Khwarizmi Science Society</a>, Lahore, since 2021.
+    </p>
   </div>
 
   <!-- Elsewhere on this site -->
@@ -210,20 +257,26 @@ _styles: >
     </dl>
   </div>
 
-  <!-- Selected honours -->
+  <!-- Funding and honours -->
   <div class="card mt-3 p-3">
-    <h3 class="card-title font-weight-medium">Selected Honours</h3>
+    <h3 class="card-title font-weight-medium">Funding and Honours</h3>
     <dl class="cv-rows cv-rows-dated">
-      <dt><span class="badge-toc">2023 – 2027</span></dt>
-      <dd>DOE Grant for Graduate Research — Participation in Intensity Frontier Neutrino Physics, Illinois Institute of Technology</dd>
-      <dt><span class="badge-toc">2024</span></dt>
-      <dd>AI for Science on Supercomputers: Advanced — Argonne National Laboratory</dd>
+      <dt><span class="badge-toc">2025 – 2027</span></dt>
+      <dd>
+        DOE Grant for Graduate Research — Experimental and Theoretical Particle Physics at Illinois Institute of Technology<br>
+        <span class="cv-note" style="margin-top: 0">Award DE-SC0008347 · Principal investigator: Prof. Bryce Littlejohn</span>
+      </dd>
+      <dt><span class="badge-toc">2023 – 2025</span></dt>
+      <dd>
+        DOE Grant for Graduate Research — Participation in Intensity Frontier Neutrino Physics, Illinois Institute of Technology<br>
+        <span class="cv-note" style="margin-top: 0">Award DE-SC0019264 · Principal investigator: Prof. Pavel Snopok</span>
+      </dd>
       <dt><span class="badge-toc">2023</span></dt>
       <dd>DOE–INFN Summer Exchange Programme — Laboratori Nazionali del Sud, Catania, Italy</dd>
     </dl>
     <p class="cv-note">
-      Member of the American Physical Society. Talks, further awards, affiliations, schools and
-      editorial work are listed in the <a href="/assets/pdf/bilal_cv.pdf">PDF</a>.
+      Talks, further awards, schools, conference papers and editorial work are listed in the
+      <a href="/assets/pdf/bilal_cv.pdf">PDF</a>.
     </p>
   </div>
 

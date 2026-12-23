@@ -243,10 +243,18 @@
   contents:
     - title: Department of Energy (DOE) Grant for Graduate Research
       institution: U.S. Department of Energy
+      year: "2025.06"
+      description:
+        - "Award DE-SC0008347: Experimental and Theoretical Particle Physics at Illinois Institute of
+          Technology. Principal investigator: Prof. Bryce Littlejohn. Illinois Institute of Technology,
+          Chicago, IL, United States (Jun. 2025 – May 2027)."
+    - title: Department of Energy (DOE) Grant for Graduate Research
+      institution: U.S. Department of Energy
       year: "2023.09"
       description:
-        - Participation in Intensity Frontier Neutrino Physics. Illinois Institute of Technology, Chicago,
-          IL, United States (Sep. 2023 – 2027).
+        - "Award DE-SC0019264: Participation in Intensity Frontier Neutrino Physics. Principal
+          investigator: Prof. Pavel Snopok. Illinois Institute of Technology, Chicago, IL, United States
+          (Sep. 2023 – May 2025)."
     - title: DOE-INFN Summer Exchange Programme
       institution: U.S. Department of Energy and Istituto Nazionale di Fisica Nucleare
       year: "2023.06"
@@ -278,9 +286,10 @@
   contents:
     - title: Assistant to Prof. Dr. Zelimir Djurcic
       institution: Argonne National Laboratory, Lemont, United States
-      year: 2023.09 - 2023.12
+      year: 2023.09 - 2026.12
       description:
-        - Illinois Mathematics and Science Academy interns programme at Argonne National Laboratory.
+        - Illinois Mathematics and Science Academy interns programme at Argonne National Laboratory,
+          every autumn.
     - title: Check-in Judge
       institution: Regional Bridge Building (Breaking) Contest, Chicago, United States
       year: 2022.02 - 2022.02
